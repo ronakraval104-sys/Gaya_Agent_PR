@@ -45,9 +45,9 @@ export const COUNCIL: CouncilSeat[] = [
   {
     id: "kanyue",
     codename: "Kanyue",
-    role: "Voice of Worlds // Story, Audiobook & 3,000-Ep Continuity",
+    role: "Voice of Worlds & Bookkeeper // Story, Continuity & Calendar Milestones",
     angleDeg: 288,
-    domain: ["story", "worldbuilding", "audiobook", "screenplay", "continuity"],
+    domain: ["story", "worldbuilding", "audiobook", "screenplay", "continuity", "bookkeeping"],
     avatarIcon: "📜"
   }
 ];

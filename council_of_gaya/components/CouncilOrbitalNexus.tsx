@@ -379,7 +379,7 @@ export function CouncilOrbitalNexus() {
                     <span>Craftsman & reverse engineering engine: deep binary disassembly, ASAR extraction, protocol reconstruction, and spatial 3D tools.</span>
                   )}
                   {activeAgent.id === "kanyue" && (
-                    <span>Voice of Worlds: 500–3,000 episode continuity ledger, interactive world & character map, OmniVoice audiobook scripts, and ComfyUI video storyboards.</span>
+                    <span>Voice of Worlds & Bookkeeper: 500–3,000 episode continuity ledger, interactive world & character map, OmniVoice audiobook scripts, MiniMax-H3 clip exports, and dated calendar milestone bookkeeping.</span>
                   )}
                 </div>
               </div>
