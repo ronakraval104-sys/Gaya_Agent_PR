@@ -1,0 +1,22 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Kolkata 0 10,12,14,16,18 * * 1-5",
+    "--reuse-conversation",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "Run a silent, conflict-free Google Calendar sync for Mini Gaya and Council of Gaya (weekdays only, Asia/Kolkata): 1) Run `python d:\\Ai_Tools\\antigravity_ai\\mini_gaya\\calendar_sync.py --backfill 7` to refresh local Antigravity and OpenCode work history into `C:\\Users\\rossi\\.gaya\\calendar_cache.json` and `C:\\Users\\rossi\\.gaya\\gaya_work_calendar.ics`. 2) Read existing Google Calendar events for today through the next 7 days directly from PowerShell using `gcalendar readonly events` (never call `gcalendar` from inside Python subprocess). 3) Run `python d:\\Ai_Tools\\antigravity_ai\\mini_gaya\\followup_sync.py --plan` to compute weekday follow-ups (48h interval for proposals, daily Mon-Fri for running projects, never on Saturday/Sunday, never overlapping existing booked meetings, working hours 10:00-18:30 Asia/Kolkata). 4) For any new `[AGY]`, `[OC]`, or `[FOLLOW-UP]` event not already present in Google Calendar (match by title and start date/time to avoid duplicates), create it directly from PowerShell via `gcalendar mutate create` with `--send-updates none`. 5) Update `lastCloudSync` in `C:\\Users\\rossi\\.gaya\\calendar_cache.json` to the current ISO timestamp. Keep the summary concise: counts of pulled events, newly created events, skipped duplicates, and any errors."
+  ],
+  "restart_policy": "always",
+  "display_name": "Weekday Calendar Auto-Sync",
+  "description": "Every 2 hours on weekdays (10:00–18:00 Asia/Kolkata, Mon–Fri), syncs Antigravity and OpenCode work history plus conflict-free weekday follow-ups with Google Calendar while Antigravity is open.",
+  "agent_permissions": {
+    "access_grants": [
+      "command(gcalendar readonly events)",
+      "command(gcalendar mutate create)",
+      "command(python d:\\Ai_Tools\\antigravity_ai\\mini_gaya\\calendar_sync.py)",
+      "command(python d:\\Ai_Tools\\antigravity_ai\\mini_gaya\\followup_sync.py)"
+    ]
+  }
+}
