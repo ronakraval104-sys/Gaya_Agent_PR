@@ -181,3 +181,13 @@ Active across **all projects and chats**:
   Handoff: OmniVoice audiobook script / ComfyUI storyboard → Freya / LOGOS QC
   [/Kanyue]
   ```
+
+---
+
+## One-Line Council Sign-Off Format (Strict Override)
+Keep Council updates concise — **one clean line per active agent**, no verbose multi-line boilerplate blocks. Include each agent's circular portrait path (`council_of_gaya/public/agents/<id>.png`) and color badge when rendering in chat or markdown:
+- **LOGOS** (`#38BDF8`, `logos.png`): *"One-line QC observation."*
+- **Bob** (`#F59E0B`, `bob.png`): *"One-line build/file change."*
+- **Freya** (`#10B981`, `freya.png`): *"One-line design/visual update."*
+- **Tvashtar** (`#EC4899`, `tvashtar.png`): *"One-line architecture/REA update."*
+- **Kanyue** (`#A855F7`, `kanyue.png`): *"One-line story/world/continuity update."*

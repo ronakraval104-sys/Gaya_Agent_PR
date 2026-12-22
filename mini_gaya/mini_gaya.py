@@ -670,7 +670,6 @@ class Sprite(QWidget):
             sock.write((json.dumps({"ack": self._sig("ack", rid)}) + "\n").encode())
             sock.flush()
             self.anim["shake"] = 1.0
-            self.sound.play("request")
             logging.info("request %s: card shown (%s) at %s%s", rid[:8], p.get("tool_name"), card.pos(),
                          (" ALLOW LOCKED: " + card.lock_reason) if card.lock_reason else "")
             self.speak("Waiting for approval. %s" % (
@@ -693,7 +692,6 @@ class Sprite(QWidget):
             return
         if event == "Stop":
             self.anim["hop"] = 1.0
-            self.sound.play("done")
             msg = " ".join(str(p.get("last_assistant_message", "")).split())[:110]
             ml = msg.lower()
             done_line = "Generation is done." if any(k in ml for k in ("render", "image", "video", "comfy", "generate", "upscal", "sprite", "3d", "audio", "music")) else (
@@ -1078,21 +1076,18 @@ class Sprite(QWidget):
                     if v.startswith("PASS"):
                         seen_logos_pass = True
                     elif v.startswith("FAIL"):
-                        self.sound.play("error")
                         self.toast("broken", "🛡️ Council QC: FAIL", "fixes needed - report saved to the KB")
-                        QTimer.singleShot(900, lambda: self.speak("Council found issues. Fixes needed."))
+                        self.speak("Council found issues. Fixes needed.")
                     else:
                         self.toast("info", "%s reported back" % str(e.get("agent", "agent")).upper(), "saved to the KB")
 
         if seen_logos_pass:
-            self.sound.play("done")
             self.anim["hop"] = 1.0
             self.toast("approved", "🛡️ Council has passed checks", "Gate verified")
-            QTimer.singleShot(900, lambda: self.speak("Council has passed checks."))
+            self.speak("Council has passed checks.")
         if waiting_event:
-            self.sound.play("alert")
             self.toast("hold", "Antigravity is waiting", waiting_event)
-            QTimer.singleShot(900, lambda: self.speak("Input needed."))
+            self.speak("Input needed.")
         elif subagent_event:
             self.toast("spawning", "Council is reviewing", subagent_event)
             self.speak("Council is reviewing the work done.")
@@ -1472,7 +1467,6 @@ class Sprite(QWidget):
         self.toasts.append(b)
         self._layout_bubbles()
         b.show()
-        self.sound.play("done")
         self.anim["hop"] = 1.0
         self.brief_day = time.strftime("%Y-%m-%d")
         self._brief_pending = False
