@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "from": "callum_vane",
+      "to": "dorian_vane",
+      "type": "grievance",
+      "since_ch": 1,
+      "public": true,
+      "a_believes": "He is what I was supposed to be, and he is enjoying it.",
+      "b_believes": "Callum wants my place and will say something honest and ruinous.",
+      "tension": 4,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "dorian_vane",
+      "to": "callum_vane",
+      "type": "contempt performed as courtesy",
+      "since_ch": 1,
+      "public": true,
+      "a_believes": "He is a stone-failed hedge-born who should be grateful for the wall he is given.",
+      "b_believes": "Dorian is afraid of me and calls it standards.",
+      "tension": 4,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "callum_vane",
+      "to": "elise_hale",
+      "type": "love unresolved, shame on top",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "She saw me fail and did the correct thing; I would do the same in her place and hate myself.",
+      "b_believes": "He thinks I chose the House over him, and he is right, and I would do it again.",
+      "tension": 5,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "elise_hale",
+      "to": "callum_vane",
+      "type": "obligation dissolved, guilt retained",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "The match is dead. The coin purse is still his.",
+      "b_believes": "not applicable -- he cannot see her ledger",
+      "tension": 3,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "marius_thorne",
+      "to": "callum_vane",
+      "type": "duty computed as ledger",
+      "since_ch": 1,
+      "public": true,
+      "a_believes": "He is an entry that may yet balance. If not, he is a crossed line.",
+      "b_believes": "Marius would spend me and call it the House's need.",
+      "tension": 3,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "varro",
+      "to": "callum_vane",
+      "type": "professional appraisal",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "A failed trial is a filing problem. The boy is a problem that talks back.",
+      "b_believes": "Varro never lies, so whatever he tells me is a shape I cannot step outside.",
+      "tension": 4,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "gideon_rusk",
+      "to": "callum_vane",
+      "type": "recognition, unsentimental",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "He counted something in the yard and got it wrong in a way that matters.",
+      "b_believes": "Rusk knows what the cup is and will not say it plainly.",
+      "tension": 3,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "callum_vane",
+      "to": "gideon_rusk",
+      "type": "reluctant dependency",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "He gives me worse questions instead of answers, and I keep going back.",
+      "b_believes": "not applicable -- he does not think in ledgers",
+      "tension": 2,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "bracken",
+      "to": "callum_vane",
+      "type": "bonded",
+      "since_ch": 2,
+      "public": true,
+      "a_believes": "This is the one who feeds me and is frightened at night.",
+      "b_believes": "not applicable",
+      "tension": 0,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "dorian_vane",
+      "to": "marius_thorne",
+      "type": "apprentice testing the master",
+      "since_ch": 1,
+      "public": true,
+      "a_believes": "The old man will die and I will inherit his arithmetic.",
+      "b_believes": "The heir is a ring being turned.",
+      "tension": 2,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "elise_hale",
+      "to": "dorian_vane",
+      "type": "courtship under negotiation",
+      "since_ch": 1,
+      "public": true,
+      "a_believes": "A Vane is a Vane. This one at least knows what a ledger is.",
+      "b_believes": "House Hale will come round once Callum is forgotten.",
+      "tension": 3,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "marius_thorne",
+      "to": "varro",
+      "type": "alliance of convenience",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "The Collegium's judgement is a tool. Tools are not honoured, they are used.",
+      "b_believes": "House Vane needs the trial's authority more than the trial needs House Vane.",
+      "tension": 3,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "sable_corr",
+      "to": "marius_thorne",
+      "type": "counterparty",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "A House that pays on time is a House worth bending a rule for.",
+      "b_believes": "The Guild's price is the Guild's price.",
+      "tension": 1,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "rowan_dace",
+      "to": "callum_vane",
+      "type": "owes a crossing",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "Never seen him. Heard the name. The name is worth one free crossing.",
+      "b_believes": "not applicable",
+      "tension": 0,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "wren_ashby",
+      "to": "marius_thorne",
+      "type": "keeps the true accounts",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "The Head Elder's version and the true version differ by eleven marks.",
+      "b_believes": "Wren keeps excellent accounts, which is why she is kept.",
+      "tension": 2,
+      "change_requires": "a scene where both are present and the change is shown"
+    },
+    {
+      "from": "alder_tarn",
+      "to": "marius_thorne",
+      "type": "unpaid informant",
+      "since_ch": 1,
+      "public": false,
+      "a_believes": "The furnace went cold before the House knew. That is a fact with a price.",
+      "b_believes": "A charcoal burner's word is worth a penny and a look.",
+      "tension": 2,
+      "change_requires": "a scene where both are present and the change is shown"
+    }
+  ],
+  "_note": "directed by design: what A feels is not what B feels, and b_believes records what B thinks A feels. A relation may only change on the page."
+}

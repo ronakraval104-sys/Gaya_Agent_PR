@@ -1,0 +1,25 @@
+{
+  "id": "arc-01",
+  "name": "The Refusal",
+  "chapters": [
+    "ch-001",
+    "ch-002",
+    "ch-003"
+  ],
+  "entry_state": [],
+  "exit_state": [
+    "fact:callum_failed_trial",
+    "fact:betrothal_dissolved",
+    "fact:furnace_ignited",
+    "fact:rusk_is_warden",
+    "fact:stone_harness_bought"
+  ],
+  "promises_opened": [
+    "p:second_path",
+    "p:stone_answered",
+    "p:concord",
+    "p:elises_coin"
+  ],
+  "promises_closed": [],
+  "target_words": 4950
+}

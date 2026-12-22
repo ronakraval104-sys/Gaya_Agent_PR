@@ -1,0 +1,37 @@
+{
+  "p:second_path": {
+    "opened": "ch-001",
+    "due_by": "ch-008",
+    "closed": null,
+    "weight": "primary",
+    "text": "Does the brew really open a second path?"
+  },
+  "p:stone_answered": {
+    "opened": "ch-001",
+    "due_by": "ch-020",
+    "closed": null,
+    "weight": "major",
+    "text": "Why did the stone answer a child it now refuses?"
+  },
+  "p:concord": {
+    "opened": "ch-002",
+    "due_by": "ch-040",
+    "closed": null,
+    "weight": "primary",
+    "text": "Can one furnace hold iron and aether without rupturing?"
+  },
+  "p:elises_coin": {
+    "opened": "ch-003",
+    "due_by": "ch-015",
+    "closed": null,
+    "weight": "minor",
+    "text": "Who is paying the servants' yard, and why?"
+  },
+  "p:varro_corrupt": {
+    "opened": "ch-004",
+    "due_by": "ch-012",
+    "closed": null,
+    "weight": "major",
+    "text": "Who bought the trial, and what did it cost them?"
+  }
+}

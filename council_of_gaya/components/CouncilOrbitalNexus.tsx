@@ -32,7 +32,7 @@ const AGENTS: AgentOrbitalSpec[] = [
     color: "#38BDF8",
     glowColor: "rgba(56, 189, 248, 0.7)",
     status: "ARMED · QC GATE PASS",
-    angleDeg: 270 // Top / North (12 o'clock)
+    angleDeg: 270 // Top / North
   },
   {
     id: "bob",
@@ -45,7 +45,7 @@ const AGENTS: AgentOrbitalSpec[] = [
     color: "#F59E0B",
     glowColor: "rgba(245, 158, 11, 0.7)",
     status: "STANDBY · BUILD ENGINE",
-    angleDeg: 0 // Right / East (3 o'clock) - Profile facing LEFT towards Gaya Core
+    angleDeg: 342 // Upper Right
   },
   {
     id: "freya",
@@ -58,7 +58,7 @@ const AGENTS: AgentOrbitalSpec[] = [
     color: "#10B981",
     glowColor: "rgba(16, 185, 129, 0.7)",
     status: "ACTIVE · VISUAL MATRIX",
-    angleDeg: 90 // Bottom / South (6 o'clock)
+    angleDeg: 54 // Lower Right
   },
   {
     id: "tvashtar",
@@ -71,7 +71,20 @@ const AGENTS: AgentOrbitalSpec[] = [
     color: "#EC4899",
     glowColor: "rgba(236, 72, 153, 0.7)",
     status: "ONLINE · REA ACTIVE",
-    angleDeg: 180 // Left / West (9 o'clock) - Profile facing RIGHT towards Gaya Core
+    angleDeg: 126 // Lower Left
+  },
+  {
+    id: "kanyue",
+    name: "Kanyue",
+    codename: "VOICE OF WORLDS // STORY",
+    icon: "📜",
+    avatar: "/agents/kanyue.png",
+    role: "Grand Storyteller, World-Builder & 3,000-Ep Continuity",
+    skill: "kanyue-story-engine",
+    color: "#A855F7",
+    glowColor: "rgba(168, 85, 247, 0.7)",
+    status: "ONLINE · WORLD LEDGER",
+    angleDeg: 198 // Upper Left
   }
 ];
 
@@ -365,6 +378,9 @@ export function CouncilOrbitalNexus() {
                   {activeAgent.id === "tvashtar" && (
                     <span>Craftsman & reverse engineering engine: deep binary disassembly, ASAR extraction, protocol reconstruction, and spatial 3D tools.</span>
                   )}
+                  {activeAgent.id === "kanyue" && (
+                    <span>Voice of Worlds: 500–3,000 episode continuity ledger, interactive world & character map, OmniVoice audiobook scripts, and ComfyUI video storyboards.</span>
+                  )}
                 </div>
               </div>
             ) : (
@@ -376,7 +392,7 @@ export function CouncilOrbitalNexus() {
                       Gaya Vanguard Mesh
                     </div>
                     <div className="font-mono text-sm md:text-base text-os-dim">
-                      Four Specialists. One Unified Intelligence. Real-Time Telemetry.
+                      Five Specialists. One Unified Intelligence. Real-Time Telemetry.
                     </div>
                   </div>
                 </div>

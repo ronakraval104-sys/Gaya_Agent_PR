@@ -1,0 +1,13 @@
+{
+  "name": "Osric Vale",
+  "culture": "vane-march",
+  "role": "chapel keeper",
+  "hook": "records every death on the east bank, and one name twice",
+  "promote_when": "the first funeral",
+  "id": "osric_vale",
+  "home": "Vanehold",
+  "where": "Vanehold",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

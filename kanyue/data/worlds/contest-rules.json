@@ -1,0 +1,84 @@
+{
+  "id": "rise-of-the-supreme-master",
+  "source": "https://sherpa.pocketfm.com/contest-details/6d87cbe21598717cd2fb64b232f7e8a7",
+  "source_doc": "Read me for rules of the world (Strength Rules)",
+  "captured": "2026-12-14",
+  "immutable": true,
+  "note": "Contest canon. A world pack RENDERS these rules into a setting; it may rename them but may not contradict them. bible_lint checks that every render is present.",
+
+  "premise": "Cast out and betrayed, an underdog masters two opposing cultivation paths through brutal training to rise against powerful clans and conquer the martial world.",
+
+  "genres": ["fantasy", "system and superpowers"],
+  "episode_words": [1500, 1800],
+  "contest_words": 100000,
+  "judged_on": ["theme fit", "retention", "publishing frequency", "series length"],
+
+  "rules": [
+    {
+      "id": "r_society",
+      "name": "Martial society",
+      "text": "Clans hoard rare herbs, families banish weak members, and public duels decide wealth and survival.",
+      "must_render": ["a hoarding group", "an exile mechanism", "a public duel with stakes"]
+    },
+    {
+      "id": "r_outcast",
+      "name": "The outcast",
+      "text": "An outcast fails the annual testing stone. A cousin humiliates them, and a secret lover abandons them.",
+      "must_render": ["annual trial the hero fails", "a kin humiliation in public", "a lover who leaves"]
+    },
+    {
+      "id": "r_second_path",
+      "name": "A second path",
+      "text": "In a tavern or servant yard, a retired legend offers an old herbal brew that unlocks a second path.",
+      "must_render": ["a low place", "a hidden retired master", "a brew that opens the second path"]
+    },
+    {
+      "id": "r_two_paths",
+      "name": "Both paths must advance together",
+      "text": "Physical body hardening and inner spirit or alchemical mastery. Neither path reaches its peak until the two opposing forces can merge safely in one body.",
+      "must_render": ["path one: body", "path two: spirit or craft", "a merge state neither path reaches alone"]
+    },
+    {
+      "id": "r_no_shortcuts",
+      "name": "No free shortcuts",
+      "text": "A teacher can point the way and a pill can spark a breakthrough. Neither replaces rock drills, boiling waterfalls, or thousands of basic sword swings.",
+      "must_render": ["a teacher who only points", "a consumable that only sparks", "repetition that is shown, not summarised"]
+    },
+    {
+      "id": "r_academy",
+      "name": "The academy trial",
+      "text": "Masked auctions, rival ambushes, and corrupt judges lead to the academy trial. The hero rejects elite halls for the lowest-ranked hall of misfits.",
+      "must_render": ["masked auction", "ambush by rivals", "a corrupt judge", "a choice of the worst hall"]
+    },
+    {
+      "id": "r_physical",
+      "name": "The physical core",
+      "text": "Harden bone and muscle. Master basic sword forms. Train under gravity weights; removing the weights unleashes explosive speed.",
+      "must_render": ["bone and muscle hardening", "basic forms drilled", "weighted training with a release"]
+    },
+    {
+      "id": "r_spirit",
+      "name": "The spirit and craft ladder",
+      "text": "The protagonist cultivates elemental energy and brews high-grade pills to sell behind a mask, funding further growth.",
+      "must_render": ["elemental energy", "crafted consumables of rising grade", "hidden sales funding advancement"]
+    },
+    {
+      "id": "r_bonded",
+      "name": "Bonded beast",
+      "text": "A bonded pup can merge power with the protagonist in emergencies.",
+      "must_render": ["a bonded animal", "an emergency merge"]
+    },
+    {
+      "id": "r_cost_pain",
+      "name": "Strength demands physical pain",
+      "text": "Advancement takes scorching cauldrons, bitter herbs, or the pain of fracturing and healing bones.",
+      "must_render": ["a painful process", "a physical consequence shown on the page"]
+    },
+    {
+      "id": "r_cost_clash",
+      "name": "Opposing energies clash first",
+      "text": "Without intense focus and a guiding manual, merging physical force with inner spirit can rupture the hero's core.",
+      "must_render": ["a guiding manual", "a real risk of rupture", "focus as the variable that decides it"]
+    }
+  ]
+}

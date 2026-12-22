@@ -1,0 +1,210 @@
+{
+  "callum_vane": {
+    "name": "Callum Vane",
+    "role": "protagonist",
+    "age": 17,
+    "house": "House Vane",
+    "wants": [
+      "a name that is his, not the House's",
+      "to be worth the name he was given"
+    ],
+    "fears": [
+      "that the verdict was right",
+      "that he will beg to be taken back"
+    ],
+    "secret": "As a child he heard the trial stone answer him -- once -- and told no one.",
+    "wound": "His mother was cast out for a failed furnace and died in the Marches.",
+    "voice": "Short sentences. Counts things under his breath when frightened. Never explains himself twice.",
+    "body": "Chalk-dusted palms, split knuckles, a stone harness worn under his shirt.",
+    "knows": [
+      "fact:callum_failed_trial",
+      "fact:betrothal_dissolved",
+      "fact:furnace_dormant"
+    ],
+    "must_not_know": [
+      "fact:rusk_concord_scar",
+      "fact:varro_takes_cut",
+      "fact:elise_sends_coin"
+    ],
+    "arc": {
+      "start": "believes the verdict",
+      "end": "believes his own ledger"
+    },
+    "backstory": "Raised in the east wing on promises. His mother was put out at the trial stone when her furnace would not hold, and the House said she died of the cold, which was true and also a lie. Callum swept the yard for two years to stay near the stone. He learned the exact sound it makes when it refuses a candidate, and he has never told anyone that he once heard it make a different sound for him."
+  },
+  "dorian_vane": {
+    "name": "Dorian Vane",
+    "role": "cousin, heir, first antagonist",
+    "age": 19,
+    "house": "House Vane",
+    "wants": [
+      "the charter without the wait",
+      "to be feared in a room he enters"
+    ],
+    "fears": [
+      "being ordinary",
+      "being compared to his father"
+    ],
+    "secret": "He paid a clerk to read the trial results a day early.",
+    "wound": "His father has never once praised him in public.",
+    "voice": "Warm in front of witnesses, precise when alone. Uses people's full names as a warning.",
+    "body": "Clean hands. A ring he turns when he is losing.",
+    "knows": [
+      "fact:callum_failed_trial",
+      "fact:house_vane_charter",
+      "fact:varro_takes_cut"
+    ],
+    "must_not_know": [
+      "fact:furnace_ignited"
+    ],
+    "arc": {
+      "start": "heir with nothing to prove",
+      "end": "heir with everything to lose"
+    },
+    "backstory": "Dorian was raised as the answer to a question nobody asked. He is better than Callum at every form and knows it, which is why losing to him would not matter and being replaced by him would. He bought the trial results a day early, not to cheat, but to be ready with the right words when his cousin fell."
+  },
+  "elise_hale": {
+    "name": "Elise Hale",
+    "role": "betrothed, dissolved the match",
+    "age": 18,
+    "house": "House Hale",
+    "wants": [
+      "to save her House's charter",
+      "to be forgiven without having to ask"
+    ],
+    "fears": [
+      "poverty, which she has seen",
+      "being pitied"
+    ],
+    "secret": "She still sends coin to the servants' yard anonymously, every month.",
+    "wound": "Her House's herb rights expire in three years and no one will say it aloud.",
+    "voice": "Formal, complete sentences. Says the cruellest thing in the gentlest register.",
+    "body": "Gloves indoors. A coin purse she never opens in front of anyone.",
+    "knows": [
+      "fact:betrothal_dissolved",
+      "fact:house_vane_charter"
+    ],
+    "must_not_know": [
+      "fact:furnace_ignited",
+      "fact:rusk_is_warden"
+    ],
+    "arc": {
+      "start": "chooses the charter",
+      "end": "chooses the person"
+    },
+    "backstory": "House Hale has herb rights for three more years and a debt it cannot service. Elise dissolved the betrothal because a failed furnace is a liability and she is the only one in her family who can count. She did it in public because private mercy would have looked like doubt, and doubt would have cost her House the match anyway, later and worse."
+  },
+  "gideon_rusk": {
+    "name": "Gideon Rusk",
+    "role": "the sweeper, mentor",
+    "age": 61,
+    "house": "none -- Warden's Chapter, struck from the roll",
+    "wants": [
+      "a student who will outlive him",
+      "to see one furnace hold both currents"
+    ],
+    "fears": [
+      "dying before the ledger is settled",
+      "that he broke the only candidate he taught"
+    ],
+    "secret": "He was a Concord candidate once. His furnace ruptured on purpose, to save someone.",
+    "wound": "The someone he saved became an Elder who struck him from the roll.",
+    "voice": "Monosyllables. Answers questions with worse questions. Never gives an order he cannot enforce.",
+    "body": "One eye. A hand that shakes until it holds a blade. Smells of burnt cider.",
+    "knows": [
+      "fact:furnace_dormant",
+      "fact:rusk_concord_scar",
+      "fact:rusk_is_warden"
+    ],
+    "must_not_know": [
+      "fact:elise_sends_coin"
+    ],
+    "arc": {
+      "start": "hides in a yard",
+      "end": "stands in the open"
+    },
+    "backstory": "Forty years on the Marches, then a rupture, then a yard. Rusk keeps the hounds and the brooms of House Vane and is addressed by no rank at all, which suits him. He has watched eleven candidates walk to the trial stone. He offers the brew to the one who does not beg, because begging is what the stone punishes."
+  },
+  "marius_thorne": {
+    "name": "Marius Thorne",
+    "role": "Head Elder of House Vane",
+    "age": 58,
+    "house": "House Vane",
+    "wants": [
+      "order",
+      "the charter renewed without incident"
+    ],
+    "fears": [
+      "an exception that becomes a precedent"
+    ],
+    "secret": "He signed the order that put Callum's mother out, and he remembers the date.",
+    "wound": "He was right, and it has cost him every night since.",
+    "voice": "Recites rules. Says 'we' for decisions he made alone.",
+    "body": "Ledger under one arm. A seal he touches before speaking.",
+    "knows": [
+      "fact:house_vane_charter",
+      "fact:callum_failed_trial",
+      "fact:elise_sends_coin"
+    ],
+    "must_not_know": [
+      "fact:rusk_concord_scar"
+    ],
+    "arc": {
+      "start": "the law",
+      "end": "a man who wrote the law"
+    },
+    "backstory": "Thorne has kept House Vane's charter alive for thirty years by never allowing a single exception. He put out his own sister's son's mother and wrote the date in the ledger in a steady hand. He believes the charter is the only thing standing between the House and the Marches, and he is not entirely wrong."
+  },
+  "varro": {
+    "name": "Varro",
+    "role": "Elder of the trial, corrupt judge",
+    "age": 44,
+    "house": "the Collegium",
+    "wants": [
+      "his cut of the Masked Auction",
+      "a Collegium seat that cannot be bought"
+    ],
+    "fears": [
+      "a written record of anything"
+    ],
+    "secret": "He takes a percentage of every hall seat sold, and Dorian knows it.",
+    "wound": "He was never chosen for a hall and has never said so.",
+    "voice": "Courteous. Never lies; only omits. Uses 'I am sure' as a threat.",
+    "body": "Gloves that fit. Ink on the second finger.",
+    "knows": [
+      "fact:varro_takes_cut",
+      "fact:callum_failed_trial"
+    ],
+    "must_not_know": [
+      "fact:furnace_ignited"
+    ],
+    "arc": {
+      "start": "the judge",
+      "end": "the judged"
+    },
+    "backstory": "Varro reads the trial results aloud because he likes the sound of his own impartiality. He has never taken a bribe in coin, only in seats, which he considers a different thing. He is the reason the Collegium's worst hall exists: someone has to be sold the bottom."
+  },
+  "bracken": {
+    "name": "Bracken",
+    "role": "ward-hound pup, bonded later",
+    "age": 1,
+    "house": "the yard",
+    "wants": [
+      "to be near the one who feeds it"
+    ],
+    "fears": [
+      "the dark of the kennel"
+    ],
+    "secret": "none -- it is a dog, and that is the point",
+    "wound": "the runt of a litter the House meant to drown",
+    "voice": "does not speak; is spoken to",
+    "body": "Too big for its paws. One ear that will not stand.",
+    "knows": [],
+    "must_not_know": [],
+    "arc": {
+      "start": "runt",
+      "end": "bonded"
+    },
+    "backstory": "Rusk pulled it out of the bucket. It follows Callum because Callum is the only person in the yard who is lower than it is."
+  }
+}

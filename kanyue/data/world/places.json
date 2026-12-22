@@ -1,0 +1,867 @@
+{
+  "places": [
+    {
+      "kind": "hamlet",
+      "x": 106,
+      "y": 9,
+      "state": "2",
+      "name": "Aldcot"
+    },
+    {
+      "kind": "town",
+      "x": 88,
+      "y": 80,
+      "state": "4",
+      "name": "Aldfield"
+    },
+    {
+      "kind": "port",
+      "x": 20,
+      "y": 48,
+      "state": "1",
+      "name": "Aldmouth"
+    },
+    {
+      "kind": "hamlet",
+      "x": 47,
+      "y": 68,
+      "state": "1",
+      "name": "Aldrow"
+    },
+    {
+      "kind": "capital",
+      "x": 101,
+      "y": 8,
+      "state": "2",
+      "name": "Ashcrown"
+    },
+    {
+      "kind": "port",
+      "x": 72,
+      "y": 30,
+      "state": "5",
+      "name": "Ashehaven"
+    },
+    {
+      "kind": "hamlet",
+      "x": 115,
+      "y": 21,
+      "state": "2",
+      "name": "Ashelea"
+    },
+    {
+      "kind": "town",
+      "x": 82,
+      "y": 23,
+      "state": "2",
+      "name": "Ashewick"
+    },
+    {
+      "kind": "town",
+      "x": 25,
+      "y": 50,
+      "state": "1",
+      "name": "Brambury"
+    },
+    {
+      "kind": "hamlet",
+      "x": 95,
+      "y": 14,
+      "state": "2",
+      "name": "Bramend"
+    },
+    {
+      "kind": "town",
+      "x": 102,
+      "y": 77,
+      "state": "4",
+      "name": "Bramfield"
+    },
+    {
+      "kind": "hamlet",
+      "x": 32,
+      "y": 23,
+      "state": "3",
+      "name": "Bramlea"
+    },
+    {
+      "kind": "site",
+      "x": 112,
+      "y": 45,
+      "state": "5",
+      "name": "Brammere"
+    },
+    {
+      "kind": "site",
+      "x": 103,
+      "y": 35,
+      "state": "5",
+      "name": "Bramstones"
+    },
+    {
+      "kind": "town",
+      "x": 91,
+      "y": 13,
+      "state": "2",
+      "name": "Bramwick"
+    },
+    {
+      "kind": "hamlet",
+      "x": 17,
+      "y": 28,
+      "state": "3",
+      "name": "Caldercot"
+    },
+    {
+      "kind": "town",
+      "x": 95,
+      "y": 45,
+      "state": "5",
+      "name": "Calderham"
+    },
+    {
+      "kind": "port",
+      "x": 38,
+      "y": 53,
+      "state": "1",
+      "name": "Caldermouth"
+    },
+    {
+      "kind": "outpost",
+      "x": 18,
+      "y": 47,
+      "state": "1",
+      "name": "Calderpost"
+    },
+    {
+      "kind": "hamlet",
+      "x": 80,
+      "y": 14,
+      "state": "2",
+      "name": "Calderrow"
+    },
+    {
+      "kind": "town",
+      "x": 72,
+      "y": 35,
+      "state": "5",
+      "name": "Calderworth"
+    },
+    {
+      "kind": "site",
+      "x": 107,
+      "y": 40,
+      "state": "5",
+      "name": "Cullbarrow"
+    },
+    {
+      "kind": "town",
+      "x": 56,
+      "y": 46,
+      "state": "1",
+      "name": "Cullbury"
+    },
+    {
+      "kind": "city",
+      "x": 58,
+      "y": 5,
+      "state": "3",
+      "name": "Cullhall"
+    },
+    {
+      "kind": "port",
+      "x": 43,
+      "y": 88,
+      "state": "1",
+      "name": "Cullhaven"
+    },
+    {
+      "kind": "hamlet",
+      "x": 52,
+      "y": 34,
+      "state": "1",
+      "name": "Cullhollow"
+    },
+    {
+      "kind": "town",
+      "x": 76,
+      "y": 42,
+      "state": "5",
+      "name": "Cullthorpe"
+    },
+    {
+      "kind": "city",
+      "x": 78,
+      "y": 34,
+      "state": "5",
+      "name": "Dunbridge"
+    },
+    {
+      "kind": "town",
+      "x": 63,
+      "y": 20,
+      "state": "3",
+      "name": "Dunbury"
+    },
+    {
+      "kind": "city",
+      "x": 109,
+      "y": 68,
+      "state": "5",
+      "name": "Dunford"
+    },
+    {
+      "kind": "city",
+      "x": 65,
+      "y": 87,
+      "state": "4",
+      "name": "Dunhall"
+    },
+    {
+      "kind": "hamlet",
+      "x": 76,
+      "y": 16,
+      "state": "2",
+      "name": "Dunrow"
+    },
+    {
+      "kind": "site",
+      "x": 115,
+      "y": 40,
+      "state": "5",
+      "name": "Dunstones"
+    },
+    {
+      "kind": "town",
+      "x": 24,
+      "y": 34,
+      "state": "3",
+      "name": "Dunthorpe"
+    },
+    {
+      "kind": "town",
+      "x": 21,
+      "y": 4,
+      "state": "3",
+      "name": "Fennbury"
+    },
+    {
+      "kind": "hamlet",
+      "x": 24,
+      "y": 49,
+      "state": "1",
+      "name": "Fenncot"
+    },
+    {
+      "kind": "city",
+      "x": 39,
+      "y": 51,
+      "state": "1",
+      "name": "Fenncross"
+    },
+    {
+      "kind": "town",
+      "x": 85,
+      "y": 55,
+      "state": "5",
+      "name": "Fennfield"
+    },
+    {
+      "kind": "hamlet",
+      "x": 62,
+      "y": 20,
+      "state": "3",
+      "name": "Fennlea"
+    },
+    {
+      "kind": "site",
+      "x": 115,
+      "y": 50,
+      "state": "5",
+      "name": "Fennpit"
+    },
+    {
+      "kind": "city",
+      "x": 70,
+      "y": 20,
+      "state": "2",
+      "name": "Fennstead"
+    },
+    {
+      "kind": "town",
+      "x": 95,
+      "y": 61,
+      "state": "5",
+      "name": "Grimbury"
+    },
+    {
+      "kind": "city",
+      "x": 82,
+      "y": 4,
+      "state": "2",
+      "name": "Grimford"
+    },
+    {
+      "kind": "town",
+      "x": 111,
+      "y": 74,
+      "state": "5",
+      "name": "Grimham"
+    },
+    {
+      "kind": "hamlet",
+      "x": 59,
+      "y": 46,
+      "state": "1",
+      "name": "Grimhollow"
+    },
+    {
+      "kind": "port",
+      "x": 42,
+      "y": 67,
+      "state": "1",
+      "name": "Grimmouth"
+    },
+    {
+      "kind": "hamlet",
+      "x": 58,
+      "y": 8,
+      "state": "3",
+      "name": "Grimrow"
+    },
+    {
+      "kind": "site",
+      "x": 119,
+      "y": 55,
+      "state": "5",
+      "name": "Grimruin"
+    },
+    {
+      "kind": "site",
+      "x": 106,
+      "y": 27,
+      "state": "2",
+      "name": "Grimstones"
+    },
+    {
+      "kind": "town",
+      "x": 14,
+      "y": 57,
+      "state": "1",
+      "name": "Grimthorpe",
+      "isolated": true
+    },
+    {
+      "kind": "town",
+      "x": 84,
+      "y": 12,
+      "state": "2",
+      "name": "Harrenbury"
+    },
+    {
+      "kind": "hamlet",
+      "x": 63,
+      "y": 48,
+      "state": "1",
+      "name": "Harrenend"
+    },
+    {
+      "kind": "town",
+      "x": 63,
+      "y": 45,
+      "state": "1",
+      "name": "Harrenfield"
+    },
+    {
+      "kind": "city",
+      "x": 88,
+      "y": 21,
+      "state": "2",
+      "name": "Harrenhall"
+    },
+    {
+      "kind": "town",
+      "x": 90,
+      "y": 66,
+      "state": "5",
+      "name": "Harrenham"
+    },
+    {
+      "kind": "outpost",
+      "x": 118,
+      "y": 31,
+      "state": "2",
+      "name": "Harrenpost"
+    },
+    {
+      "kind": "hamlet",
+      "x": 19,
+      "y": 3,
+      "state": "3",
+      "name": "Harrenrow"
+    },
+    {
+      "kind": "port",
+      "x": 65,
+      "y": 17,
+      "state": "2",
+      "name": "Harrenstrand"
+    },
+    {
+      "kind": "town",
+      "x": 78,
+      "y": 18,
+      "state": "2",
+      "name": "Harrenwick"
+    },
+    {
+      "kind": "town",
+      "x": 114,
+      "y": 13,
+      "state": "2",
+      "name": "Harrenworth"
+    },
+    {
+      "kind": "capital",
+      "x": 27,
+      "y": 9,
+      "state": "3",
+      "name": "Hollowgate"
+    },
+    {
+      "kind": "hamlet",
+      "x": 35,
+      "y": 17,
+      "state": "3",
+      "name": "Holmcot"
+    },
+    {
+      "kind": "hamlet",
+      "x": 18,
+      "y": 56,
+      "state": "1",
+      "name": "Holmend",
+      "isolated": true
+    },
+    {
+      "kind": "town",
+      "x": 71,
+      "y": 86,
+      "state": "4",
+      "name": "Holmham"
+    },
+    {
+      "kind": "outpost",
+      "x": 111,
+      "y": 30,
+      "state": "2",
+      "name": "Holmwatch"
+    },
+    {
+      "kind": "town",
+      "x": 32,
+      "y": 42,
+      "state": "1",
+      "name": "Holmwick"
+    },
+    {
+      "kind": "capital",
+      "x": 86,
+      "y": 88,
+      "state": "4",
+      "name": "Kellhaven"
+    },
+    {
+      "kind": "town",
+      "x": 31,
+      "y": 18,
+      "state": "3",
+      "name": "Marrowbury"
+    },
+    {
+      "kind": "city",
+      "x": 45,
+      "y": 28,
+      "state": "3",
+      "name": "Marrowcross"
+    },
+    {
+      "kind": "town",
+      "x": 51,
+      "y": 37,
+      "state": "1",
+      "name": "Marrowham"
+    },
+    {
+      "kind": "hamlet",
+      "x": 19,
+      "y": 19,
+      "state": "3",
+      "name": "Marrowhollow"
+    },
+    {
+      "kind": "city",
+      "x": 44,
+      "y": 89,
+      "state": "1",
+      "name": "Marrowmarket"
+    },
+    {
+      "kind": "town",
+      "x": 79,
+      "y": 85,
+      "state": "4",
+      "name": "Marrowthorpe"
+    },
+    {
+      "kind": "town",
+      "x": 96,
+      "y": 72,
+      "state": "4",
+      "name": "Marrowwick"
+    },
+    {
+      "kind": "town",
+      "x": 106,
+      "y": 58,
+      "state": "5",
+      "name": "Marrowworth"
+    },
+    {
+      "kind": "town",
+      "x": 14,
+      "y": 29,
+      "state": "3",
+      "name": "Merebury"
+    },
+    {
+      "kind": "hamlet",
+      "x": 86,
+      "y": 25,
+      "state": "2",
+      "name": "Merecot"
+    },
+    {
+      "kind": "town",
+      "x": 78,
+      "y": 12,
+      "state": "2",
+      "name": "Mereham"
+    },
+    {
+      "kind": "port",
+      "x": 80,
+      "y": 7,
+      "state": "2",
+      "name": "Merehaven"
+    },
+    {
+      "kind": "town",
+      "x": 28,
+      "y": 25,
+      "state": "3",
+      "name": "Merethorpe"
+    },
+    {
+      "kind": "outpost",
+      "x": 75,
+      "y": 55,
+      "state": "1",
+      "name": "Ostbeacon"
+    },
+    {
+      "kind": "town",
+      "x": 59,
+      "y": 11,
+      "state": "3",
+      "name": "Ostham"
+    },
+    {
+      "kind": "hamlet",
+      "x": 31,
+      "y": 15,
+      "state": "3",
+      "name": "Ostrow"
+    },
+    {
+      "kind": "town",
+      "x": 119,
+      "y": 19,
+      "state": "2",
+      "name": "Ostthorpe"
+    },
+    {
+      "kind": "town",
+      "x": 22,
+      "y": 23,
+      "state": "3",
+      "name": "Ostworth"
+    },
+    {
+      "kind": "site",
+      "x": 108,
+      "y": 41,
+      "state": "5",
+      "name": "Rookbarrow"
+    },
+    {
+      "kind": "town",
+      "x": 38,
+      "y": 14,
+      "state": "3",
+      "name": "Rookbury"
+    },
+    {
+      "kind": "town",
+      "x": 94,
+      "y": 78,
+      "state": "4",
+      "name": "Rookfield"
+    },
+    {
+      "kind": "site",
+      "x": 107,
+      "y": 30,
+      "state": "2",
+      "name": "Rookshrine"
+    },
+    {
+      "kind": "town",
+      "x": 94,
+      "y": 26,
+      "state": "2",
+      "name": "Rookthorpe"
+    },
+    {
+      "kind": "outpost",
+      "x": 77,
+      "y": 63,
+      "state": "1",
+      "name": "Rookward"
+    },
+    {
+      "kind": "outpost",
+      "x": 55,
+      "y": 29,
+      "state": "1",
+      "name": "Rookwatch"
+    },
+    {
+      "kind": "town",
+      "x": 108,
+      "y": 11,
+      "state": "2",
+      "name": "Rookwick"
+    },
+    {
+      "kind": "town",
+      "x": 88,
+      "y": 73,
+      "state": "4",
+      "name": "Rookworth"
+    },
+    {
+      "kind": "city",
+      "x": 76,
+      "y": 75,
+      "state": "4",
+      "name": "Sedgecross"
+    },
+    {
+      "kind": "site",
+      "x": 119,
+      "y": 50,
+      "state": "5",
+      "name": "Sedgeruin"
+    },
+    {
+      "kind": "town",
+      "x": 84,
+      "y": 63,
+      "state": "5",
+      "name": "Sedgewick"
+    },
+    {
+      "kind": "hamlet",
+      "x": 25,
+      "y": 37,
+      "state": "3",
+      "name": "Stanhollow"
+    },
+    {
+      "kind": "outpost",
+      "x": 87,
+      "y": 29,
+      "state": "2",
+      "name": "Stanpost"
+    },
+    {
+      "kind": "town",
+      "x": 72,
+      "y": 80,
+      "state": "4",
+      "name": "Stanthorpe"
+    },
+    {
+      "kind": "hamlet",
+      "x": 39,
+      "y": 23,
+      "state": "3",
+      "name": "Thanehollow"
+    },
+    {
+      "kind": "hamlet",
+      "x": 88,
+      "y": 10,
+      "state": "2",
+      "name": "Thanelea"
+    },
+    {
+      "kind": "port",
+      "x": 11,
+      "y": 35,
+      "state": "3",
+      "name": "Thanestrand"
+    },
+    {
+      "kind": "hamlet",
+      "x": 36,
+      "y": 42,
+      "state": "1",
+      "name": "Thistleend"
+    },
+    {
+      "kind": "town",
+      "x": 41,
+      "y": 22,
+      "state": "3",
+      "name": "Thistlefield"
+    },
+    {
+      "kind": "town",
+      "x": 73,
+      "y": 28,
+      "state": "2",
+      "name": "Thistleham"
+    },
+    {
+      "kind": "port",
+      "x": 60,
+      "y": 1,
+      "state": "3",
+      "name": "Thistlehaven"
+    },
+    {
+      "kind": "hamlet",
+      "x": 97,
+      "y": 25,
+      "state": "2",
+      "name": "Thistlelea"
+    },
+    {
+      "kind": "site",
+      "x": 106,
+      "y": 30,
+      "state": "2",
+      "name": "Thistlemere"
+    },
+    {
+      "kind": "capital",
+      "x": 99,
+      "y": 53,
+      "state": "5",
+      "name": "Tidemere"
+    },
+    {
+      "kind": "capital",
+      "x": 53,
+      "y": 63,
+      "state": "1",
+      "name": "Vanehold"
+    },
+    {
+      "kind": "outpost",
+      "x": 39,
+      "y": 37,
+      "state": "1",
+      "name": "Wendbeacon"
+    },
+    {
+      "kind": "city",
+      "x": 18,
+      "y": 40,
+      "state": "3",
+      "name": "Wendbridge"
+    },
+    {
+      "kind": "hamlet",
+      "x": 47,
+      "y": 46,
+      "state": "1",
+      "name": "Wendcot"
+    },
+    {
+      "kind": "hamlet",
+      "x": 111,
+      "y": 17,
+      "state": "2",
+      "name": "Wendend"
+    },
+    {
+      "kind": "port",
+      "x": 52,
+      "y": 25,
+      "state": "3",
+      "name": "Wendquay"
+    },
+    {
+      "kind": "town",
+      "x": 45,
+      "y": 66,
+      "state": "1",
+      "name": "Wendthorpe"
+    },
+    {
+      "kind": "town",
+      "x": 101,
+      "y": 62,
+      "state": "5",
+      "name": "Wendworth"
+    },
+    {
+      "kind": "hamlet",
+      "x": 76,
+      "y": 27,
+      "state": "2",
+      "name": "Wyndend"
+    },
+    {
+      "kind": "town",
+      "x": 103,
+      "y": 68,
+      "state": "5",
+      "name": "Wyndfield"
+    },
+    {
+      "kind": "outpost",
+      "x": 25,
+      "y": 43,
+      "state": "3",
+      "name": "Wyndkeep"
+    },
+    {
+      "kind": "site",
+      "x": 119,
+      "y": 84,
+      "state": "4",
+      "name": "Wyndshrine"
+    },
+    {
+      "kind": "town",
+      "x": 46,
+      "y": 46,
+      "state": "1",
+      "name": "Wyndthorpe"
+    }
+  ]
+}

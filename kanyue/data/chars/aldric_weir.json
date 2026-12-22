@@ -1,0 +1,13 @@
+{
+  "name": "Aldric Weir",
+  "culture": "hollow-crown",
+  "role": "Collegium examiner, blade-sworn",
+  "hook": "was failed by the trial stone himself and was never told why",
+  "promote_when": "the first chapter that revisits the trial",
+  "id": "aldric_weir",
+  "home": "Hollowgate",
+  "where": "Hollowgate",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

@@ -1,0 +1,70 @@
+{
+  "facts": [
+    {
+      "id": "fact:house_vane_charter",
+      "text": "House Vane holds the Marches herb charter; it renews on the Elder's word.",
+      "public": true,
+      "since": "before"
+    },
+    {
+      "id": "fact:callum_failed_trial",
+      "text": "Callum Vane failed the trial stone in front of the House.",
+      "public": true,
+      "since": "ch-001"
+    },
+    {
+      "id": "fact:betrothal_dissolved",
+      "text": "Elise Hale dissolved her betrothal to Callum in public, the same hour.",
+      "public": true,
+      "since": "ch-001"
+    },
+    {
+      "id": "fact:furnace_dormant",
+      "text": "Callum's furnace has never held a current.",
+      "public": true,
+      "since": "ch-001"
+    },
+    {
+      "id": "fact:furnace_ignited",
+      "text": "Callum's furnace lit for the first time after the bitter brew.",
+      "public": false,
+      "since": "ch-002"
+    },
+    {
+      "id": "fact:rusk_is_warden",
+      "text": "The sweeper Gideon Rusk is a struck Warden of the Chapter.",
+      "public": false,
+      "since": "ch-002"
+    },
+    {
+      "id": "fact:rusk_concord_scar",
+      "text": "Rusk's furnace was ruptured on purpose to save another man.",
+      "public": false,
+      "since": "before"
+    },
+    {
+      "id": "fact:elise_sends_coin",
+      "text": "Elise anonymously pays coin into the servants' yard every month.",
+      "public": false,
+      "since": "ch-003"
+    },
+    {
+      "id": "fact:varro_takes_cut",
+      "text": "Varro takes a share of every Collegium hall seat sold.",
+      "public": false,
+      "since": "before"
+    },
+    {
+      "id": "fact:stone_answered_once",
+      "text": "As a child Callum heard the trial stone answer him, once.",
+      "public": false,
+      "since": "before"
+    },
+    {
+      "id": "fact:stone_harness_bought",
+      "text": "Callum owns a stone harness, bought on debt from the smith.",
+      "public": false,
+      "since": "ch-003"
+    }
+  ]
+}

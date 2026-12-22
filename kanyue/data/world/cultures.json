@@ -1,0 +1,314 @@
+{
+  "applied": {
+    "vane-march": {
+      "state": "1",
+      "label": "Vane March -- border lords of wool, iron and stone",
+      "seat": "capital",
+      "ethnicity": {
+        "descriptor": "northern European border stock",
+        "hair": "dark auburn to muddy brown, worn long or cropped short",
+        "skin": "weathered, wind-red on the cheekbones",
+        "eyes": "grey, green, hazel",
+        "build": "broad-shouldered, heavy hands, short necks",
+        "marks": "chalk dust, split knuckles, old breaks set badly"
+      },
+      "attire": {
+        "formal": "high-collared wool coat, house braid at the shoulder, boots to the knee",
+        "travel": "oiled leather over undyed wool, gaiters wrapped to the calf",
+        "war": "mail shirt under a quartered surcoat, no crest on the helm",
+        "sleep": "linen shift, wool cap, boots kept beside the bed",
+        "mourning": "undyed wool, no metal anywhere, sleeves cut short"
+      },
+      "weapons": [
+        "hand-axe",
+        "long seax",
+        "boar spear",
+        "stone harness (craft, not steel)"
+      ],
+      "greeting": "forearm to forearm; a bow is what you give a man you do not trust",
+      "customs": [
+        "a guest is fed before he is asked his business",
+        "the trial stone answers before the House speaks",
+        "a debt is named aloud or it is not a debt"
+      ],
+      "taboos": [
+        "never eat before the household has eaten",
+        "never touch another man's harness",
+        "never say a dead woman's name indoors"
+      ],
+      "palette": [
+        "slate grey",
+        "chalk white",
+        "woad blue",
+        "rust"
+      ],
+      "food": [
+        "black bread",
+        "salt pork",
+        "hard cheese",
+        "burnt cider"
+      ]
+    },
+    "ashen-reach": {
+      "state": "2",
+      "label": "Ashen Reach -- charcoal, forest and the Alembic Guild",
+      "seat": "capital",
+      "ethnicity": {
+        "descriptor": "forest and upland stock, guild-mixed",
+        "hair": "black to dark brown, often bound back against the smoke",
+        "skin": "sallow, smoke-grey at the knuckles",
+        "eyes": "brown, dark hazel",
+        "build": "lean, long-armed, stooped from low doorways",
+        "marks": "burn scars on the forearms, soot in the creases"
+      },
+      "attire": {
+        "formal": "charcoal wool, guild pin worn plainly on the left breast",
+        "travel": "hooded cloak, rope belt, satchel of samples",
+        "war": "leather jack with sewn plates, soot-blackened",
+        "sleep": "coarse shirt, no cap; boots on",
+        "mourning": "ash grey, a black cord at the wrist"
+      },
+      "weapons": [
+        "billhook",
+        "cudgel",
+        "crossbow",
+        "firepot (guild work)"
+      ],
+      "greeting": "a nod and the guild sign; talk is for indoors",
+      "customs": [
+        "a fire is never left without a name spoken to it",
+        "apprentices are silent in the presence of a working still",
+        "the Guild settles its own disputes before the House hears them"
+      ],
+      "taboos": [
+        "never spill a distillate on the ground",
+        "never bring naked flame into a drying shed",
+        "never ask a guildman what he is making"
+      ],
+      "palette": [
+        "charcoal",
+        "ash",
+        "amber",
+        "soot black"
+      ],
+      "food": [
+        "rye bread",
+        "smoked eel",
+        "mushroom pottage",
+        "bitter herb beer"
+      ]
+    },
+    "hollow-crown": {
+      "state": "3",
+      "label": "Hollow Crownlands -- court, charter and old money",
+      "seat": "capital",
+      "ethnicity": {
+        "descriptor": "court heartland, mixed by generations of marriage",
+        "hair": "fair to light brown, oiled and kept",
+        "skin": "pale, unweathered; hands kept soft",
+        "eyes": "blue, grey, pale brown",
+        "build": "tall, narrow, trained rather than worked",
+        "marks": "ink on the second finger, a seal-ring's white band"
+      },
+      "attire": {
+        "formal": "brocade coat, long sleeves, fur at the collar, gloves indoors",
+        "travel": "riding coat with a hundred buttons, gloves, no mud permitted",
+        "war": "polished plate for those who can afford it, padded jack for those who cannot",
+        "sleep": "embroidered linen, a knife under the pillow",
+        "mourning": "black wool, white gloves, a coin sewn into the hem"
+      },
+      "weapons": [
+        "longsword",
+        "parrying dagger",
+        "mace (ceremonial, and used)"
+      ],
+      "greeting": "a bow by rank, precisely measured; the depth is the message",
+      "customs": [
+        "the charter is read before any decision is argued",
+        "a favour is never refused at table and never granted after",
+        "the House speaks with one voice or not at all"
+      ],
+      "taboos": [
+        "never discuss money in the hall",
+        "never correct an Elder in front of the Collegium",
+        "never sit before the seal is set down"
+      ],
+      "palette": [
+        "deep green",
+        "gilt",
+        "bone white",
+        "blood red"
+      ],
+      "food": [
+        "white bread",
+        "roast fowl",
+        "spiced wine",
+        "sugar in small dishes"
+      ]
+    },
+    "kell-coast": {
+      "state": "4",
+      "label": "Kell Dominion -- ports, tide-law and cargo",
+      "seat": "capital",
+      "ethnicity": {
+        "descriptor": "coastal trading stock, sailors and factors",
+        "hair": "sandy to black, salt-stiff, often braided",
+        "skin": "tanned and salt-burned, freckled across the nose",
+        "eyes": "grey-blue, pale brown",
+        "build": "wiry, wide through the shoulders, short-legged and strong",
+        "marks": "tar under the nails, rope burns, a thumb worn flat"
+      },
+      "attire": {
+        "formal": "wool coat with a fur collar, seal-ring, good boots that have been at sea",
+        "travel": "tarred cloak, sea boots, a belt of small pouches",
+        "war": "brigandine and boarding axe; no shield, both hands wanted",
+        "sleep": "shirt and trousers; a hammock is a bed",
+        "mourning": "dark blue, a knot of rope at the belt"
+      },
+      "weapons": [
+        "cutlass",
+        "boarding axe",
+        "harpoon",
+        "shortbow"
+      ],
+      "greeting": "a hand on the shoulder and the other man's name; rank is for clerks",
+      "customs": [
+        "a contract is witnessed by two men and a coin",
+        "the tide decides the hour, not the lord",
+        "cargo is counted twice: once at the quay, once at the door"
+      ],
+      "taboos": [
+        "never whistle aboard",
+        "never weigh a man's word against his manifest",
+        "never sail on the turn of a feast day"
+      ],
+      "palette": [
+        "sea blue",
+        "tar black",
+        "rope brown",
+        "verdigris"
+      ],
+      "food": [
+        "salted fish",
+        "ship's biscuit",
+        "onion stew",
+        "rum cut with water"
+      ]
+    },
+    "tide-province": {
+      "state": "5",
+      "label": "Tide Provinces -- marsh, ferry and river law",
+      "seat": "capital",
+      "ethnicity": {
+        "descriptor": "marsh and river folk",
+        "hair": "dark, flat, cut at the jaw",
+        "skin": "pale with a green undertone from the water light",
+        "eyes": "brown, very dark",
+        "build": "short, deep-chested, long toes",
+        "marks": "reed cuts on the shins, mud to the knee in all seasons"
+      },
+      "attire": {
+        "formal": "good wool with shell buttons, boots dried and oiled for the occasion",
+        "travel": "oilskin over wool, wading boots to the thigh, a pole",
+        "war": "leather and a round shield; the marsh is the armour",
+        "sleep": "rough shirt, a reed mat, the door barred with a boat hook",
+        "mourning": "green-grey, a reed tied at the wrist"
+      },
+      "weapons": [
+        "spear",
+        "sling",
+        "gutting knife",
+        "boat hook"
+      ],
+      "greeting": "a raised open hand, palm out, at a distance",
+      "customs": [
+        "the ferryman is owed before the lord is owed",
+        "a body found in the water is buried where it was found",
+        "names are given at the far bank, not the near one"
+      ],
+      "taboos": [
+        "never call across water after dark",
+        "never take the last eel from a pool",
+        "never carry a fire across a ford"
+      ],
+      "palette": [
+        "reed green",
+        "silt brown",
+        "mist grey",
+        "iron"
+      ],
+      "food": [
+        "eel",
+        "reed flour cakes",
+        "duck",
+        "sour beer"
+      ]
+    }
+  },
+  "styles": {
+    "steppe-khanate": {
+      "applied": false,
+      "ethnicity": "central Asian steppe pastoralists",
+      "attire": {
+        "formal": "deel with a silk sash, fur hat by season",
+        "travel": "layered felt and leather, a whole household on horseback",
+        "war": "lamellar over quilted silk",
+        "sleep": "felt tent, boots kept on",
+        "mourning": "undyed felt, no metal, no song"
+      },
+      "weapons": [
+        "composite bow",
+        "sabre",
+        "lasso",
+        "horse-pick"
+      ],
+      "taboos": [
+        "never strike a horse's face",
+        "never step on a threshold"
+      ]
+    },
+    "imperial-east": {
+      "applied": false,
+      "ethnicity": "east Asian imperial court and scholar-gentry",
+      "attire": {
+        "formal": "layered robe with rank badge, sleeves past the wrist",
+        "travel": "short jacket, leg wraps, a staff",
+        "war": "lamellar or paper armour by rank",
+        "sleep": "cotton robe",
+        "mourning": "raw hemp, no ornament, no music"
+      },
+      "weapons": [
+        "dao",
+        "spear",
+        "crossbow",
+        "fan (as a signal)"
+      ],
+      "taboos": [
+        "never hand a blade edge-first",
+        "never write a name in red"
+      ]
+    },
+    "trade-coast": {
+      "applied": false,
+      "ethnicity": "Indian Ocean trading ports, mixed by cargo",
+      "attire": {
+        "formal": "cotton wrap with a worked border, gold at the ear",
+        "travel": "loose cotton, a cloth over the head, bare feet",
+        "war": "quilted coat, curved sword, round buckler",
+        "sleep": "cotton sheet, a mosquito frame",
+        "mourning": "white, unworked"
+      },
+      "weapons": [
+        "talwar",
+        "katar",
+        "spear",
+        "sling"
+      ],
+      "taboos": [
+        "never refuse salt once taken",
+        "never count money in a shrine"
+      ]
+    }
+  },
+  "_note": "applied cultures are canon for this serial; styles are unapplied packs for future stories, kept so the generator is reusable"
+}

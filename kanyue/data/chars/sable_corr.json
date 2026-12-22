@@ -1,0 +1,13 @@
+{
+  "name": "Sable Corr",
+  "culture": "kell-coast",
+  "role": "Alembic Guild factor at the port",
+  "hook": "will not sell to a House without a charter, and sells to hedge-born anyway",
+  "promote_when": "the first purchase of a grade-two distillate",
+  "id": "sable_corr",
+  "home": "Kellhaven",
+  "where": "Kellhaven",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

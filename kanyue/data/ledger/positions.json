@@ -1,0 +1,33 @@
+{
+  "chapters": {
+    "ch-001": {
+      "day": 1,
+      "at": {
+        "alder_tarn": "Ashcrown",
+        "aldric_weir": "Hollowgate",
+        "bracken": "Vanehold",
+        "callum_vane": "Vanehold",
+        "dorian_vane": "Vanehold",
+        "edric_sallow": "Kellhaven",
+        "elise_hale": "Vanehold",
+        "gideon_rusk": "Vanehold",
+        "hilda_marle": "Ashcrown",
+        "marius_thorne": "Vanehold",
+        "osric_vale": "Vanehold",
+        "rowan_dace": "Tidemere",
+        "sable_corr": "Kellhaven",
+        "tamsin_rook": "Vanehold",
+        "varro": "Vanehold",
+        "wren_ashby": "Vanehold"
+      }
+    },
+    "ch-002": {
+      "day": 3,
+      "at": {}
+    },
+    "ch-003": {
+      "day": 6,
+      "at": {}
+    }
+  }
+}

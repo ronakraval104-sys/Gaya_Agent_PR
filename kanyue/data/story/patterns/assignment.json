@@ -1,0 +1,31 @@
+{
+  "chapters": {
+    "ch-001": {
+      "cards": [
+        "hook-failed-trial",
+        "pow-mercy-refused",
+        "lev-gift-binds",
+        "vow-etiquette-as-threat"
+      ],
+      "ending": "end-witness-reacts"
+    },
+    "ch-002": {
+      "cards": [
+        "hook-cold-open-action",
+        "vow-debt-of-blood",
+        "cliff-cost-announced",
+        "pow-inherit-the-mess"
+      ],
+      "ending": "end-cost-named"
+    },
+    "ch-003": {
+      "cards": [
+        "escalation-cost-per-win",
+        "pos-supply-not-glory",
+        "conflict-debt-called",
+        "intro-hands-first"
+      ],
+      "ending": "end-wrong-person-hears"
+    }
+  }
+}

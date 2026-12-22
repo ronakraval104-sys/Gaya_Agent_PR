@@ -1,0 +1,1688 @@
+{
+  "cards": [
+    {
+      "id": "intro-contradiction",
+      "family": "char-intro",
+      "tags": [
+        "depth",
+        "tension"
+      ],
+      "provenance": "authored",
+      "cost_words": 50,
+      "path": "cards/intro-contradiction.md"
+    },
+    {
+      "id": "intro-hands-first",
+      "family": "char-intro",
+      "tags": [
+        "audio",
+        "concrete",
+        "silence"
+      ],
+      "provenance": "authored",
+      "cost_words": 51,
+      "path": "cards/intro-hands-first.md"
+    },
+    {
+      "id": "intro-three-beats",
+      "family": "char-intro",
+      "tags": [
+        "introduction",
+        "voice",
+        "depth",
+        "concrete"
+      ],
+      "provenance": "authored",
+      "cost_words": 58,
+      "path": "cards/intro-three-beats.md"
+    },
+    {
+      "id": "cliff-arrival",
+      "family": "cliffhanger",
+      "tags": [
+        "threat",
+        "cut"
+      ],
+      "provenance": "authored",
+      "cost_words": 49,
+      "path": "cards/cliff-arrival.md"
+    },
+    {
+      "id": "cliff-betrayal-revealed-half",
+      "family": "cliffhanger",
+      "tags": [
+        "betrayal",
+        "information"
+      ],
+      "provenance": "authored",
+      "cost_words": 66,
+      "path": "cards/cliff-betrayal-revealed-half.md"
+    },
+    {
+      "id": "cliff-cost-announced",
+      "family": "cliffhanger",
+      "tags": [
+        "sacrifice",
+        "dread"
+      ],
+      "provenance": "authored",
+      "cost_words": 59,
+      "path": "cards/cliff-cost-announced.md"
+    },
+    {
+      "id": "cliff-unanswered-question",
+      "family": "cliffhanger",
+      "tags": [
+        "retention",
+        "question",
+        "tension"
+      ],
+      "provenance": "authored",
+      "cost_words": 58,
+      "path": "cards/cliff-unanswered-question.md"
+    },
+    {
+      "id": "conflict-auction",
+      "family": "conflict",
+      "tags": [
+        "masked-auction",
+        "information"
+      ],
+      "provenance": "authored",
+      "cost_words": 57,
+      "path": "cards/conflict-auction.md"
+    },
+    {
+      "id": "conflict-debt-called",
+      "family": "conflict",
+      "tags": [
+        "economy",
+        "pressure"
+      ],
+      "provenance": "authored",
+      "cost_words": 50,
+      "path": "cards/conflict-debt-called.md"
+    },
+    {
+      "id": "conflict-public-duel",
+      "family": "conflict",
+      "tags": [
+        "the-lists",
+        "stakes",
+        "witnesses"
+      ],
+      "provenance": "authored",
+      "cost_words": 67,
+      "path": "cards/conflict-public-duel.md"
+    },
+    {
+      "id": "conflict-tribunal",
+      "family": "conflict",
+      "tags": [
+        "authority",
+        "corrupt-judge"
+      ],
+      "provenance": "authored",
+      "cost_words": 58,
+      "path": "cards/conflict-tribunal.md"
+    },
+    {
+      "id": "end-agrees-too-fast",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "threat",
+        "reversal"
+      ],
+      "provenance": "authored",
+      "cost_words": 64,
+      "path": "cards/end-agrees-too-fast.md"
+    },
+    {
+      "id": "end-appointment",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "deadline",
+        "momentum"
+      ],
+      "provenance": "authored",
+      "cost_words": 62,
+      "path": "cards/end-appointment.md"
+    },
+    {
+      "id": "end-cost-named",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "cost",
+        "dread",
+        "audio"
+      ],
+      "provenance": "authored",
+      "cost_words": 68,
+      "path": "cards/end-cost-named.md"
+    },
+    {
+      "id": "end-count-wrong",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "information",
+        "character"
+      ],
+      "provenance": "authored",
+      "cost_words": 68,
+      "path": "cards/end-count-wrong.md"
+    },
+    {
+      "id": "end-door-opens",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "arrival",
+        "escalation"
+      ],
+      "provenance": "authored",
+      "cost_words": 54,
+      "path": "cards/end-door-opens.md"
+    },
+    {
+      "id": "end-image-contradicts",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "irony",
+        "image"
+      ],
+      "provenance": "authored",
+      "cost_words": 65,
+      "path": "cards/end-image-contradicts.md"
+    },
+    {
+      "id": "end-object-misplaced",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "mystery",
+        "concrete"
+      ],
+      "provenance": "authored",
+      "cost_words": 76,
+      "path": "cards/end-object-misplaced.md"
+    },
+    {
+      "id": "end-promise-broken",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "character",
+        "shame"
+      ],
+      "provenance": "authored",
+      "cost_words": 75,
+      "path": "cards/end-promise-broken.md"
+    },
+    {
+      "id": "end-question-refused",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "information",
+        "tension"
+      ],
+      "provenance": "authored",
+      "cost_words": 77,
+      "path": "cards/end-question-refused.md"
+    },
+    {
+      "id": "end-silence-after-name",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "social",
+        "shame"
+      ],
+      "provenance": "authored",
+      "cost_words": 64,
+      "path": "cards/end-silence-after-name.md"
+    },
+    {
+      "id": "end-witness-reacts",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "witnesses",
+        "social"
+      ],
+      "provenance": "authored",
+      "cost_words": 59,
+      "path": "cards/end-witness-reacts.md"
+    },
+    {
+      "id": "end-wrong-person-hears",
+      "family": "ending",
+      "tags": [
+        "cliff",
+        "information",
+        "betrayal"
+      ],
+      "provenance": "authored",
+      "cost_words": 60,
+      "path": "cards/end-wrong-person-hears.md"
+    },
+    {
+      "id": "escalation-ally-to-antagonist",
+      "family": "escalation",
+      "tags": [
+        "betrayal",
+        "relationships"
+      ],
+      "provenance": "authored",
+      "cost_words": 54,
+      "path": "cards/escalation-ally-to-antagonist.md"
+    },
+    {
+      "id": "escalation-cost-per-win",
+      "family": "escalation",
+      "tags": [
+        "cost",
+        "progression",
+        "pacing"
+      ],
+      "provenance": "authored",
+      "cost_words": 60,
+      "path": "cards/escalation-cost-per-win.md"
+    },
+    {
+      "id": "escalation-narrowing-room",
+      "family": "escalation",
+      "tags": [
+        "pressure",
+        "space"
+      ],
+      "provenance": "authored",
+      "cost_words": 50,
+      "path": "cards/escalation-narrowing-room.md"
+    },
+    {
+      "id": "escalation-timer",
+      "family": "escalation",
+      "tags": [
+        "deadline",
+        "tension"
+      ],
+      "provenance": "authored",
+      "cost_words": 49,
+      "path": "cards/escalation-timer.md"
+    },
+    {
+      "id": "hook-cheap-stakes",
+      "family": "hook-open",
+      "tags": [
+        "grounding",
+        "object",
+        "promise"
+      ],
+      "provenance": "authored",
+      "cost_words": 63,
+      "path": "cards/hook-cheap-stakes.md"
+    },
+    {
+      "id": "hook-cold-open-action",
+      "family": "hook-open",
+      "tags": [
+        "momentum",
+        "no-setup",
+        "sensory"
+      ],
+      "provenance": "authored",
+      "cost_words": 54,
+      "path": "cards/hook-cold-open-action.md"
+    },
+    {
+      "id": "hook-crowd-verdict",
+      "family": "hook-open",
+      "tags": [
+        "shame",
+        "witnesses",
+        "social"
+      ],
+      "provenance": "authored",
+      "cost_words": 58,
+      "path": "cards/hook-crowd-verdict.md"
+    },
+    {
+      "id": "hook-failed-trial",
+      "family": "hook-open",
+      "tags": [
+        "underdog",
+        "public-failure",
+        "question"
+      ],
+      "provenance": "authored",
+      "cost_words": 58,
+      "path": "cards/hook-failed-trial.md"
+    },
+    {
+      "id": "hook-last-line-first",
+      "family": "hook-open",
+      "tags": [
+        "structure",
+        "echo",
+        "pacing",
+        "tension"
+      ],
+      "provenance": "authored",
+      "cost_words": 66,
+      "path": "cards/hook-last-line-first.md"
+    },
+    {
+      "id": "hook-number",
+      "family": "hook-open",
+      "tags": [
+        "deadline",
+        "stakes",
+        "countdown"
+      ],
+      "provenance": "authored",
+      "cost_words": 55,
+      "path": "cards/hook-number.md"
+    },
+    {
+      "id": "lev-buy-with-kindness",
+      "family": "leverage",
+      "tags": [
+        "relationships",
+        "social",
+        "depth",
+        "information"
+      ],
+      "provenance": "Chanakya Niti, on acquiring servants; public domain (pre-1900)",
+      "cost_words": 70,
+      "path": "cards/lev-buy-with-kindness.md"
+    },
+    {
+      "id": "lev-divide-the-pair",
+      "family": "leverage",
+      "tags": [
+        "betrayal",
+        "relationships",
+        "tension",
+        "stakes"
+      ],
+      "provenance": "Chanakya Niti, on breaking alliances; public domain (pre-1900)",
+      "cost_words": 72,
+      "path": "cards/lev-divide-the-pair.md"
+    },
+    {
+      "id": "lev-gift-binds",
+      "family": "leverage",
+      "tags": [
+        "social",
+        "obligation",
+        "witnesses",
+        "pressure"
+      ],
+      "provenance": "Chanakya Niti, on gifts and obligation; public domain (pre-1900)",
+      "cost_words": 53,
+      "path": "cards/lev-gift-binds.md"
+    },
+    {
+      "id": "lev-help-with-price",
+      "family": "leverage",
+      "tags": [
+        "cost",
+        "relationships",
+        "betrayal",
+        "pressure"
+      ],
+      "provenance": "Chanakya Niti, aphoristic tradition attributed to Kautilya; public domain (pre-1900)",
+      "cost_words": 60,
+      "path": "cards/lev-help-with-price.md"
+    },
+    {
+      "id": "lev-information-toll",
+      "family": "leverage",
+      "tags": [
+        "information",
+        "cost",
+        "betrayal",
+        "pacing"
+      ],
+      "provenance": "Chanakya Niti, on spies and informants; public domain (pre-1900)",
+      "cost_words": 58,
+      "path": "cards/lev-information-toll.md"
+    },
+    {
+      "id": "lev-keep-rival-poor",
+      "family": "leverage",
+      "tags": [
+        "threat",
+        "authority",
+        "cost",
+        "tension"
+      ],
+      "provenance": "Chanakya Niti, on the defeated; public domain (pre-1900)",
+      "cost_words": 57,
+      "path": "cards/lev-keep-rival-poor.md"
+    },
+    {
+      "id": "lev-letter-for-wrong-reader",
+      "family": "leverage",
+      "tags": [
+        "information",
+        "betrayal",
+        "tension",
+        "mystery"
+      ],
+      "provenance": "Chanakya Niti, on division among rivals; public domain (pre-1900)",
+      "cost_words": 72,
+      "path": "cards/lev-letter-for-wrong-reader.md"
+    },
+    {
+      "id": "lev-patience-forces-move",
+      "family": "leverage",
+      "tags": [
+        "pacing",
+        "pressure",
+        "deadline",
+        "tension"
+      ],
+      "provenance": "Chanakya Niti, on waiting out the stronger party; public domain (pre-1900)",
+      "cost_words": 59,
+      "path": "cards/lev-patience-forces-move.md"
+    },
+    {
+      "id": "lev-punishment-chosen",
+      "family": "leverage",
+      "tags": [
+        "authority",
+        "cost",
+        "public-failure",
+        "shame"
+      ],
+      "provenance": "Chanakya Niti, on punishment and its forms; public domain (pre-1900)",
+      "cost_words": 63,
+      "path": "cards/lev-punishment-chosen.md"
+    },
+    {
+      "id": "lev-rumour-clock",
+      "family": "leverage",
+      "tags": [
+        "pacing",
+        "information",
+        "deadline",
+        "escalation"
+      ],
+      "provenance": "Chanakya Niti, on rumour and reputation; public domain (pre-1900)",
+      "cost_words": 74,
+      "path": "cards/lev-rumour-clock.md"
+    },
+    {
+      "id": "lev-spy-known-and-used",
+      "family": "leverage",
+      "tags": [
+        "information",
+        "betrayal",
+        "witnesses",
+        "authority"
+      ],
+      "provenance": "Chanakya Niti, on known informers; public domain (pre-1900)",
+      "cost_words": 60,
+      "path": "cards/lev-spy-known-and-used.md"
+    },
+    {
+      "id": "pac-anticipation-beat",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "pressure",
+        "dread"
+      ],
+      "provenance": "Serial-comic establishing beat, technique only; no text or art reproduced",
+      "cost_words": 66,
+      "path": "cards/pac-anticipation-beat.md"
+    },
+    {
+      "id": "pac-callback-frame",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "cost",
+        "obligation"
+      ],
+      "provenance": "Serial-comic mirrored opening and closing image, technique only; no text or art reproduced",
+      "cost_words": 73,
+      "path": "cards/pac-callback-frame.md"
+    },
+    {
+      "id": "pac-cut-on-motion",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "pressure",
+        "dread"
+      ],
+      "provenance": "Serial-comic chapter-break on action, technique only; no text or art reproduced",
+      "cost_words": 67,
+      "path": "cards/pac-cut-on-motion.md"
+    },
+    {
+      "id": "pac-decompression",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "concrete",
+        "pressure"
+      ],
+      "provenance": "Serial-comic decompression, technique only; no text or art reproduced",
+      "cost_words": 66,
+      "path": "cards/pac-decompression.md"
+    },
+    {
+      "id": "pac-hold-the-answer",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "information",
+        "pressure"
+      ],
+      "provenance": "Serial-comic cliffhanger withholding, technique only; no text or art reproduced",
+      "cost_words": 73,
+      "path": "cards/pac-hold-the-answer.md"
+    },
+    {
+      "id": "pac-negative-space",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "dread",
+        "information"
+      ],
+      "provenance": "Serial-comic negative space / off-panel event, technique only; no text or art reproduced",
+      "cost_words": 72,
+      "path": "cards/pac-negative-space.md"
+    },
+    {
+      "id": "pac-reaction-first",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "social",
+        "witnesses"
+      ],
+      "provenance": "Serial-comic reaction-before-speech, technique only; no text or art reproduced",
+      "cost_words": 64,
+      "path": "cards/pac-reaction-first.md"
+    },
+    {
+      "id": "pac-silence-as-answer",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "relationships",
+        "authority"
+      ],
+      "provenance": "Serial-comic silent reply, technique only; no text or art reproduced",
+      "cost_words": 71,
+      "path": "cards/pac-silence-as-answer.md"
+    },
+    {
+      "id": "pac-silent-beat",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "concrete",
+        "pressure"
+      ],
+      "provenance": "Serial-comic panel rhythm, technique only; no text or art reproduced",
+      "cost_words": 74,
+      "path": "cards/pac-silent-beat.md"
+    },
+    {
+      "id": "pac-splash-image",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "concrete",
+        "audio"
+      ],
+      "provenance": "Serial-comic full-page reveal, technique only; no text or art reproduced",
+      "cost_words": 77,
+      "path": "cards/pac-splash-image.md"
+    },
+    {
+      "id": "pac-two-track-cut",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "pressure",
+        "social"
+      ],
+      "provenance": "Serial-comic cross-cutting, technique only; no text or art reproduced",
+      "cost_words": 70,
+      "path": "cards/pac-two-track-cut.md"
+    },
+    {
+      "id": "pac-withhold-face",
+      "family": "pacing",
+      "tags": [
+        "pacing",
+        "relationships",
+        "information"
+      ],
+      "provenance": "Serial-comic reaction framing, technique only; no text or art reproduced",
+      "cost_words": 71,
+      "path": "cards/pac-withhold-face.md"
+    },
+    {
+      "id": "asi-bribe-refused-loudly",
+      "family": "passage",
+      "tags": [
+        "corrupt-judge",
+        "social",
+        "witnesses",
+        "betrayal"
+      ],
+      "provenance": "Water Margin, the honest clerk; 14th c.; public domain",
+      "cost_words": 62,
+      "path": "cards/asi-bribe-refused-loudly.md"
+    },
+    {
+      "id": "asi-decide-before",
+      "family": "passage",
+      "tags": [
+        "pacing",
+        "authority",
+        "pressure",
+        "concrete"
+      ],
+      "provenance": "Hagakure, Yamamoto Tsunetomo, 1716; public domain",
+      "cost_words": 66,
+      "path": "cards/asi-decide-before.md"
+    },
+    {
+      "id": "asi-empty-fort",
+      "family": "passage",
+      "tags": [
+        "mystery",
+        "threat",
+        "information",
+        "pacing"
+      ],
+      "provenance": "Romance of the Three Kingdoms, the opened gate; 14th c.; public domain",
+      "cost_words": 66,
+      "path": "cards/asi-empty-fort.md"
+    },
+    {
+      "id": "asi-enemy-decline-seen-kindly",
+      "family": "passage",
+      "tags": [
+        "depth",
+        "cost",
+        "pacing",
+        "pity"
+      ],
+      "provenance": "The Tale of the Heike, 13th c.; public domain",
+      "cost_words": 55,
+      "path": "cards/asi-enemy-decline-seen-kindly.md"
+    },
+    {
+      "id": "asi-forced-complicity",
+      "family": "passage",
+      "tags": [
+        "betrayal",
+        "pressure",
+        "shame",
+        "stakes"
+      ],
+      "provenance": "Water Margin, the framed captain; 14th c.; public domain",
+      "cost_words": 61,
+      "path": "cards/asi-forced-complicity.md"
+    },
+    {
+      "id": "asi-impossible-by-labour",
+      "family": "passage",
+      "tags": [
+        "concrete",
+        "pacing",
+        "cost",
+        "witnesses"
+      ],
+      "provenance": "Ramayana, the bridge; Valmiki tradition; public domain",
+      "cost_words": 63,
+      "path": "cards/asi-impossible-by-labour.md"
+    },
+    {
+      "id": "asi-ledger-of-ruin",
+      "family": "passage",
+      "tags": [
+        "economy",
+        "concrete",
+        "cost",
+        "pacing"
+      ],
+      "provenance": "Dream of the Red Chamber, 18th c.; public domain",
+      "cost_words": 64,
+      "path": "cards/asi-ledger-of-ruin.md"
+    },
+    {
+      "id": "asi-losing-lord-loyalty",
+      "family": "passage",
+      "tags": [
+        "obligation",
+        "relationships",
+        "cost",
+        "sacrifice"
+      ],
+      "provenance": "Romance of the Three Kingdoms, the sealed pass; 14th c.; public domain",
+      "cost_words": 66,
+      "path": "cards/asi-losing-lord-loyalty.md"
+    },
+    {
+      "id": "asi-message-through-third-party",
+      "family": "passage",
+      "tags": [
+        "information",
+        "relationships",
+        "social",
+        "depth"
+      ],
+      "provenance": "The Tale of Genji, 11th c.; public domain",
+      "cost_words": 63,
+      "path": "cards/asi-message-through-third-party.md"
+    },
+    {
+      "id": "asi-oath-in-the-garden",
+      "family": "passage",
+      "tags": [
+        "obligation",
+        "promise",
+        "witnesses",
+        "relationships"
+      ],
+      "provenance": "Romance of the Three Kingdoms, 14th c.; public domain (Brewitt-Taylor, 1925)",
+      "cost_words": 60,
+      "path": "cards/asi-oath-in-the-garden.md"
+    },
+    {
+      "id": "asi-ritual-as-refusal",
+      "family": "passage",
+      "tags": [
+        "authority",
+        "social",
+        "witnesses",
+        "obligation"
+      ],
+      "provenance": "The Analects, Confucius, c. 400 BCE; public domain",
+      "cost_words": 58,
+      "path": "cards/asi-ritual-as-refusal.md"
+    },
+    {
+      "id": "asi-season-ends-it",
+      "family": "passage",
+      "tags": [
+        "relationships",
+        "pacing",
+        "depth",
+        "cost"
+      ],
+      "provenance": "The Tale of Genji, 11th c.; public domain",
+      "cost_words": 58,
+      "path": "cards/asi-season-ends-it.md"
+    },
+    {
+      "id": "asi-seven-releases",
+      "family": "passage",
+      "tags": [
+        "authority",
+        "relationships",
+        "cost",
+        "mercy"
+      ],
+      "provenance": "Romance of the Three Kingdoms, the released captain; 14th c.; public domain",
+      "cost_words": 61,
+      "path": "cards/asi-seven-releases.md"
+    },
+    {
+      "id": "asi-straw-arrows",
+      "family": "passage",
+      "tags": [
+        "cleverness",
+        "information",
+        "concrete",
+        "pacing"
+      ],
+      "provenance": "Romance of the Three Kingdoms, borrowed arrows; 14th c.; public domain",
+      "cost_words": 55,
+      "path": "cards/asi-straw-arrows.md"
+    },
+    {
+      "id": "asi-strike-at-certainty",
+      "family": "passage",
+      "tags": [
+        "pacing",
+        "timing",
+        "tension",
+        "concrete"
+      ],
+      "provenance": "The Book of Five Rings, on timing; Musashi; public domain",
+      "cost_words": 59,
+      "path": "cards/asi-strike-at-certainty.md"
+    },
+    {
+      "id": "asi-strong-ally-constrained",
+      "family": "passage",
+      "tags": [
+        "authority",
+        "relationships",
+        "threat",
+        "pressure"
+      ],
+      "provenance": "Journey to the West, the bound disciple; 16th c.; public domain",
+      "cost_words": 72,
+      "path": "cards/asi-strong-ally-constrained.md"
+    },
+    {
+      "id": "asi-tale-must-continue",
+      "family": "passage",
+      "tags": [
+        "pacing",
+        "deadline",
+        "escalation",
+        "tension"
+      ],
+      "provenance": "A Thousand and One Nights, framing device; public domain",
+      "cost_words": 64,
+      "path": "cards/asi-tale-must-continue.md"
+    },
+    {
+      "id": "asi-test-disguised-as-enemy",
+      "family": "passage",
+      "tags": [
+        "mystery",
+        "pacing",
+        "authority",
+        "tension"
+      ],
+      "provenance": "Journey to the West, 16th c.; public domain",
+      "cost_words": 65,
+      "path": "cards/asi-test-disguised-as-enemy.md"
+    },
+    {
+      "id": "asi-two-friends-divided",
+      "family": "passage",
+      "tags": [
+        "betrayal",
+        "relationships",
+        "tension",
+        "stakes"
+      ],
+      "provenance": "Panchatantra, c. 300 BCE; public domain",
+      "cost_words": 64,
+      "path": "cards/asi-two-friends-divided.md"
+    },
+    {
+      "id": "asi-use-the-forbidden-tool",
+      "family": "passage",
+      "tags": [
+        "cleverness",
+        "stakes",
+        "tension",
+        "public-failure"
+      ],
+      "provenance": "The Book of Five Rings, Musashi, 1645; public domain",
+      "cost_words": 64,
+      "path": "cards/asi-use-the-forbidden-tool.md"
+    },
+    {
+      "id": "eur-bare-hand-victory",
+      "family": "passage",
+      "tags": [
+        "concrete",
+        "tension",
+        "cleverness",
+        "stakes"
+      ],
+      "provenance": "Beowulf, the grip; public domain",
+      "cost_words": 62,
+      "path": "cards/eur-bare-hand-victory.md"
+    },
+    {
+      "id": "eur-burial-refused",
+      "family": "passage",
+      "tags": [
+        "authority",
+        "obligation",
+        "cost",
+        "public-failure"
+      ],
+      "provenance": "Antigone, Sophocles, 5th c. BCE; public domain",
+      "cost_words": 58,
+      "path": "cards/eur-burial-refused.md"
+    },
+    {
+      "id": "eur-charm-at-worst-moment",
+      "family": "passage",
+      "tags": [
+        "social",
+        "threat",
+        "witnesses",
+        "tension"
+      ],
+      "provenance": "Richard III, the wooing over the coffin; Shakespeare; public domain",
+      "cost_words": 57,
+      "path": "cards/eur-charm-at-worst-moment.md"
+    },
+    {
+      "id": "eur-contract-term",
+      "family": "passage",
+      "tags": [
+        "promise",
+        "cost",
+        "mystery",
+        "dread"
+      ],
+      "provenance": "Doctor Faustus, Marlowe, 1592; public domain",
+      "cost_words": 56,
+      "path": "cards/eur-contract-term.md"
+    },
+    {
+      "id": "eur-crew-wont-obey",
+      "family": "passage",
+      "tags": [
+        "authority",
+        "cost",
+        "pressure",
+        "relationships"
+      ],
+      "provenance": "The Odyssey, the bag and the cattle; Homer; public domain",
+      "cost_words": 58,
+      "path": "cards/eur-crew-wont-obey.md"
+    },
+    {
+      "id": "eur-crown-refused",
+      "family": "passage",
+      "tags": [
+        "authority",
+        "witnesses",
+        "social",
+        "tension"
+      ],
+      "provenance": "Julius Caesar, the offered crown; Shakespeare; public domain",
+      "cost_words": 57,
+      "path": "cards/eur-crown-refused.md"
+    },
+    {
+      "id": "eur-delay-at-the-door",
+      "family": "passage",
+      "tags": [
+        "pacing",
+        "pressure",
+        "deadline",
+        "frustration"
+      ],
+      "provenance": "The Odyssey, Homer, 8th c. BCE; public domain",
+      "cost_words": 58,
+      "path": "cards/eur-delay-at-the-door.md"
+    },
+    {
+      "id": "eur-false-name",
+      "family": "passage",
+      "tags": [
+        "identity",
+        "mystery",
+        "cost",
+        "information"
+      ],
+      "provenance": "The Odyssey, the name given in the cave; Homer; public domain",
+      "cost_words": 67,
+      "path": "cards/eur-false-name.md"
+    },
+    {
+      "id": "eur-guest-right",
+      "family": "passage",
+      "tags": [
+        "social",
+        "betrayal",
+        "pressure",
+        "concrete"
+      ],
+      "provenance": "Macbeth, the guest under the roof; Shakespeare; public domain",
+      "cost_words": 61,
+      "path": "cards/eur-guest-right.md"
+    },
+    {
+      "id": "eur-hall-boast",
+      "family": "passage",
+      "tags": [
+        "witnesses",
+        "stakes",
+        "public-failure",
+        "pride"
+      ],
+      "provenance": "Beowulf, Old English epic, c. 1000; public domain",
+      "cost_words": 60,
+      "path": "cards/eur-hall-boast.md"
+    },
+    {
+      "id": "eur-help-at-a-price",
+      "family": "passage",
+      "tags": [
+        "betrayal",
+        "cost",
+        "relationships",
+        "cleverness"
+      ],
+      "provenance": "Medea, Euripides, 5th c. BCE; public domain",
+      "cost_words": 56,
+      "path": "cards/eur-help-at-a-price.md"
+    },
+    {
+      "id": "eur-horn-too-late",
+      "family": "passage",
+      "tags": [
+        "pride",
+        "deadline",
+        "cost",
+        "public-failure"
+      ],
+      "provenance": "The Song of Roland, the horn; public domain",
+      "cost_words": 66,
+      "path": "cards/eur-horn-too-late.md"
+    },
+    {
+      "id": "eur-house-becomes-battlefield",
+      "family": "passage",
+      "tags": [
+        "concrete",
+        "pressure",
+        "cost",
+        "sacrifice"
+      ],
+      "provenance": "Njal's Saga, the burning; public domain",
+      "cost_words": 64,
+      "path": "cards/eur-house-becomes-battlefield.md"
+    },
+    {
+      "id": "eur-mask-sustained",
+      "family": "passage",
+      "tags": [
+        "identity",
+        "social",
+        "mystery",
+        "pressure"
+      ],
+      "provenance": "The Faerie Queene, Spenser, 1590; public domain",
+      "cost_words": 58,
+      "path": "cards/eur-mask-sustained.md"
+    },
+    {
+      "id": "eur-play-within",
+      "family": "passage",
+      "tags": [
+        "information",
+        "witnesses",
+        "tension",
+        "social"
+      ],
+      "provenance": "Hamlet, the performance; Shakespeare; public domain",
+      "cost_words": 60,
+      "path": "cards/eur-play-within.md"
+    },
+    {
+      "id": "eur-prophecy-hinged",
+      "family": "passage",
+      "tags": [
+        "mystery",
+        "promise",
+        "tension",
+        "authority"
+      ],
+      "provenance": "Macbeth, the prophecies; Shakespeare; public domain",
+      "cost_words": 60,
+      "path": "cards/eur-prophecy-hinged.md"
+    },
+    {
+      "id": "eur-question-not-stopped",
+      "family": "passage",
+      "tags": [
+        "information",
+        "mystery",
+        "tension",
+        "authority"
+      ],
+      "provenance": "Oedipus Rex, Sophocles, 5th c. BCE; public domain",
+      "cost_words": 67,
+      "path": "cards/eur-question-not-stopped.md"
+    },
+    {
+      "id": "eur-rearguard-sacrifice",
+      "family": "passage",
+      "tags": [
+        "sacrifice",
+        "cost",
+        "stakes",
+        "pacing"
+      ],
+      "provenance": "The Song of Roland, 12th c.; public domain",
+      "cost_words": 61,
+      "path": "cards/eur-rearguard-sacrifice.md"
+    },
+    {
+      "id": "eur-settlement-that-feeds",
+      "family": "passage",
+      "tags": [
+        "authority",
+        "betrayal",
+        "legal",
+        "pressure"
+      ],
+      "provenance": "Njal's Saga, Icelandic saga, 13th c.; public domain",
+      "cost_words": 62,
+      "path": "cards/eur-settlement-that-feeds.md"
+    },
+    {
+      "id": "eur-sibling-refuses",
+      "family": "passage",
+      "tags": [
+        "relationships",
+        "coward",
+        "depth",
+        "shame"
+      ],
+      "provenance": "Antigone, the sister's answer; Sophocles; public domain",
+      "cost_words": 48,
+      "path": "cards/eur-sibling-refuses.md"
+    },
+    {
+      "id": "eur-staged-temptation",
+      "family": "passage",
+      "tags": [
+        "betrayal",
+        "relationships",
+        "social",
+        "tension"
+      ],
+      "provenance": "The Decameron, Boccaccio, 14th c.; public domain",
+      "cost_words": 63,
+      "path": "cards/eur-staged-temptation.md"
+    },
+    {
+      "id": "eur-third-wish-literal",
+      "family": "passage",
+      "tags": [
+        "promise",
+        "humour",
+        "cost",
+        "concrete"
+      ],
+      "provenance": "Grimm's household tales, 1812; public domain",
+      "cost_words": 58,
+      "path": "cards/eur-third-wish-literal.md"
+    },
+    {
+      "id": "pos-alliance-of-enemies",
+      "family": "position",
+      "tags": [
+        "relationships",
+        "betrayal",
+        "tension",
+        "pressure"
+      ],
+      "provenance": "The Art of War, on alliances; public domain (Giles, 1910)",
+      "cost_words": 58,
+      "path": "cards/pos-alliance-of-enemies.md"
+    },
+    {
+      "id": "pos-empty-gate",
+      "family": "position",
+      "tags": [
+        "mystery",
+        "threat",
+        "tension",
+        "information"
+      ],
+      "provenance": "The Art of War, on appearing weak; public domain (Giles, 1910)",
+      "cost_words": 60,
+      "path": "cards/pos-empty-gate.md"
+    },
+    {
+      "id": "pos-feint-costs-real",
+      "family": "position",
+      "tags": [
+        "cost",
+        "information",
+        "stakes",
+        "tension"
+      ],
+      "provenance": "The Art of War, on deception; public domain (Giles, 1910)",
+      "cost_words": 73,
+      "path": "cards/pos-feint-costs-real.md"
+    },
+    {
+      "id": "pos-five-errors",
+      "family": "position",
+      "tags": [
+        "depth",
+        "authority",
+        "tension",
+        "pacing"
+      ],
+      "provenance": "The Art of War, on the five errors; public domain (Giles, 1910)",
+      "cost_words": 68,
+      "path": "cards/pos-five-errors.md"
+    },
+    {
+      "id": "pos-ground-no-retreat",
+      "family": "position",
+      "tags": [
+        "pressure",
+        "stakes",
+        "tension",
+        "pacing"
+      ],
+      "provenance": "The Art of War, on death ground; public domain (Giles, 1910)",
+      "cost_words": 67,
+      "path": "cards/pos-ground-no-retreat.md"
+    },
+    {
+      "id": "pos-know-the-judge",
+      "family": "position",
+      "tags": [
+        "authority",
+        "corrupt-judge",
+        "information",
+        "social"
+      ],
+      "provenance": "The Art of War, on knowing the opponent; public domain (Giles, 1910)",
+      "cost_words": 61,
+      "path": "cards/pos-know-the-judge.md"
+    },
+    {
+      "id": "pos-long-road",
+      "family": "position",
+      "tags": [
+        "deadline",
+        "cost",
+        "stakes",
+        "pacing"
+      ],
+      "provenance": "The Art of War, on routes; public domain (Giles, 1910)",
+      "cost_words": 58,
+      "path": "cards/pos-long-road.md"
+    },
+    {
+      "id": "pos-lost-before-start",
+      "family": "position",
+      "tags": [
+        "pacing",
+        "pressure",
+        "stakes",
+        "authority"
+      ],
+      "provenance": "The Art of War, Sun Tzu; public domain (Giles translation, 1910)",
+      "cost_words": 68,
+      "path": "cards/pos-lost-before-start.md"
+    },
+    {
+      "id": "pos-season-forces-hand",
+      "family": "position",
+      "tags": [
+        "deadline",
+        "pressure",
+        "concrete",
+        "pacing"
+      ],
+      "provenance": "The Art of War, on seasons and terrain; public domain (Giles, 1910)",
+      "cost_words": 64,
+      "path": "cards/pos-season-forces-hand.md"
+    },
+    {
+      "id": "pos-supply-not-glory",
+      "family": "position",
+      "tags": [
+        "concrete",
+        "pacing",
+        "cost",
+        "pressure"
+      ],
+      "provenance": "The Art of War, on provisioning; public domain (Giles, 1910)",
+      "cost_words": 63,
+      "path": "cards/pos-supply-not-glory.md"
+    },
+    {
+      "id": "pos-win-without-contact",
+      "family": "position",
+      "tags": [
+        "information",
+        "threat",
+        "stakes",
+        "pacing"
+      ],
+      "provenance": "The Art of War, on attacking what the enemy must defend; public domain (Giles, 1910)",
+      "cost_words": 73,
+      "path": "cards/pos-win-without-contact.md"
+    },
+    {
+      "id": "pow-advisor-dangerous",
+      "family": "power",
+      "tags": [
+        "information",
+        "betrayal",
+        "authority",
+        "tension"
+      ],
+      "provenance": "The Prince, on counsellors; public domain",
+      "cost_words": 69,
+      "path": "cards/pow-advisor-dangerous.md"
+    },
+    {
+      "id": "pow-borrowed-strength",
+      "family": "power",
+      "tags": [
+        "cost",
+        "relationships",
+        "pressure",
+        "stakes"
+      ],
+      "provenance": "The Prince, on auxiliaries and mercenaries; public domain",
+      "cost_words": 72,
+      "path": "cards/pow-borrowed-strength.md"
+    },
+    {
+      "id": "pow-disarm-called-peace",
+      "family": "power",
+      "tags": [
+        "authority",
+        "threat",
+        "betrayal",
+        "social"
+      ],
+      "provenance": "The Prince, on disarming subjects; public domain",
+      "cost_words": 63,
+      "path": "cards/pow-disarm-called-peace.md"
+    },
+    {
+      "id": "pow-fortify-or-flatter",
+      "family": "power",
+      "tags": [
+        "pacing",
+        "authority",
+        "threat",
+        "cost"
+      ],
+      "provenance": "The Prince, on fortresses and goodwill; public domain",
+      "cost_words": 63,
+      "path": "cards/pow-fortify-or-flatter.md"
+    },
+    {
+      "id": "pow-half-measure-pays",
+      "family": "power",
+      "tags": [
+        "cost",
+        "escalation",
+        "tension",
+        "stakes"
+      ],
+      "provenance": "The Prince, on doing necessary injury at once; public domain",
+      "cost_words": 69,
+      "path": "cards/pow-half-measure-pays.md"
+    },
+    {
+      "id": "pow-inherit-the-mess",
+      "family": "power",
+      "tags": [
+        "obligation",
+        "promise",
+        "authority",
+        "cost"
+      ],
+      "provenance": "The Prince, on inheriting a state's obligations; public domain",
+      "cost_words": 59,
+      "path": "cards/pow-inherit-the-mess.md"
+    },
+    {
+      "id": "pow-mercy-refused",
+      "family": "power",
+      "tags": [
+        "social",
+        "threat",
+        "shame",
+        "witnesses"
+      ],
+      "provenance": "The Prince, on mercy and its reputation; public domain",
+      "cost_words": 57,
+      "path": "cards/pow-mercy-refused.md"
+    },
+    {
+      "id": "pow-patron-must-punish",
+      "family": "power",
+      "tags": [
+        "authority",
+        "public-failure",
+        "cost",
+        "witnesses"
+      ],
+      "provenance": "The Prince, Machiavelli (1513); public domain",
+      "cost_words": 70,
+      "path": "cards/pow-patron-must-punish.md"
+    },
+    {
+      "id": "pow-priced-fear-or-love",
+      "family": "power",
+      "tags": [
+        "authority",
+        "social",
+        "pressure",
+        "depth"
+      ],
+      "provenance": "The Prince, on fear and love; public domain",
+      "cost_words": 57,
+      "path": "cards/pow-priced-fear-or-love.md"
+    },
+    {
+      "id": "pow-public-gesture",
+      "family": "power",
+      "tags": [
+        "social",
+        "witnesses",
+        "authority",
+        "audio"
+      ],
+      "provenance": "The Prince, on the appearance of virtue; public domain",
+      "cost_words": 68,
+      "path": "cards/pow-public-gesture.md"
+    },
+    {
+      "id": "reveal-timing-late",
+      "family": "reveal",
+      "tags": [
+        "secret",
+        "pacing"
+      ],
+      "provenance": "authored",
+      "cost_words": 55,
+      "path": "cards/reveal-timing-late.md"
+    },
+    {
+      "id": "reveal-witness-advantage",
+      "family": "reveal",
+      "tags": [
+        "power",
+        "information"
+      ],
+      "provenance": "authored",
+      "cost_words": 63,
+      "path": "cards/reveal-witness-advantage.md"
+    },
+    {
+      "id": "reveal-wrong-person",
+      "family": "reveal",
+      "tags": [
+        "identity",
+        "mask"
+      ],
+      "provenance": "authored",
+      "cost_words": 51,
+      "path": "cards/reveal-wrong-person.md"
+    },
+    {
+      "id": "vow-boon-with-crack",
+      "family": "vow",
+      "tags": [
+        "object",
+        "mystery",
+        "promise",
+        "information"
+      ],
+      "provenance": "Mahabharata, boon-granting convention; public domain (pre-1900)",
+      "cost_words": 79,
+      "path": "cards/vow-boon-with-crack.md"
+    },
+    {
+      "id": "vow-contest-hidden-condition",
+      "family": "vow",
+      "tags": [
+        "deadline",
+        "mystery",
+        "public-failure",
+        "stakes"
+      ],
+      "provenance": "Mahabharata, the archery contest; public domain (pre-1900)",
+      "cost_words": 60,
+      "path": "cards/vow-contest-hidden-condition.md"
+    },
+    {
+      "id": "vow-counsel-ignored-well",
+      "family": "vow",
+      "tags": [
+        "authority",
+        "tension",
+        "depth",
+        "pacing"
+      ],
+      "provenance": "Mahabharata, counsel scenes; public domain (pre-1900)",
+      "cost_words": 61,
+      "path": "cards/vow-counsel-ignored-well.md"
+    },
+    {
+      "id": "vow-debt-of-blood",
+      "family": "vow",
+      "tags": [
+        "obligation",
+        "relationships",
+        "cost",
+        "pressure"
+      ],
+      "provenance": "Mahabharata, life-debt convention; public domain (pre-1900)",
+      "cost_words": 73,
+      "path": "cards/vow-debt-of-blood.md"
+    },
+    {
+      "id": "vow-disguise-costs",
+      "family": "vow",
+      "tags": [
+        "identity",
+        "shame",
+        "social",
+        "depth"
+      ],
+      "provenance": "Mahabharata, year of concealment; public domain (pre-1900)",
+      "cost_words": 78,
+      "path": "cards/vow-disguise-costs.md"
+    },
+    {
+      "id": "vow-elders-silence",
+      "family": "vow",
+      "tags": [
+        "authority",
+        "corrupt-judge",
+        "witnesses",
+        "social"
+      ],
+      "provenance": "Mahabharata, the elder's silence; public domain (pre-1900)",
+      "cost_words": 81,
+      "path": "cards/vow-elders-silence.md"
+    },
+    {
+      "id": "vow-etiquette-as-threat",
+      "family": "vow",
+      "tags": [
+        "social",
+        "threat",
+        "tension",
+        "witnesses"
+      ],
+      "provenance": "Mahabharata, courteous declaration of war; public domain (pre-1900)",
+      "cost_words": 63,
+      "path": "cards/vow-etiquette-as-threat.md"
+    },
+    {
+      "id": "vow-exile-chosen",
+      "family": "vow",
+      "tags": [
+        "cost",
+        "pacing",
+        "stakes",
+        "promise"
+      ],
+      "provenance": "Mahabharata, exile books; public domain (pre-1900)",
+      "cost_words": 69,
+      "path": "cards/vow-exile-chosen.md"
+    },
+    {
+      "id": "vow-over-protest",
+      "family": "vow",
+      "tags": [
+        "obligation",
+        "witnesses",
+        "cost",
+        "promise"
+      ],
+      "provenance": "Mahabharata, Sanskrit epic, Vyasa tradition; public domain (pre-1900)",
+      "cost_words": 92,
+      "path": "cards/vow-over-protest.md"
+    },
+    {
+      "id": "vow-refusal-is-law",
+      "family": "vow",
+      "tags": [
+        "authority",
+        "threat",
+        "public-failure",
+        "tension"
+      ],
+      "provenance": "Mahabharata, the assembly refusal; public domain (pre-1900)",
+      "cost_words": 75,
+      "path": "cards/vow-refusal-is-law.md"
+    },
+    {
+      "id": "vow-stake-not-his",
+      "family": "vow",
+      "tags": [
+        "stakes",
+        "shame",
+        "witnesses",
+        "pressure"
+      ],
+      "provenance": "Mahabharata, dice hall sequence; public domain (pre-1900)",
+      "cost_words": 81,
+      "path": "cards/vow-stake-not-his.md"
+    },
+    {
+      "id": "vow-wronged-ally-collects",
+      "family": "vow",
+      "tags": [
+        "betrayal",
+        "pressure",
+        "relationships",
+        "cost"
+      ],
+      "provenance": "Mahabharata, alliance and grievance; public domain (pre-1900)",
+      "cost_words": 74,
+      "path": "cards/vow-wronged-ally-collects.md"
+    }
+  ]
+}

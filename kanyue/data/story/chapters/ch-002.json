@@ -1,0 +1,32 @@
+{
+  "id": "ch-002",
+  "arc": "arc-01",
+  "number": 2,
+  "name": "Bitter Root",
+  "plot": "Callum drinks and his furnace lights for the first time -- badly, and at a cost he can feel in his teeth. Rusk stops pretending to be a sweeper and explains almost nothing. By dawn Callum understands that the pain is the price, not the accident, and that Rusk was once more than he is now.",
+  "pov": "callum_vane",
+  "cast": [
+    "callum_vane",
+    "gideon_rusk",
+    "bracken"
+  ],
+  "requires": [
+    "fact:callum_failed_trial"
+  ],
+  "produces": [
+    "fact:furnace_ignited",
+    "fact:rusk_is_warden"
+  ],
+  "promises_open": [
+    "p:concord"
+  ],
+  "promises_close": [],
+  "must_render_rules": [
+    "r_two_paths",
+    "r_cost_pain",
+    "r_cost_clash",
+    "r_bonded"
+  ],
+  "end_on": "Rusk names the thing Callum is now carrying: a furnace with two doors, one of them nailed shut",
+  "words_target": 1650
+}

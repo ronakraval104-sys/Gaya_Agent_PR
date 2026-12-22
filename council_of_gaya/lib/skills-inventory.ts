@@ -67,7 +67,12 @@ export const SKILLS: SkillDef[] = [
   { slug: "testing-tool-evaluator",   label: "Tool Evaluator",           domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
   { slug: "procedural-3d-modeling",   label: "Procedural 3D Modeling",   domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
   { slug: "game-monetization-strategy",label:"Game Monetization Strategy",domain:"specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
-  { slug: "edgeparse",                label: "EdgeParse PDF Engine",     domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" }
+  { slug: "edgeparse",                label: "EdgeParse PDF Engine",     domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
+
+  // ─── STORY, WORLDBUILDING & CONTINUITY (KANYUE) ───
+  { slug: "kanyue-story-engine",      label: "Kanyue Story Engine",      domain: "story",    ownerSeat: "kanyue",   tier: "always-on" },
+  { slug: "kanyue-audiobook-export",  label: "Audiobook Script Export",  domain: "audiobook",ownerSeat: "kanyue",   tier: "always-on" },
+  { slug: "kanyue-storyboard-export", label: "Video Storyboard Export",  domain: "screenplay",ownerSeat: "kanyue",  tier: "always-on" }
 ];
 
 export const ALWAYS_ON = SKILLS.filter(s => s.tier === "always-on");

@@ -1,0 +1,47 @@
+{
+  "name": "Gideon Rusk",
+  "kind": "human",
+  "culture": "ashen-reach",
+  "role": "the sweeper; struck from the Warden's roll",
+  "age": 61,
+  "look": {
+    "build": "wiry and bent, and quicker than anything that bent should be",
+    "face": "one eye, and the scar argues with the beard",
+    "hair": "grey, cut with a knife, the beard uneven",
+    "eyes": "the one that remains is pale and does not blink when it should",
+    "hands": "shakes until it holds a blade, then does not",
+    "marks": "burn scars to the elbow in the pattern of a splash"
+  },
+  "kit": [
+    "a broom",
+    "a short blade worn under the coat",
+    "a flask of burnt cider"
+  ],
+  "wardrobe": {
+    "formal": "a Warden's coat with the chapter-badge cut away, the holes intact",
+    "travel": "the same coat, a rope belt added",
+    "war": "no armour; he has opinions about armour",
+    "sleep": "fully dressed, on the floor, near the door",
+    "mourning": "the coat worn inside out, deliberately, for one day"
+  },
+  "props": [
+    "the cut-away badge",
+    "the flask",
+    "the broom he does not need"
+  ],
+  "id": "gideon_rusk",
+  "home": "Ashcrown",
+  "where": "Vanehold",
+  "depth": "deep",
+  "visual": {
+    "prompt_seed": 75371,
+    "framing": "three-quarter portrait, medieval European, no text in image",
+    "wardrobe_variants": [
+      "formal",
+      "travel",
+      "war",
+      "sleep",
+      "mourning"
+    ]
+  }
+}

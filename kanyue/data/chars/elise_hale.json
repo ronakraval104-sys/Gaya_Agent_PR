@@ -1,0 +1,47 @@
+{
+  "name": "Elise Hale",
+  "kind": "human",
+  "culture": "hollow-crown",
+  "role": "betrothed, dissolved the match the same hour",
+  "age": 18,
+  "look": {
+    "build": "straight-backed, still; she has been trained not to fidget",
+    "face": "composed; the mouth does the work the eyes refuse",
+    "hair": "fair brown, pinned by a maid in the morning and never touched again",
+    "eyes": "pale brown, steady, unreadable by design",
+    "hands": "gloved indoors; the left ring finger has a paler band than the rest",
+    "marks": "a small burn on the wrist from sealing wax"
+  },
+  "kit": [
+    "a coin purse she never opens in front of anyone",
+    "a seal",
+    "a written list of House Hale's obligations"
+  ],
+  "wardrobe": {
+    "formal": "deep green, gloves, a fur collar that is hers and not her father's",
+    "travel": "a riding coat with too many buttons; she counts them",
+    "war": "she has never been in a war and does not pretend otherwise",
+    "sleep": "linen and a lamp left burning",
+    "mourning": "black, and the gloves changed to white"
+  },
+  "props": [
+    "the purse",
+    "the seal",
+    "a wax seal with his name scratched off"
+  ],
+  "id": "elise_hale",
+  "home": "Hollowgate",
+  "where": "Vanehold",
+  "depth": "deep",
+  "visual": {
+    "prompt_seed": 8511,
+    "framing": "three-quarter portrait, medieval European, no text in image",
+    "wardrobe_variants": [
+      "formal",
+      "travel",
+      "war",
+      "sleep",
+      "mourning"
+    ]
+  }
+}

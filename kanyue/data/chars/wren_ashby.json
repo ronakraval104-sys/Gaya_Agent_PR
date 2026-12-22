@@ -1,0 +1,13 @@
+{
+  "name": "Wren Ashby",
+  "culture": "vane-march",
+  "role": "steward of House Vane",
+  "hook": "keeps three sets of accounts: the one shown, the one true, and the one she keeps for herself",
+  "promote_when": "the first chapter where money has to be traced",
+  "id": "wren_ashby",
+  "home": "Vanehold",
+  "where": "Vanehold",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

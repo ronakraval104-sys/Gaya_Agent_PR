@@ -1,0 +1,47 @@
+{
+  "name": "Varro",
+  "kind": "human",
+  "culture": "hollow-crown",
+  "role": "Elder of the trial; the Collegium's judge",
+  "age": 44,
+  "look": {
+    "build": "trim, precise, moves like a man who pays for his boots",
+    "face": "courteous; nothing in it is ever wasted",
+    "hair": "black, greying at the temple only",
+    "eyes": "dark; he watches the room, not the speaker",
+    "hands": "gloves that fit; ink on the second finger, kept clean",
+    "marks": "a small Collegium mark behind the left ear"
+  },
+  "kit": [
+    "a judge's rod",
+    "gloves",
+    "a book of the trial's forms"
+  ],
+  "wardrobe": {
+    "formal": "Collegium black with a single silver thread at the cuff",
+    "travel": "black wool, a hood, no ornament a thief would want",
+    "war": "a judge does not go to war; he signs for it",
+    "sleep": "plain linen, and the door locked from the inside",
+    "mourning": "black on black, with a white stitch at the collar"
+  },
+  "props": [
+    "the rod",
+    "the book of forms",
+    "a letter he has not sent"
+  ],
+  "id": "varro",
+  "home": "Hollowgate",
+  "where": "Vanehold",
+  "depth": "deep",
+  "visual": {
+    "prompt_seed": 69939,
+    "framing": "three-quarter portrait, medieval European, no text in image",
+    "wardrobe_variants": [
+      "formal",
+      "travel",
+      "war",
+      "sleep",
+      "mourning"
+    ]
+  }
+}

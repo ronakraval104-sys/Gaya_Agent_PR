@@ -1,4 +1,4 @@
-export type CouncilSeatId = "logos" | "bob" | "freya" | "tvashtar";
+export type CouncilSeatId = "logos" | "bob" | "freya" | "tvashtar" | "kanyue";
 
 export interface CouncilSeat {
   id: CouncilSeatId;
@@ -22,7 +22,7 @@ export const COUNCIL: CouncilSeat[] = [
     id: "bob",
     codename: "Bob",
     role: "Hands // Precision Builder & Execution Engine",
-    angleDeg: 90,
+    angleDeg: 72,
     domain: ["build", "dev", "deploy", "backend", "data", "infra"],
     avatarIcon: "🔨"
   },
@@ -30,7 +30,7 @@ export const COUNCIL: CouncilSeat[] = [
     id: "freya",
     codename: "Freya",
     role: "Heart // Polymath Designer & Visual Seer",
-    angleDeg: 180,
+    angleDeg: 144,
     domain: ["design", "brand", "content", "social", "creative", "ui-ux"],
     avatarIcon: "✨"
   },
@@ -38,8 +38,16 @@ export const COUNCIL: CouncilSeat[] = [
     id: "tvashtar",
     codename: "Tvashtar",
     role: "Craftsman // Systems Architect & Toolkeeper",
-    angleDeg: 270,
+    angleDeg: 216,
     domain: ["tools", "gis", "xr", "visionos", "specialty", "mcp"],
     avatarIcon: "⚙️"
+  },
+  {
+    id: "kanyue",
+    codename: "Kanyue",
+    role: "Voice of Worlds // Story, Audiobook & 3,000-Ep Continuity",
+    angleDeg: 288,
+    domain: ["story", "worldbuilding", "audiobook", "screenplay", "continuity"],
+    avatarIcon: "📜"
   }
 ];

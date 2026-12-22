@@ -1,0 +1,13 @@
+{
+  "name": "Edric Sallow",
+  "culture": "kell-coast",
+  "role": "stablemaster at the capital",
+  "hook": "sells horses to both sides of a feud and calls it bookkeeping",
+  "promote_when": "the first chapter that requires a horse to be borrowed",
+  "id": "edric_sallow",
+  "home": "Kellhaven",
+  "where": "Kellhaven",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

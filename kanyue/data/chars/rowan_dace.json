@@ -1,0 +1,13 @@
+{
+  "name": "Rowan Dace",
+  "culture": "tide-province",
+  "role": "ferryman on the west crossing",
+  "hook": "charges a coin, a promise, or a secret, and prefers the last",
+  "promote_when": "the first crossing that matters",
+  "id": "rowan_dace",
+  "home": "Tidemere",
+  "where": "Tidemere",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

@@ -1,0 +1,1345 @@
+{
+  "series": {
+    "title": "The Bitter Cup",
+    "profile": "audio_novel",
+    "planned_episodes": 1000,
+    "arc_size": 50,
+    "current_episode": 0,
+    "current_day": 1
+  },
+  "places": {
+    "Aldcot": {
+      "id": "Aldcot",
+      "name": "Aldcot",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 106,
+      "y": 9,
+      "summary": ""
+    },
+    "Aldfield": {
+      "id": "Aldfield",
+      "name": "Aldfield",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 88,
+      "y": 80,
+      "summary": ""
+    },
+    "Aldmouth": {
+      "id": "Aldmouth",
+      "name": "Aldmouth",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 20,
+      "y": 48,
+      "summary": ""
+    },
+    "Aldrow": {
+      "id": "Aldrow",
+      "name": "Aldrow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 47,
+      "y": 68,
+      "summary": ""
+    },
+    "Ashcrown": {
+      "id": "Ashcrown",
+      "name": "Ashcrown",
+      "kind": "capital",
+      "region": "Core Realm",
+      "x": 101,
+      "y": 8,
+      "summary": ""
+    },
+    "Ashehaven": {
+      "id": "Ashehaven",
+      "name": "Ashehaven",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 72,
+      "y": 30,
+      "summary": ""
+    },
+    "Ashelea": {
+      "id": "Ashelea",
+      "name": "Ashelea",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 115,
+      "y": 21,
+      "summary": ""
+    },
+    "Ashewick": {
+      "id": "Ashewick",
+      "name": "Ashewick",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 82,
+      "y": 23,
+      "summary": ""
+    },
+    "Brambury": {
+      "id": "Brambury",
+      "name": "Brambury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 25,
+      "y": 50,
+      "summary": ""
+    },
+    "Bramend": {
+      "id": "Bramend",
+      "name": "Bramend",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 95,
+      "y": 14,
+      "summary": ""
+    },
+    "Bramfield": {
+      "id": "Bramfield",
+      "name": "Bramfield",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 102,
+      "y": 77,
+      "summary": ""
+    },
+    "Bramlea": {
+      "id": "Bramlea",
+      "name": "Bramlea",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 32,
+      "y": 23,
+      "summary": ""
+    },
+    "Brammere": {
+      "id": "Brammere",
+      "name": "Brammere",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 112,
+      "y": 45,
+      "summary": ""
+    },
+    "Bramstones": {
+      "id": "Bramstones",
+      "name": "Bramstones",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 103,
+      "y": 35,
+      "summary": ""
+    },
+    "Bramwick": {
+      "id": "Bramwick",
+      "name": "Bramwick",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 91,
+      "y": 13,
+      "summary": ""
+    },
+    "Caldercot": {
+      "id": "Caldercot",
+      "name": "Caldercot",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 17,
+      "y": 28,
+      "summary": ""
+    },
+    "Calderham": {
+      "id": "Calderham",
+      "name": "Calderham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 95,
+      "y": 45,
+      "summary": ""
+    },
+    "Caldermouth": {
+      "id": "Caldermouth",
+      "name": "Caldermouth",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 38,
+      "y": 53,
+      "summary": ""
+    },
+    "Calderpost": {
+      "id": "Calderpost",
+      "name": "Calderpost",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 18,
+      "y": 47,
+      "summary": ""
+    },
+    "Calderrow": {
+      "id": "Calderrow",
+      "name": "Calderrow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 80,
+      "y": 14,
+      "summary": ""
+    },
+    "Calderworth": {
+      "id": "Calderworth",
+      "name": "Calderworth",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 72,
+      "y": 35,
+      "summary": ""
+    },
+    "Cullbarrow": {
+      "id": "Cullbarrow",
+      "name": "Cullbarrow",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 107,
+      "y": 40,
+      "summary": ""
+    },
+    "Cullbury": {
+      "id": "Cullbury",
+      "name": "Cullbury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 56,
+      "y": 46,
+      "summary": ""
+    },
+    "Cullhall": {
+      "id": "Cullhall",
+      "name": "Cullhall",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 58,
+      "y": 5,
+      "summary": ""
+    },
+    "Cullhaven": {
+      "id": "Cullhaven",
+      "name": "Cullhaven",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 43,
+      "y": 88,
+      "summary": ""
+    },
+    "Cullhollow": {
+      "id": "Cullhollow",
+      "name": "Cullhollow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 52,
+      "y": 34,
+      "summary": ""
+    },
+    "Cullthorpe": {
+      "id": "Cullthorpe",
+      "name": "Cullthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 76,
+      "y": 42,
+      "summary": ""
+    },
+    "Dunbridge": {
+      "id": "Dunbridge",
+      "name": "Dunbridge",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 78,
+      "y": 34,
+      "summary": ""
+    },
+    "Dunbury": {
+      "id": "Dunbury",
+      "name": "Dunbury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 63,
+      "y": 20,
+      "summary": ""
+    },
+    "Dunford": {
+      "id": "Dunford",
+      "name": "Dunford",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 109,
+      "y": 68,
+      "summary": ""
+    },
+    "Dunhall": {
+      "id": "Dunhall",
+      "name": "Dunhall",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 65,
+      "y": 87,
+      "summary": ""
+    },
+    "Dunrow": {
+      "id": "Dunrow",
+      "name": "Dunrow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 76,
+      "y": 16,
+      "summary": ""
+    },
+    "Dunstones": {
+      "id": "Dunstones",
+      "name": "Dunstones",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 115,
+      "y": 40,
+      "summary": ""
+    },
+    "Dunthorpe": {
+      "id": "Dunthorpe",
+      "name": "Dunthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 24,
+      "y": 34,
+      "summary": ""
+    },
+    "Fennbury": {
+      "id": "Fennbury",
+      "name": "Fennbury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 21,
+      "y": 4,
+      "summary": ""
+    },
+    "Fenncot": {
+      "id": "Fenncot",
+      "name": "Fenncot",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 24,
+      "y": 49,
+      "summary": ""
+    },
+    "Fenncross": {
+      "id": "Fenncross",
+      "name": "Fenncross",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 39,
+      "y": 51,
+      "summary": ""
+    },
+    "Fennfield": {
+      "id": "Fennfield",
+      "name": "Fennfield",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 85,
+      "y": 55,
+      "summary": ""
+    },
+    "Fennlea": {
+      "id": "Fennlea",
+      "name": "Fennlea",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 62,
+      "y": 20,
+      "summary": ""
+    },
+    "Fennpit": {
+      "id": "Fennpit",
+      "name": "Fennpit",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 115,
+      "y": 50,
+      "summary": ""
+    },
+    "Fennstead": {
+      "id": "Fennstead",
+      "name": "Fennstead",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 70,
+      "y": 20,
+      "summary": ""
+    },
+    "Grimbury": {
+      "id": "Grimbury",
+      "name": "Grimbury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 95,
+      "y": 61,
+      "summary": ""
+    },
+    "Grimford": {
+      "id": "Grimford",
+      "name": "Grimford",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 82,
+      "y": 4,
+      "summary": ""
+    },
+    "Grimham": {
+      "id": "Grimham",
+      "name": "Grimham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 111,
+      "y": 74,
+      "summary": ""
+    },
+    "Grimhollow": {
+      "id": "Grimhollow",
+      "name": "Grimhollow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 59,
+      "y": 46,
+      "summary": ""
+    },
+    "Grimmouth": {
+      "id": "Grimmouth",
+      "name": "Grimmouth",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 42,
+      "y": 67,
+      "summary": ""
+    },
+    "Grimrow": {
+      "id": "Grimrow",
+      "name": "Grimrow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 58,
+      "y": 8,
+      "summary": ""
+    },
+    "Grimruin": {
+      "id": "Grimruin",
+      "name": "Grimruin",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 119,
+      "y": 55,
+      "summary": ""
+    },
+    "Grimstones": {
+      "id": "Grimstones",
+      "name": "Grimstones",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 106,
+      "y": 27,
+      "summary": ""
+    },
+    "Grimthorpe": {
+      "id": "Grimthorpe",
+      "name": "Grimthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 14,
+      "y": 57,
+      "summary": ""
+    },
+    "Harrenbury": {
+      "id": "Harrenbury",
+      "name": "Harrenbury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 84,
+      "y": 12,
+      "summary": ""
+    },
+    "Harrenend": {
+      "id": "Harrenend",
+      "name": "Harrenend",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 63,
+      "y": 48,
+      "summary": ""
+    },
+    "Harrenfield": {
+      "id": "Harrenfield",
+      "name": "Harrenfield",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 63,
+      "y": 45,
+      "summary": ""
+    },
+    "Harrenhall": {
+      "id": "Harrenhall",
+      "name": "Harrenhall",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 88,
+      "y": 21,
+      "summary": ""
+    },
+    "Harrenham": {
+      "id": "Harrenham",
+      "name": "Harrenham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 90,
+      "y": 66,
+      "summary": ""
+    },
+    "Harrenpost": {
+      "id": "Harrenpost",
+      "name": "Harrenpost",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 118,
+      "y": 31,
+      "summary": ""
+    },
+    "Harrenrow": {
+      "id": "Harrenrow",
+      "name": "Harrenrow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 19,
+      "y": 3,
+      "summary": ""
+    },
+    "Harrenstrand": {
+      "id": "Harrenstrand",
+      "name": "Harrenstrand",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 65,
+      "y": 17,
+      "summary": ""
+    },
+    "Harrenwick": {
+      "id": "Harrenwick",
+      "name": "Harrenwick",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 78,
+      "y": 18,
+      "summary": ""
+    },
+    "Harrenworth": {
+      "id": "Harrenworth",
+      "name": "Harrenworth",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 114,
+      "y": 13,
+      "summary": ""
+    },
+    "Hollowgate": {
+      "id": "Hollowgate",
+      "name": "Hollowgate",
+      "kind": "capital",
+      "region": "Core Realm",
+      "x": 27,
+      "y": 9,
+      "summary": ""
+    },
+    "Holmcot": {
+      "id": "Holmcot",
+      "name": "Holmcot",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 35,
+      "y": 17,
+      "summary": ""
+    },
+    "Holmend": {
+      "id": "Holmend",
+      "name": "Holmend",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 18,
+      "y": 56,
+      "summary": ""
+    },
+    "Holmham": {
+      "id": "Holmham",
+      "name": "Holmham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 71,
+      "y": 86,
+      "summary": ""
+    },
+    "Holmwatch": {
+      "id": "Holmwatch",
+      "name": "Holmwatch",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 111,
+      "y": 30,
+      "summary": ""
+    },
+    "Holmwick": {
+      "id": "Holmwick",
+      "name": "Holmwick",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 32,
+      "y": 42,
+      "summary": ""
+    },
+    "Kellhaven": {
+      "id": "Kellhaven",
+      "name": "Kellhaven",
+      "kind": "capital",
+      "region": "Core Realm",
+      "x": 86,
+      "y": 88,
+      "summary": ""
+    },
+    "Marrowbury": {
+      "id": "Marrowbury",
+      "name": "Marrowbury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 31,
+      "y": 18,
+      "summary": ""
+    },
+    "Marrowcross": {
+      "id": "Marrowcross",
+      "name": "Marrowcross",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 45,
+      "y": 28,
+      "summary": ""
+    },
+    "Marrowham": {
+      "id": "Marrowham",
+      "name": "Marrowham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 51,
+      "y": 37,
+      "summary": ""
+    },
+    "Marrowhollow": {
+      "id": "Marrowhollow",
+      "name": "Marrowhollow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 19,
+      "y": 19,
+      "summary": ""
+    },
+    "Marrowmarket": {
+      "id": "Marrowmarket",
+      "name": "Marrowmarket",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 44,
+      "y": 89,
+      "summary": ""
+    },
+    "Marrowthorpe": {
+      "id": "Marrowthorpe",
+      "name": "Marrowthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 79,
+      "y": 85,
+      "summary": ""
+    },
+    "Marrowwick": {
+      "id": "Marrowwick",
+      "name": "Marrowwick",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 96,
+      "y": 72,
+      "summary": ""
+    },
+    "Marrowworth": {
+      "id": "Marrowworth",
+      "name": "Marrowworth",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 106,
+      "y": 58,
+      "summary": ""
+    },
+    "Merebury": {
+      "id": "Merebury",
+      "name": "Merebury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 14,
+      "y": 29,
+      "summary": ""
+    },
+    "Merecot": {
+      "id": "Merecot",
+      "name": "Merecot",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 86,
+      "y": 25,
+      "summary": ""
+    },
+    "Mereham": {
+      "id": "Mereham",
+      "name": "Mereham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 78,
+      "y": 12,
+      "summary": ""
+    },
+    "Merehaven": {
+      "id": "Merehaven",
+      "name": "Merehaven",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 80,
+      "y": 7,
+      "summary": ""
+    },
+    "Merethorpe": {
+      "id": "Merethorpe",
+      "name": "Merethorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 28,
+      "y": 25,
+      "summary": ""
+    },
+    "Ostbeacon": {
+      "id": "Ostbeacon",
+      "name": "Ostbeacon",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 75,
+      "y": 55,
+      "summary": ""
+    },
+    "Ostham": {
+      "id": "Ostham",
+      "name": "Ostham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 59,
+      "y": 11,
+      "summary": ""
+    },
+    "Ostrow": {
+      "id": "Ostrow",
+      "name": "Ostrow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 31,
+      "y": 15,
+      "summary": ""
+    },
+    "Ostthorpe": {
+      "id": "Ostthorpe",
+      "name": "Ostthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 119,
+      "y": 19,
+      "summary": ""
+    },
+    "Ostworth": {
+      "id": "Ostworth",
+      "name": "Ostworth",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 22,
+      "y": 23,
+      "summary": ""
+    },
+    "Rookbarrow": {
+      "id": "Rookbarrow",
+      "name": "Rookbarrow",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 108,
+      "y": 41,
+      "summary": ""
+    },
+    "Rookbury": {
+      "id": "Rookbury",
+      "name": "Rookbury",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 38,
+      "y": 14,
+      "summary": ""
+    },
+    "Rookfield": {
+      "id": "Rookfield",
+      "name": "Rookfield",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 94,
+      "y": 78,
+      "summary": ""
+    },
+    "Rookshrine": {
+      "id": "Rookshrine",
+      "name": "Rookshrine",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 107,
+      "y": 30,
+      "summary": ""
+    },
+    "Rookthorpe": {
+      "id": "Rookthorpe",
+      "name": "Rookthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 94,
+      "y": 26,
+      "summary": ""
+    },
+    "Rookward": {
+      "id": "Rookward",
+      "name": "Rookward",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 77,
+      "y": 63,
+      "summary": ""
+    },
+    "Rookwatch": {
+      "id": "Rookwatch",
+      "name": "Rookwatch",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 55,
+      "y": 29,
+      "summary": ""
+    },
+    "Rookwick": {
+      "id": "Rookwick",
+      "name": "Rookwick",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 108,
+      "y": 11,
+      "summary": ""
+    },
+    "Rookworth": {
+      "id": "Rookworth",
+      "name": "Rookworth",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 88,
+      "y": 73,
+      "summary": ""
+    },
+    "Sedgecross": {
+      "id": "Sedgecross",
+      "name": "Sedgecross",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 76,
+      "y": 75,
+      "summary": ""
+    },
+    "Sedgeruin": {
+      "id": "Sedgeruin",
+      "name": "Sedgeruin",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 119,
+      "y": 50,
+      "summary": ""
+    },
+    "Sedgewick": {
+      "id": "Sedgewick",
+      "name": "Sedgewick",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 84,
+      "y": 63,
+      "summary": ""
+    },
+    "Stanhollow": {
+      "id": "Stanhollow",
+      "name": "Stanhollow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 25,
+      "y": 37,
+      "summary": ""
+    },
+    "Stanpost": {
+      "id": "Stanpost",
+      "name": "Stanpost",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 87,
+      "y": 29,
+      "summary": ""
+    },
+    "Stanthorpe": {
+      "id": "Stanthorpe",
+      "name": "Stanthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 72,
+      "y": 80,
+      "summary": ""
+    },
+    "Thanehollow": {
+      "id": "Thanehollow",
+      "name": "Thanehollow",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 39,
+      "y": 23,
+      "summary": ""
+    },
+    "Thanelea": {
+      "id": "Thanelea",
+      "name": "Thanelea",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 88,
+      "y": 10,
+      "summary": ""
+    },
+    "Thanestrand": {
+      "id": "Thanestrand",
+      "name": "Thanestrand",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 11,
+      "y": 35,
+      "summary": ""
+    },
+    "Thistleend": {
+      "id": "Thistleend",
+      "name": "Thistleend",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 36,
+      "y": 42,
+      "summary": ""
+    },
+    "Thistlefield": {
+      "id": "Thistlefield",
+      "name": "Thistlefield",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 41,
+      "y": 22,
+      "summary": ""
+    },
+    "Thistleham": {
+      "id": "Thistleham",
+      "name": "Thistleham",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 73,
+      "y": 28,
+      "summary": ""
+    },
+    "Thistlehaven": {
+      "id": "Thistlehaven",
+      "name": "Thistlehaven",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 60,
+      "y": 1,
+      "summary": ""
+    },
+    "Thistlelea": {
+      "id": "Thistlelea",
+      "name": "Thistlelea",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 97,
+      "y": 25,
+      "summary": ""
+    },
+    "Thistlemere": {
+      "id": "Thistlemere",
+      "name": "Thistlemere",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 106,
+      "y": 30,
+      "summary": ""
+    },
+    "Tidemere": {
+      "id": "Tidemere",
+      "name": "Tidemere",
+      "kind": "capital",
+      "region": "Core Realm",
+      "x": 99,
+      "y": 53,
+      "summary": ""
+    },
+    "Vanehold": {
+      "id": "Vanehold",
+      "name": "Vanehold",
+      "kind": "capital",
+      "region": "Core Realm",
+      "x": 53,
+      "y": 63,
+      "summary": ""
+    },
+    "Wendbeacon": {
+      "id": "Wendbeacon",
+      "name": "Wendbeacon",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 39,
+      "y": 37,
+      "summary": ""
+    },
+    "Wendbridge": {
+      "id": "Wendbridge",
+      "name": "Wendbridge",
+      "kind": "city",
+      "region": "Core Realm",
+      "x": 18,
+      "y": 40,
+      "summary": ""
+    },
+    "Wendcot": {
+      "id": "Wendcot",
+      "name": "Wendcot",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 47,
+      "y": 46,
+      "summary": ""
+    },
+    "Wendend": {
+      "id": "Wendend",
+      "name": "Wendend",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 111,
+      "y": 17,
+      "summary": ""
+    },
+    "Wendquay": {
+      "id": "Wendquay",
+      "name": "Wendquay",
+      "kind": "port",
+      "region": "Core Realm",
+      "x": 52,
+      "y": 25,
+      "summary": ""
+    },
+    "Wendthorpe": {
+      "id": "Wendthorpe",
+      "name": "Wendthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 45,
+      "y": 66,
+      "summary": ""
+    },
+    "Wendworth": {
+      "id": "Wendworth",
+      "name": "Wendworth",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 101,
+      "y": 62,
+      "summary": ""
+    },
+    "Wyndend": {
+      "id": "Wyndend",
+      "name": "Wyndend",
+      "kind": "hamlet",
+      "region": "Core Realm",
+      "x": 76,
+      "y": 27,
+      "summary": ""
+    },
+    "Wyndfield": {
+      "id": "Wyndfield",
+      "name": "Wyndfield",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 103,
+      "y": 68,
+      "summary": ""
+    },
+    "Wyndkeep": {
+      "id": "Wyndkeep",
+      "name": "Wyndkeep",
+      "kind": "outpost",
+      "region": "Core Realm",
+      "x": 25,
+      "y": 43,
+      "summary": ""
+    },
+    "Wyndshrine": {
+      "id": "Wyndshrine",
+      "name": "Wyndshrine",
+      "kind": "site",
+      "region": "Core Realm",
+      "x": 119,
+      "y": 84,
+      "summary": ""
+    },
+    "Wyndthorpe": {
+      "id": "Wyndthorpe",
+      "name": "Wyndthorpe",
+      "kind": "town",
+      "region": "Core Realm",
+      "x": 46,
+      "y": 46,
+      "summary": ""
+    }
+  },
+  "characters": {
+    "alder_tarn": {
+      "id": "alder_tarn",
+      "name": "Alder Tarn",
+      "role": "charcoal burner in the Reach",
+      "faction": "ashen-reach",
+      "status": "alive",
+      "location": "Ashcrown",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "aldric_weir": {
+      "id": "aldric_weir",
+      "name": "Aldric Weir",
+      "role": "Collegium examiner, blade-sworn",
+      "faction": "hollow-crown",
+      "status": "alive",
+      "location": "Hollowgate",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "bracken": {
+      "id": "bracken",
+      "name": "Bracken",
+      "role": "ward-hound pup; bonded later",
+      "faction": "vane-march",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "callum_vane": {
+      "id": "callum_vane",
+      "name": "Callum Vane",
+      "role": "protagonist; failed the trial stone",
+      "faction": "vane-march",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "dorian_vane": {
+      "id": "dorian_vane",
+      "name": "Dorian Vane",
+      "role": "cousin, heir, first antagonist",
+      "faction": "vane-march",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "edric_sallow": {
+      "id": "edric_sallow",
+      "name": "Edric Sallow",
+      "role": "stablemaster at the capital",
+      "faction": "kell-coast",
+      "status": "alive",
+      "location": "Kellhaven",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "elise_hale": {
+      "id": "elise_hale",
+      "name": "Elise Hale",
+      "role": "betrothed, dissolved the match the same hour",
+      "faction": "hollow-crown",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "gideon_rusk": {
+      "id": "gideon_rusk",
+      "name": "Gideon Rusk",
+      "role": "the sweeper; struck from the Warden's roll",
+      "faction": "ashen-reach",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "hilda_marle": {
+      "id": "hilda_marle",
+      "name": "Hilda Marle",
+      "role": "heal-wife and herbalist",
+      "faction": "ashen-reach",
+      "status": "alive",
+      "location": "Ashcrown",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "marius_thorne": {
+      "id": "marius_thorne",
+      "name": "Marius Thorne",
+      "role": "Head Elder of House Vane",
+      "faction": "hollow-crown",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "osric_vale": {
+      "id": "osric_vale",
+      "name": "Osric Vale",
+      "role": "chapel keeper",
+      "faction": "vane-march",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "relations": {
+      "id": "relations",
+      "name": "Relations",
+      "role": "cast",
+      "faction": "unaligned",
+      "status": "alive",
+      "location": "Bramlea",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "rowan_dace": {
+      "id": "rowan_dace",
+      "name": "Rowan Dace",
+      "role": "ferryman on the west crossing",
+      "faction": "tide-province",
+      "status": "alive",
+      "location": "Tidemere",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "sable_corr": {
+      "id": "sable_corr",
+      "name": "Sable Corr",
+      "role": "Alembic Guild factor at the port",
+      "faction": "kell-coast",
+      "status": "alive",
+      "location": "Kellhaven",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "tamsin_rook": {
+      "id": "tamsin_rook",
+      "name": "Tamsin Rook",
+      "role": "kitchen girl; the house's mouth",
+      "faction": "vane-march",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "varro": {
+      "id": "varro",
+      "name": "Varro",
+      "role": "Elder of the trial; the Collegium's judge",
+      "faction": "hollow-crown",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    },
+    "wren_ashby": {
+      "id": "wren_ashby",
+      "name": "Wren Ashby",
+      "role": "steward of House Vane",
+      "faction": "vane-march",
+      "status": "alive",
+      "location": "Vanehold",
+      "last_seen_ep": 1,
+      "knowledge": [],
+      "inventory": [],
+      "relationships": {},
+      "summary": ""
+    }
+  },
+  "promises": [],
+  "events": [],
+  "updated_at": "2026-12-23T01:28:46"
+}

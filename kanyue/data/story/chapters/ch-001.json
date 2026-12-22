@@ -1,0 +1,34 @@
+{
+  "id": "ch-001",
+  "arc": "arc-01",
+  "number": 1,
+  "name": "The Trial Stone",
+  "plot": "Callum walks to the trial stone before the whole House and it refuses him. Dorian names him a stone-failed hedge-born in front of the yard; Elise dissolves the betrothal the same hour with perfect courtesy. That night in the servants' yard a one-eyed sweeper offers him a bitter brew and says only that it will hurt.",
+  "pov": "callum_vane",
+  "cast": [
+    "callum_vane",
+    "dorian_vane",
+    "elise_hale",
+    "marius_thorne",
+    "varro",
+    "gideon_rusk"
+  ],
+  "requires": [],
+  "produces": [
+    "fact:callum_failed_trial",
+    "fact:betrothal_dissolved",
+    "fact:furnace_dormant"
+  ],
+  "promises_open": [
+    "p:second_path",
+    "p:stone_answered"
+  ],
+  "promises_close": [],
+  "must_render_rules": [
+    "r_outcast",
+    "r_second_path",
+    "r_society"
+  ],
+  "end_on": "the cup is in his hand and the sweeper will not say what it does",
+  "words_target": 1650
+}

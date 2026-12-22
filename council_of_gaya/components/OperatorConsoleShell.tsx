@@ -197,7 +197,7 @@ export function OperatorConsoleShell() {
           label="Council Specialists"
           value={4}
           suffix="active"
-          delta="LOGOS · Bob · Freya · Tvashtar"
+          delta="LOGOS · Bob · Freya · Tvashtar · Kanyue"
         />
       </div>
 
@@ -226,7 +226,7 @@ export function OperatorConsoleShell() {
           label="Specialist Quad"
           status="ok"
           count={4}
-          hint="LOGOS·Bob·Freya·Tvashtar"
+          hint="LOGOS·Bob·Freya·Tvashtar·Kanyue"
         />
         <SourceChip
           label="NVIDIA GPU"

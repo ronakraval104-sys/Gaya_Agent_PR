@@ -1,0 +1,13 @@
+{
+  "name": "Alder Tarn",
+  "culture": "ashen-reach",
+  "role": "charcoal burner in the Reach",
+  "hook": "found the furnace cold a day before anyone was told it was cold",
+  "promote_when": "the first chapter that questions the furnace",
+  "id": "alder_tarn",
+  "home": "Ashcrown",
+  "where": "Ashcrown",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tamsin Rook",
+  "culture": "vane-march",
+  "role": "kitchen girl; the house's mouth",
+  "hook": "the only person who hears everything and is trusted with nothing",
+  "promote_when": "the first rumour that needs to travel",
+  "id": "tamsin_rook",
+  "home": "Vanehold",
+  "where": "Vanehold",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

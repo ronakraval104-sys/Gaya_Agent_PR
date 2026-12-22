@@ -1,0 +1,143 @@
+{
+  "id": "western-feudal",
+  "label": "Western feudal — Houses, Orders and the Alembic Guild",
+  "era_feel": "pre-gunpowder late-medieval; stone, iron, wool, tallow and glass. No printing press, no gunpowder, no modern medicine.",
+  "tradition": "Anglo-European (English, Scottish, French, German, Nordic, Latin)",
+
+  "paths": {
+    "physical": "the Iron Path",
+    "spirit": "the Aether Path",
+    "merge": "the Concord",
+    "core": "the furnace",
+    "note": "The furnace sits behind the breastbone: a chamber of heat that either holds both currents or ruptures."
+  },
+
+  "terms": {
+    "clan": "House",
+    "sect": "Order",
+    "testing stone": "trial stone",
+    "qi": "aether",
+    "inner spirit": "aether",
+    "cauldron": "crucible",
+    "pill": "elixir",
+    "pill brewing": "alembic craft",
+    "academy": "the Collegium",
+    "hall": "hall",
+    "manual": "codex",
+    "dragon hound": "ward-hound",
+    "gravity weights": "stone harness",
+    "core": "furnace",
+    "young master": "heir",
+    "senior brother": "blade-brother",
+    "martial world": "the Lists",
+    "public duel": "the Lists",
+    "masked auction": "the Masked Auction"
+  },
+
+  "renders": {
+    "r_society": "The Five Houses hoard Marches herbs by charter. A House may cast out any member at the trial stone. Disputes are settled on the Lists, where the losing party pays coin, land or a name.",
+    "r_outcast": "At seventeen every child of a House walks to the trial stone. Failure is public, permanent, and read aloud. Kin say the humiliating thing out loud in front of witnesses, and a betrothed may dissolve the match the same hour.",
+    "r_second_path": "A retired legend keeps the servants' yard or a riverside tavern. The brew is bitter, older than the Houses, and offered without ceremony to someone who has nothing left to lose.",
+    "r_two_paths": "Bone and aether are trained as opposites. Neither reaches its ceiling until both currents are held in one furnace — the Concord — which most candidates survive and few master.",
+    "r_no_shortcuts": "A Warden points, a grade-three elixir sparks. Neither replaces the stone harness, the cold river, or ten thousand repetitions of a basic form.",
+    "r_academy": "The Collegium keeps ranked halls. Entry is bought at a Masked Auction, ambushes happen on the road in, and judges can be paid. The hero is offered a place in the worst hall and takes it.",
+    "r_physical": "Bone-hardening, sword forms, the stone harness worn from dawn. When the harness comes off, the body moves faster than the eye can follow.",
+    "r_spirit": "Aether gathered, condensed, and fixed into elixirs of rising grade, sold behind a mask at the Auction, and the coin spent on more herb, more glass, more training.",
+    "r_bonded": "A ward-hound pup bonds by blood and debt. In an emergency it can lend its furnace-heat to its handler's, once, at a cost to both.",
+    "r_cost_pain": "Advancement is scorching crucibles, bitter root, and bones that must be broken and set straighter. Every gain is paid in the body.",
+    "r_cost_clash": "Merging the currents without a guiding codex and absolute focus ruptures the furnace. A ruptured furnace does not heal; the candidate becomes a cautionary tale told to children."
+  },
+
+  "social_ladder": [
+    { "title": "hedge-born", "can_address": ["equals only"], "note": "born outside a House charter; no trial right" },
+    { "title": "sworn servant", "can_address": ["House-sworn", "hedge-born"], "note": "oath without a blade" },
+    { "title": "blade-sworn", "can_address": ["sworn servant", "hedge-born"], "note": "carries iron for a House; may be named in a dispute" },
+    { "title": "House-sworn", "can_address": ["blade-sworn", "sworn servant"], "note": "full charter; may stand on the Lists" },
+    { "title": "banneret", "can_address": ["House-sworn", "blade-sworn"], "note": "holds a hall's muster" },
+    { "title": "Warden", "can_address": ["banneret", "House-sworn"], "note": "keeps law on the Marches; may teach" },
+    { "title": "Elder of the Hall", "can_address": ["Warden", "banneret"], "note": "sits on a House's council" },
+    { "title": "Lord or Lady of a House", "can_address": ["all below"], "note": "speaks for the charter" },
+    { "title": "the Concordant", "can_address": ["Lords as equals"], "note": "one who holds both currents; the title the story is chasing" }
+  ],
+
+  "institutions": [
+    { "name": "the Five Houses", "stake": "land, charter, herbs, the Lists", "leverage": "they decide who is a person" },
+    { "name": "the Collegium", "stake": "training, ranked halls, the trial of admission", "leverage": "it issues the only licence to teach" },
+    { "name": "the Alembic Guild", "stake": "elixir grades, glass, price", "leverage": "no guild seal, no legal sale" },
+    { "name": "the Lists", "stake": "duels, wagers, honour debts", "leverage": "a name can be won or lost there" },
+    { "name": "the Wardens' Chapter", "stake": "law on the Marches, retired legends", "leverage": "it remembers what the Houses buried" },
+    { "name": "the Masked Auction", "stake": "unsealed goods, herbs, seats, secrets", "leverage": "no one is anyone behind a mask" },
+    { "name": "the March Wardens", "stake": "herb grounds, border raids", "leverage": "they control what grows" }
+  ],
+
+  "economy": {
+    "currency": "silver marks; a gold sovereign is twenty marks",
+    "grades": ["tincture (grade one)", "distillate (grade two)", "quintessence (grade three)"],
+    "examples": [
+      "a grade-one tincture = 3 marks",
+      "a night in a hall dormitory = 2 pennies",
+      "a stone harness = 40 marks, or a debt to the smith",
+      "a Collegium hall seat = 400 marks, or a sponsor's oath",
+      "a Warden's lesson = a favour, never coin"
+    ],
+    "note": "Money is how the hero buys time. Coin earned behind a mask is the engine of the middle act."
+  },
+
+  "naming": {
+    "style": "Anglo-European only",
+    "sample_given": ["Callum", "Dorian", "Elise", "Gideon", "Marius", "Varro", "Rowan", "Edric", "Sable", "Alder", "Wren", "Tamsin"],
+    "sample_family": ["Vane", "Hale", "Rusk", "Thorne", "Ashe", "Marrow", "Wexford", "Cray", "Fenwick"],
+    "honorifics": ["Elder", "Warden", "Hall-master", "Master", "my lord", "my lady", "blade-brother"],
+    "forbidden": ["qi", "dao", "dantian", "jade", "sect", "cauldron", "young master", "senior brother", "junior sister", "-san", "-sama", "-kun"]
+  },
+
+  "texture": {
+    "food": ["black bread", "salt pork", "hard cheese", "burnt cider", "barley beer", "pickled river fish"],
+    "oaths": ["by my hand and my hall", "stone witness me", "I am sworn and I stay sworn"],
+    "funerals": ["pyre on the east bank at dusk", "the name spoken three times", "a coin under the tongue"],
+    "greetings": ["forearm clasp", "fist to the breast", "two fingers to the brow for a superior"],
+    "insults": ["hedge-born", "stone-failed", "oath-broken", "lord's pet", "glass-house brat"]
+  },
+
+  "sensory_palette": [
+    "cold grey trial stone", "chalk dust on palms", "iron filings", "tallow smoke",
+    "wet wool", "burnt cider", "rope creak", "frost on flagstones",
+    "alembic glass fogging", "salt", "blood on gravel", "bell rope"
+  ],
+
+  "tropes_that_land": [
+    "the trial failed in public, read aloud by a clerk",
+    "a betrothal dissolved in the same hour as the failure",
+    "the bitter brew offered without ceremony by someone with no rank",
+    "stone harness worn under clothes, discovered by an enemy",
+    "the masked seller whose voice is the only clue to identity",
+    "the worst hall as a family of misfits",
+    "an oath that costs more than coin",
+    "the beast that chooses the outcast"
+  ],
+
+  "tropes_that_fail": [
+    "arrogant heir with no House and no name",
+    "numbered cultivation ranks spoken aloud in dialogue",
+    "floating swords and qi meridians",
+    "a tournament with no purse and no oath",
+    "a mentor who explains the power system in a lecture",
+    "jade anything"
+  ],
+
+  "banned_shapes": [
+    "Chinese, Japanese, Korean, Vietnamese or Indian given names",
+    "rank titles from another tradition (senior brother, young master, sect leader)",
+    "elements of a different economy (spirit stones, contribution points)",
+    "gods or churches used as factions"
+  ],
+
+  "avoid_topics": [
+    "real-world religions as factions",
+    "caste or hereditary inferiority as a theme",
+    "slavery as spectacle",
+    "sexual violence",
+    "self-harm detail",
+    "romance involving minors"
+  ]
+}

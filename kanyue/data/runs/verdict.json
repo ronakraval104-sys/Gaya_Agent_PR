@@ -1,0 +1,101 @@
+{
+  "winner": "qwen4",
+  "margin": 1.43,
+  "weights": {
+    "gate": 0.45,
+    "craft": 0.35,
+    "length": 0.2
+  },
+  "engines": {
+    "qwen4": {
+      "chapters": 3,
+      "verdicts": [
+        "WARN",
+        "WARN",
+        "FAIL"
+      ],
+      "words": [
+        1622,
+        1609,
+        1838
+      ],
+      "words_median": 1622,
+      "dialogue": [
+        21.7,
+        24.8,
+        26.5
+      ],
+      "business": [
+        1.2,
+        1.4,
+        0.9
+      ],
+      "inband": 0.6666666666666666,
+      "parts": {
+        "gate": 5.83,
+        "length": 6.67,
+        "craft": 7.67
+      },
+      "composite": 6.64,
+      "judged_by": "bonsai",
+      "judge_mean": 7.67,
+      "dims": {
+        "hook": 7.7,
+        "audio": 8.7,
+        "character": 7.7,
+        "momentum": 6.7,
+        "ending": 7.7
+      },
+      "cost": {
+        "calls": 13,
+        "secs": 835.5,
+        "words": 17071
+      }
+    },
+    "bonsai": {
+      "chapters": 3,
+      "verdicts": [
+        "WARN",
+        "FAIL",
+        "FAIL"
+      ],
+      "words": [
+        1695,
+        1427,
+        1511
+      ],
+      "words_median": 1511,
+      "dialogue": [
+        6.9,
+        10.8,
+        4.9
+      ],
+      "business": [
+        1.7,
+        1.9,
+        2.1
+      ],
+      "inband": 0.6666666666666666,
+      "parts": {
+        "gate": 4.67,
+        "length": 6.67,
+        "craft": 5.07
+      },
+      "composite": 5.21,
+      "judged_by": "qwen4",
+      "judge_mean": 5.07,
+      "dims": {
+        "hook": 5.7,
+        "audio": 6.3,
+        "character": 5,
+        "momentum": 3.3,
+        "ending": 5
+      },
+      "cost": {
+        "calls": 20,
+        "secs": 649.2,
+        "words": 21959
+      }
+    }
+  }
+}

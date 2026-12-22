@@ -1,0 +1,46 @@
+{
+  "name": "Dorian Vane",
+  "kind": "human",
+  "culture": "vane-march",
+  "role": "cousin, heir, first antagonist",
+  "age": 19,
+  "look": {
+    "build": "tall, narrow, carries his shoulders like a coat he is proud of",
+    "face": "handsome in a way he has been told about too often",
+    "hair": "light brown, kept",
+    "eyes": "hazel, and they never leave the other man's hands",
+    "hands": "clean; a ring he turns when he is losing",
+    "marks": "none, which is itself a statement"
+  },
+  "kit": [
+    "a signet ring",
+    "a riding crop he uses on horses only, in public",
+    "a purse he opens easily"
+  ],
+  "wardrobe": {
+    "formal": "house colours, braid at both shoulders, gloves indoors",
+    "travel": "good leather, a fur-lined cloak",
+    "war": "plate that has never been struck",
+    "sleep": "linen, and a knife he does not mention",
+    "mourning": "black, correct to the inch, and expensive"
+  },
+  "props": [
+    "the ring",
+    "a ledger page he keeps folded"
+  ],
+  "id": "dorian_vane",
+  "home": "Vanehold",
+  "where": "Vanehold",
+  "depth": "deep",
+  "visual": {
+    "prompt_seed": 57101,
+    "framing": "three-quarter portrait, medieval European, no text in image",
+    "wardrobe_variants": [
+      "formal",
+      "travel",
+      "war",
+      "sleep",
+      "mourning"
+    ]
+  }
+}

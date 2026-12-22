@@ -1,0 +1,18 @@
+{
+  "gate": "LOCATION + ATTIRE, offline re-gate of both bake-off arms",
+  "note": "Same ruler for both arms. LOCATION is hard (invented place = fail); ATTIRE advisory. LOCATION was NOT part of the scored bake-off (it would have judged arms differently mid-run); it is disclosed here instead.",
+  "qwen4": {
+    "invented_places": 2,
+    "attire_drift": 0,
+    "hits": [
+      {"chapter": "ch-001", "name": "Harrowick"},
+      {"chapter": "ch-003", "name": "Blackhaven"}
+    ]
+  },
+  "bonsai": {
+    "invented_places": 0,
+    "attire_drift": 0,
+    "hits": []
+  },
+  "verdict_context": "Qwen4 won the craft bake-off 6.64 vs 5.21. Geography is the one axis where Bonsai was cleaner (0 vs 2), because it invented less -- but it also wrote flatter, lower-momentum prose. Winning on craft and losing on two invented names is the honest trade."
+}

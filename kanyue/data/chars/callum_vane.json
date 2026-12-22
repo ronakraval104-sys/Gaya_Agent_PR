@@ -1,0 +1,47 @@
+{
+  "name": "Callum Vane",
+  "kind": "human",
+  "culture": "vane-march",
+  "role": "protagonist; failed the trial stone",
+  "age": 17,
+  "look": {
+    "build": "seventeen and still filling out; heavy in the shoulder, light on his feet",
+    "face": "a face that gives everything away and hates itself for it",
+    "hair": "dark auburn, cut short by his own hand, badly",
+    "eyes": "grey, and they go flat when he is frightened",
+    "hands": "chalk-dusted palms, three split knuckles, a callus across the left",
+    "marks": "a white line on the forearm from the furnace door"
+  },
+  "kit": [
+    "a stone harness worn under the shirt",
+    "a knife with no sheath",
+    "a chalk stub in his pocket"
+  ],
+  "wardrobe": {
+    "formal": "his father's coat, too long in the sleeve, the house braid unpicked",
+    "travel": "oiled leather, gaiters, boots that were someone else's",
+    "war": "a mail shirt he has not been given the right to wear",
+    "sleep": "shirt and nothing else; the harness stays on",
+    "mourning": "the coat with the braid unpicked, and nothing else changed"
+  },
+  "props": [
+    "the unpicked braid",
+    "chalk stub",
+    "a coin Elise returned"
+  ],
+  "id": "callum_vane",
+  "home": "Vanehold",
+  "where": "Vanehold",
+  "depth": "deep",
+  "visual": {
+    "prompt_seed": 13178,
+    "framing": "three-quarter portrait, medieval European, no text in image",
+    "wardrobe_variants": [
+      "formal",
+      "travel",
+      "war",
+      "sleep",
+      "mourning"
+    ]
+  }
+}

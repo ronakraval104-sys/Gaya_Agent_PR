@@ -1,0 +1,47 @@
+{
+  "name": "Marius Thorne",
+  "kind": "human",
+  "culture": "hollow-crown",
+  "role": "Head Elder of House Vane",
+  "age": 58,
+  "look": {
+    "build": "thick through the middle, with a clerk's narrow hands",
+    "face": "patient; he has outlasted better men and remembers them",
+    "hair": "iron grey, combed flat",
+    "eyes": "grey; he looks at the seal, not the man",
+    "hands": "a ledger under one arm and a seal he touches before speaking",
+    "marks": "ink on the second finger like a guildman"
+  },
+  "kit": [
+    "a ledger",
+    "a seal in a leather case",
+    "three pens, all bad"
+  ],
+  "wardrobe": {
+    "formal": "charcoal, cut plain; the plainness is the power",
+    "travel": "a practical cloak and a horse he does not love",
+    "war": "a padded jack and the tone of a man who has counted the dead",
+    "sleep": "a nightshirt and the ledger on the chair",
+    "mourning": "black, and the seal covered in black cloth"
+  },
+  "props": [
+    "the ledger",
+    "the seal",
+    "a list of names with one crossed out"
+  ],
+  "id": "marius_thorne",
+  "home": "Hollowgate",
+  "where": "Vanehold",
+  "depth": "deep",
+  "visual": {
+    "prompt_seed": 21013,
+    "framing": "three-quarter portrait, medieval European, no text in image",
+    "wardrobe_variants": [
+      "formal",
+      "travel",
+      "war",
+      "sleep",
+      "mourning"
+    ]
+  }
+}

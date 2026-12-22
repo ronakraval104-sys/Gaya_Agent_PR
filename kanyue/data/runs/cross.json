@@ -1,0 +1,102 @@
+{
+  "bonsai": {
+    "ch-001": {
+      "hook": 7,
+      "audio": 8,
+      "character": 7,
+      "momentum": 6,
+      "ending": 8,
+      "mean": 7.2,
+      "weakest": "The middle section of the chapter, specifically the interaction with the gate-warden, slows the pace with repetitive dialogue and a lack of physical escalation, making the tension feel static rather than dynamic.",
+      "fixes": [
+        "Cut the repetitive 'Say it' dialogue between Callum and the gate-warden; have the warden simply demand the words and react physically to the lie, reducing the back-and-forth.",
+        "Introduce a physical threat or complication during the gate-warden scene, such as a guard approaching or the warden's hand trembling, to raise the stakes and prevent the scene from feeling like a static conversation.",
+        "Shorten the transition to the servants' yard by removing the detailed description of the walk and the sensory details of the road, jumping directly to Callum entering the yard to maintain momentum."
+      ],
+      "subject": "qwen4",
+      "words": 1622
+    },
+    "ch-002": {
+      "hook": 8,
+      "audio": 9,
+      "character": 8,
+      "momentum": 7,
+      "ending": 6,
+      "mean": 7.6,
+      "weakest": "The final scene relies on exposition and a generic cliffhanger that fails to escalate the immediate physical threat established earlier.",
+      "fixes": [
+        "Replace the 'Get some sleep' advice with Rusk physically locking the forge door or destroying the only exit, forcing Callum to stay in the danger zone.",
+        "Have Rusk reveal that the 'brand' is not just a mark but a live curse that will activate if Callum's second current is detected, raising the stakes from social to mortal.",
+        "End on a sensory detail of the second current reacting to the forge heat, implying it is waking up or moving, rather than a verbal warning about tomorrow."
+      ],
+      "subject": "qwen4",
+      "words": 1609
+    },
+    "ch-003": {
+      "hook": 8,
+      "audio": 9,
+      "character": 8,
+      "momentum": 7,
+      "ending": 9,
+      "mean": 8.2,
+      "weakest": "The middle section of the dialogue regarding the coin and Rusk's past feels slightly expository, as the characters state their motivations directly rather than letting the tension of the reveal breathe.",
+      "fixes": [
+        "Cut the line 'I watched you grow into a man who could carry what she couldn't' and replace it with a physical action, such as Rusk adjusting the harness or checking the coin, to show his protective instinct without stating it.",
+        "Shorten Maren's entrance by removing the explanatory clause 'The girl ducked under the low lintel, breathless, frost in her hair' and focus on the sound of the gate and her voice to maintain the audio flow.",
+        "Replace the direct question 'Did she pay you?' with a more subtle action, such as Maren reaching for the coin or looking at Rusk's face, to let the audience infer the accusation rather than having it spelled out."
+      ],
+      "subject": "qwen4",
+      "words": 1838
+    }
+  },
+  "qwen4": {
+    "ch-001": {
+      "hook": 4,
+      "audio": 6,
+      "character": 5,
+      "momentum": 4,
+      "ending": 5,
+      "mean": 4.8,
+      "weakest": "Momentum bleeds out repeatedly: the final third is a long, aimless sequence of drinking unknown liquids in the cold with no new information, no decision, and no turn—Callum passively receives rather than acts.",
+      "fixes": [
+        "Cut the grey-cloak man scene entirely or merge it with Rusk's visit so the chapter ends on a single escalation (the flask pain) rather than a second, tonally identical one.",
+        "Give Callum one active choice with stakes before the chapter ends—e.g., he pockets a shard and decides to seek Rusk out, or he refuses the second cup—so he drives the next episode instead of waiting for it.",
+        "Replace the bloated introspective paragraph after Elise's betrayal ('not from weakness, but from the sudden, terrifying clarity…') with two lines of physical action and dialogue; the abstraction kills the audio rhythm and repeats what the scene already showed."
+      ],
+      "subject": "bonsai",
+      "words": 1695
+    },
+    "ch-002": {
+      "hook": 7,
+      "audio": 6,
+      "character": 5,
+      "momentum": 3,
+      "ending": 4,
+      "mean": 5.0,
+      "weakest": "The 'two doors' exchange plays out twice verbatim — same question, same answer, same broom rhythm — draining all forward momentum from the second half.",
+      "fixes": [
+        "Cut the first 'two doors / nailed shut' exchange entirely; let it land once, late, as the chapter's final turn.",
+        "Replace the repeated 'scrape, scrape' broom motif after the midpoint with a different physical action from Rusk (dropping the parchment, slamming a shutter) so the scene escalates instead of resetting.",
+        "End on a concrete threat or decision — Callum touching the nailed door, Rusk naming what happens if the second door opens — rather than a narrator summary of what the listener just heard."
+      ],
+      "subject": "bonsai",
+      "words": 1427
+    },
+    "ch-003": {
+      "hook": 6,
+      "audio": 7,
+      "character": 5,
+      "momentum": 3,
+      "ending": 6,
+      "mean": 5.4,
+      "weakest": "The middle third collapses into repetitive circular movement—Callum walks to the gate, returns, walks out, returns, sits, stands, sits—while the actual plot (debt, harness, coin) stalls and the prose keeps recycling the same beats: cold wood, shaking hands, wiping palms on trousers, iron taste.",
+      "fixes": [
+        "Cut the entire walk-to-the-lane-and-back sequence; replace it with a single forward movement—Callum leaves the yard for good—so the mysterious figure encounter happens on the road as a genuine departure, not a padded loop.",
+        "Eliminate the repeated physical tics (wiping hands on trousers appears four times, 'legs felt like lead/weak' twice, 'cold wood' three times); assign each sensation to one moment only so the remaining instances land with force.",
+        "Give Callum one active decision with visible consequence before the coin reveal—currently he only reacts (fails, refuses, fails again, sits, walks, sits); he must choose something that costs him, even if small, to become a character the listener roots for."
+      ],
+      "subject": "bonsai",
+      "words": 1511
+    }
+  }
+}

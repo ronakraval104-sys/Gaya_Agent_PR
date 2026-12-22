@@ -1,0 +1,278 @@
+{
+  "rows": [
+    {
+      "engine": "qwen4",
+      "chapter": "ch-001",
+      "words": 1622,
+      "draft_words": 1751,
+      "verdict": "WARN",
+      "gate": "WARN",
+      "dialogue_pct": 21.7,
+      "business": 1.2,
+      "est_minutes": 10.0,
+      "issues": [
+        [
+          "WARN",
+          "CLICHE",
+          "1 clich� phrases: ['jaw tightened']"
+        ],
+        [
+          "WARN",
+          "BUSINESS_REPEAT",
+          "'fold' used 6x (31% of all business) � give each character their own"
+        ]
+      ]
+    },
+    {
+      "engine": "qwen4",
+      "chapter": "ch-002",
+      "words": 1609,
+      "draft_words": 1684,
+      "verdict": "WARN",
+      "gate": "WARN",
+      "dialogue_pct": 24.8,
+      "business": 1.4,
+      "est_minutes": 9.8,
+      "issues": [
+        [
+          "WARN",
+          "CLICHE",
+          "1 clich� phrases: ['jaw tightened']"
+        ]
+      ]
+    },
+    {
+      "engine": "qwen4",
+      "chapter": "ch-003",
+      "words": 1838,
+      "draft_words": 1914,
+      "verdict": "FAIL",
+      "gate": "FAIL",
+      "dialogue_pct": 26.5,
+      "business": 0.9,
+      "est_minutes": 11.2,
+      "issues": [
+        [
+          "WARN",
+          "WORDCOUNT",
+          "1824 words, target 1500-1800"
+        ],
+        [
+          "FAIL",
+          "NAME_STYLE",
+          "names outside the cast: ['Marenx2']"
+        ],
+        [
+          "WARN",
+          "BUSINESS",
+          "stage business 0.9/100w, target 1.2-2 � small actions define character, and they are narrated, not silent"
+        ]
+      ]
+    },
+    {
+      "engine": "bonsai",
+      "chapter": "ch-001",
+      "words": 1695,
+      "draft_words": 1774,
+      "verdict": "WARN",
+      "gate": "WARN",
+      "dialogue_pct": 6.9,
+      "business": 1.7,
+      "est_minutes": 10.6,
+      "issues": [
+        [
+          "WARN",
+          "CLICHE",
+          "2 clich� phrases: ['heart hammered', 'eyes widened']"
+        ],
+        [
+          "WARN",
+          "DIALOGUE",
+          "dialogue only 6.9% - audio-first wants 12-25%"
+        ]
+      ]
+    },
+    {
+      "engine": "bonsai",
+      "chapter": "ch-002",
+      "words": 1427,
+      "draft_words": 1390,
+      "verdict": "FAIL",
+      "gate": "WARN",
+      "dialogue_pct": 10.8,
+      "business": 1.9,
+      "est_minutes": 8.9,
+      "issues": [
+        [
+          "WARN",
+          "WORDCOUNT",
+          "1444 words, target 1500-1800"
+        ],
+        [
+          "WARN",
+          "LENGTH",
+          "56 words short - roughly 1 missing beat at ~180 words each; add a beat or deepen a turn, do not pad"
+        ],
+        [
+          "WARN",
+          "CLICHE",
+          "3 clich� phrases: ['heart hammered', 'eyes widened', 'jaw tightened']"
+        ],
+        [
+          "WARN",
+          "REPETITION",
+          "5-grams repeated 3+: [('the pain in his teeth', 3), ('callum asked rusk did not', 3)]"
+        ],
+        [
+          "WARN",
+          "DURATION",
+          "~8.9 min at 1x (7.1 min at 1.25x, listener hears 203 wpm), target 9-12 min (short) � about 16 more words, or add stage business and silences to lower the author"
+        ],
+        [
+          "FAIL",
+          "BIBLE_RULE",
+          "r_bonded not rendered in prose (none of: ['hound', 'pup', 'bracken'])"
+        ]
+      ]
+    },
+    {
+      "engine": "bonsai",
+      "chapter": "ch-003",
+      "words": 1511,
+      "draft_words": 1428,
+      "verdict": "FAIL",
+      "gate": "WARN",
+      "dialogue_pct": 4.9,
+      "business": 2.1,
+      "est_minutes": 9.4,
+      "issues": [
+        [
+          "WARN",
+          "CLICHE",
+          "1 clich� phrases: ['heart hammered']"
+        ],
+        [
+          "WARN",
+          "REPETITION",
+          "5-grams repeated 3+: [('then he turned and walked', 3)]"
+        ],
+        [
+          "WARN",
+          "DIALOGUE",
+          "dialogue only 4.9% - audio-first wants 12-25%"
+        ],
+        [
+          "WARN",
+          "BUSINESS",
+          "stage business 2.1/100w, target 1.2-2 � small actions define character, and they are narrated, not silent"
+        ],
+        [
+          "FAIL",
+          "BIBLE_RULE",
+          "r_spirit not rendered in prose (none of: ['elixir', 'aether', 'crucible', 'grade'])"
+        ]
+      ]
+    }
+  ],
+  "codes": {
+    "WARN:CLICHE": {
+      "hits": 5,
+      "chapters": [
+        "ch-001",
+        "ch-002",
+        "ch-003"
+      ],
+      "engines": [
+        "bonsai",
+        "qwen4"
+      ]
+    },
+    "WARN:BUSINESS_REPEAT": {
+      "hits": 1,
+      "chapters": [
+        "ch-001"
+      ],
+      "engines": [
+        "qwen4"
+      ]
+    },
+    "WARN:WORDCOUNT": {
+      "hits": 2,
+      "chapters": [
+        "ch-002",
+        "ch-003"
+      ],
+      "engines": [
+        "bonsai",
+        "qwen4"
+      ]
+    },
+    "FAIL:NAME_STYLE": {
+      "hits": 1,
+      "chapters": [
+        "ch-003"
+      ],
+      "engines": [
+        "qwen4"
+      ]
+    },
+    "WARN:BUSINESS": {
+      "hits": 2,
+      "chapters": [
+        "ch-003"
+      ],
+      "engines": [
+        "bonsai",
+        "qwen4"
+      ]
+    },
+    "WARN:DIALOGUE": {
+      "hits": 2,
+      "chapters": [
+        "ch-001",
+        "ch-003"
+      ],
+      "engines": [
+        "bonsai"
+      ]
+    },
+    "WARN:LENGTH": {
+      "hits": 1,
+      "chapters": [
+        "ch-002"
+      ],
+      "engines": [
+        "bonsai"
+      ]
+    },
+    "WARN:REPETITION": {
+      "hits": 2,
+      "chapters": [
+        "ch-002",
+        "ch-003"
+      ],
+      "engines": [
+        "bonsai"
+      ]
+    },
+    "WARN:DURATION": {
+      "hits": 1,
+      "chapters": [
+        "ch-002"
+      ],
+      "engines": [
+        "bonsai"
+      ]
+    },
+    "FAIL:BIBLE_RULE": {
+      "hits": 2,
+      "chapters": [
+        "ch-002",
+        "ch-003"
+      ],
+      "engines": [
+        "bonsai"
+      ]
+    }
+  }
+}

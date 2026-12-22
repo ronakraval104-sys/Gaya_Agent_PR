@@ -1,0 +1,13 @@
+{
+  "name": "Hilda Marle",
+  "culture": "ashen-reach",
+  "role": "heal-wife and herbalist",
+  "hook": "knows what the bitter brew is and has refused to make it twice",
+  "promote_when": "the first injury that needs more than a bandage",
+  "id": "hilda_marle",
+  "home": "Ashcrown",
+  "where": "Ashcrown",
+  "depth": "light",
+  "kind": "human",
+  "age": null
+}

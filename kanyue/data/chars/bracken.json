@@ -1,0 +1,46 @@
+{
+  "name": "Bracken",
+  "kind": "animal",
+  "culture": "vane-march",
+  "role": "ward-hound pup; bonded later",
+  "age": 1,
+  "look": {
+    "build": "too big for its paws and will be bigger",
+    "face": "the brow of something that will be trusted with a gate",
+    "hair": "brindle, rough, the ribs still showing",
+    "eyes": "one ear that will not stand, one that will",
+    "hands": "not applicable; the paws are the size of a man's palm",
+    "marks": "a docked tail and a notch in the left ear"
+  },
+  "kit": [
+    "a rope collar",
+    "a harness it will grow into",
+    "no name-tag"
+  ],
+  "wardrobe": {
+    "formal": "the rope collar",
+    "travel": "the harness, borrowed",
+    "war": "a spiked collar, made by the smith, not yet worn",
+    "sleep": "wherever Callum is",
+    "mourning": "it will not understand the day and will wait at the door"
+  },
+  "props": [
+    "the harness",
+    "a chewed strap"
+  ],
+  "id": "bracken",
+  "home": "Vanehold",
+  "where": "Vanehold",
+  "depth": "deep",
+  "visual": {
+    "prompt_seed": 74804,
+    "framing": "three-quarter portrait, medieval European, no text in image",
+    "wardrobe_variants": [
+      "formal",
+      "travel",
+      "war",
+      "sleep",
+      "mourning"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "The Bitter Cup",
+  "series": "Rise of the Supreme Master",
+  "contest": "rise-of-the-supreme-master",
+  "world": {
+    "primary": "western-feudal",
+    "accents": []
+  },
+  "genre": [
+    "fantasy",
+    "system and superpowers"
+  ],
+  "protagonist": "callum_vane",
+  "pov": "third limited, past tense, inside the POV character only",
+  "tense": "past",
+  "target_words": [
+    1500,
+    1800
+  ],
+  "target_minutes": [
+    9.0,
+    11.5
+  ],
+  "naming_authority": "story_test/naming.json",
+  "premise": "Callum Vane fails the trial stone before his House, is disowned by his betrothed the same hour, and is offered a bitter brew by a one-eyed sweeper who is not what he seems. Two opposing paths -- iron and aether -- must be held in one furnace, and the Houses will kill to keep that from happening.",
+  "promise": "An outcast who was told he had no furnace will make the Houses answer to him.",
+  "lie_protagonist_believes": "If I am useful enough, they will let me back in.",
+  "truth_he_learns": "The door was never locked from the inside; it was welded by people who needed him outside."
+}

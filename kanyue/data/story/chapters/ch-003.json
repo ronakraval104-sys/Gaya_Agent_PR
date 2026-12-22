@@ -1,0 +1,30 @@
+{
+  "id": "ch-003",
+  "arc": "arc-01",
+  "number": 3,
+  "name": "What the Sweeper Knows",
+  "plot": "Rusk drills him in the yard with a stone harness until his legs fail, and refuses to teach him anything that could be mistaken for a shortcut. Callum buys the harness on debt from the smith, and finds an unmarked coin in the yard strongbox that nobody in the House will account for.",
+  "pov": "callum_vane",
+  "cast": [
+    "callum_vane",
+    "gideon_rusk",
+    "bracken"
+  ],
+  "requires": [
+    "fact:furnace_ignited"
+  ],
+  "produces": [
+    "fact:stone_harness_bought"
+  ],
+  "promises_open": [
+    "p:elises_coin"
+  ],
+  "promises_close": [],
+  "must_render_rules": [
+    "r_no_shortcuts",
+    "r_physical",
+    "r_spirit"
+  ],
+  "end_on": "the coin is dated the month his mother was put out",
+  "words_target": 1650
+}
