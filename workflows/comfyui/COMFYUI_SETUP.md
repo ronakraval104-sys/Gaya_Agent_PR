@@ -75,10 +75,13 @@ Or drag-and-drop any `.json` file directly onto the ComfyUI browser canvas.
    - `run_comfy_ideogram4_t2i.py` — Text-to-image prop/scene runner
    - `run_comfy_minimax_h3.py` — High-fidelity lifestyle & card render runner
 
-3. **`character_photoshoots/` — Consistent Character Workflow JSONs**
-   - 8 ready-to-run photoshoot workflows (`ananya_*`, `rajmata_*`, `shekhar_*`, `veerendra_*`)
+3. **`vistara/` — Vistara ArchViz MiniMax H3 4K Workflows & Runners**
+   - `archviz_minimax_h3_tier1_2k_to_4k.json` — Tier 1 workflow (2K → 4K enhancement)
+   - `archviz_minimax_h3_tier2_native_4k_hero.json` — Tier 2 workflow (native 4K hero image generation using MiniMax H3)
+   - `run_vistara_bird2.py`, `run_vistara_kids_view1.py`, `run_vistara_remaining3.py` — API runner scripts for Vistara scenes
 
-> Note: Place any future **Vistara** workflow JSONs inside `workflows/comfyui/vistara/`.
+4. **`character_photoshoots/` — Consistent Character Workflow JSONs**
+   - 8 ready-to-run photoshoot workflows (`ananya_*`, `rajmata_*`, `shekhar_*`, `veerendra_*`)
 
 ---
 
