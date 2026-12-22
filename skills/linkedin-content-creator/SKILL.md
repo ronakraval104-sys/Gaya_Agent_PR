@@ -2,7 +2,7 @@
 name: linkedin-content-creator
 description: >
   LinkedIn-native content for B2B reach — posts, articles, comment
-  strategy, profile optimization, DM warm-ups. Primary platform for Katviz
+  strategy, profile optimization, DM warm-ups. Primary platform for Ronak R Raval
   AI agency lead-gen and authority building. Pulls platform-specific
   format discipline that doesn't apply elsewhere. Fires on "LinkedIn post
   about X", "tune this for LinkedIn", "rewrite for LinkedIn", "LinkedIn
@@ -52,7 +52,7 @@ LinkedIn is the only major platform where B2B intent is high and the algorithm r
 - "Unpopular opinion:" (it's almost never unpopular)
 
 ## Profile optimization
-- **Headline** = role + outcome + audience, in that order. *"AI automation for service businesses — building the Katviz AI agency"* beats *"Founder | Builder | Visionary"*.
+- **Headline** = role + outcome + audience, in that order. *"AI automation for service businesses — building the Ronak R Raval AI agency"* beats *"Founder | Builder | Visionary"*.
 - **About section** = first 3 lines are everything. The "...see more" cuts it ruthlessly.
 - **Featured section** = your best 3 pieces, pinned. Treat it like a portfolio.
 - **Activity** = stay above 70% comments-to-posts. Pure broadcast tanks reach.

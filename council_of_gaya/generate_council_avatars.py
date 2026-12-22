@@ -14,7 +14,7 @@ from PIL import Image, ImageOps, ImageFilter, ImageDraw, ImageEnhance
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public", "agents")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-SHEET_MECHA = "D:/Ai_Tools/ComfyUI_windows_portable/ComfyUI/output/jarvis_anime_sheet_00001_.png"
+SHEET_MECHA = "D:/Ai_Tools/ComfyUI_windows_portable/ComfyUI/output/gaya_anime_sheet_00001_.png"
 SHEET_SENTINEL = "d:/Ai_Tools/antigravity_ai/mini_gaya/art/concepts/Futuristic Android Sentinel Character Sheet-2.png"
 GRID_HELMETS = "d:/Ai_Tools/antigravity_ai/mini_gaya/art/concepts/Futuristic AI Helmet Collection Grid.png"
 

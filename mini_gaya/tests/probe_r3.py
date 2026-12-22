@@ -1,6 +1,6 @@
 import os, sys, json
 pass
-sys.path.insert(0, r"C:\Users\Ronak\Desktop\JARVIS\sprite")
+sys.path.insert(0, r"C:\Users\Ronak\Desktop\GAYA\sprite")
 from PySide6.QtWidgets import QApplication
 app=QApplication([])
 import gaya_sprite as js, gaya_sprite_hook as hk

@@ -3,7 +3,7 @@
   Top bar : Home · Sessions · Agents tabs, settings, sound, close
   Home    : big live Command Core + status + quick actions | agent grid
   Sessions: hover-to-expand rows -> Jump / Folder / Copy
-  Agents  : latest reports from EDIDTH / VERONICA / FRIDAY / DUM-E, click to open
+  Agents  : latest reports from LOGOS / Bob / Freya / Tvashtar, click to open
 """
 import glob
 import json
@@ -14,14 +14,14 @@ import time
 
 from PySide6.QtCore import QRectF, Qt, QTimer, QUrl, QVariantAnimation
 from PySide6.QtGui import QColor, QDesktopServices, QFont, QPainter, QPen
-from PySide6.QtWidgets import (QGridLayout, QHBoxLayout, QLabel, QPushButton, QSizePolicy,
-                               QStackedWidget, QVBoxLayout, QWidget)
+from PySide6.QtWidgets import (QComboBox, QGridLayout, QHBoxLayout, QLabel, QLineEdit, QPushButton,
+                               QSizePolicy, QStackedWidget, QVBoxLayout, QWidget)
 
 from gaya_island import STATE_RGB, compose_core, to_pixmap
 from sprite_brief import TodayView, gather
 from sprite_ui import NOFOCUS, SessionRow, _ago, esc, focus_session, ui_font
 
-JDIR = os.path.join(os.path.expanduser("~"), ".jarvis")
+JDIR = os.path.join(os.path.expanduser("~"), ".gaya")
 KB = os.path.join(JDIR, "kb")
 AGENTS = [("logos", "🛡️ LOGOS", (255, 215, 60), "Mind & QC Gate"),
           ("bob", "🔨 Bob", (255, 140, 25), "Hands & Builder"),
@@ -31,21 +31,30 @@ STARTUP = os.path.join(os.environ.get("APPDATA", ""), r"Microsoft\Windows\Start 
                        "Mini Gaya.bat")
 
 CSS = """
-QWidget#deck { background: rgba(8,8,10,246); border: 1px solid rgba(255,255,255,26); border-radius: 18px; }
-QWidget#tile { background: rgba(255,255,255,9); border: 1px solid rgba(255,255,255,14); border-radius: 14px; }
-QLabel { color: #e9ecf1; font-family: 'Space Grotesk'; font-size: 9pt; background: transparent; }
-QLabel#title { font-family: 'Space Grotesk'; font-weight: 600; font-size: 12pt; }
-QLabel#muted { color: #8c9098; font-size: 8.5pt; }
-QPushButton { color: #e9ecf1; background: rgba(255,255,255,14); border: 1px solid rgba(255,255,255,26);
-              border-radius: 10px; padding: 6px 10px; font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-weight: 600; font-size: 9.5pt; text-align: center; }
-QPushButton:hover { background: rgba(255,255,255,34); border-color: rgba(255,255,255,45); }
-QPushButton#tab { border: none; background: transparent; border-radius: 12px; padding: 5px 10px;
-                  font-size: 10pt; color: #9aa0aa; }
-QPushButton#tab:hover { background: rgba(255,255,255,14); color: #e9ecf1; }
-QPushButton#tab:checked { background: rgba(255,255,255,26); color: #ffffff; }
-QPushButton#icon { border: none; background: transparent; font-size: 11pt; padding: 3px 7px; color: #9aa0aa; }
-QPushButton#icon:hover { color: #ffffff; background: rgba(255,255,255,14); }
-QPushButton:checked { background: rgba(143,211,255,50); border-color: #8fd3ff; }
+QWidget#deck { background: rgba(9, 10, 14, 248); border: 1px solid rgba(212, 175, 55, 110); border-radius: 18px; }
+QWidget#tile { background: rgba(255, 255, 255, 8); border: 1px solid rgba(255, 255, 255, 18); border-radius: 14px; }
+QLabel { color: #e9ecf1; font-family: 'Space Grotesk', 'Segoe UI', 'Segoe UI Emoji', sans-serif; font-size: 9.5pt; background: transparent; }
+QLabel#title { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-weight: 700; font-size: 13pt; color: #f7e6a3; letter-spacing: 1px; }
+QLabel#section { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-weight: 700; font-size: 8.5pt; color: #d4af37; letter-spacing: 1.5px; }
+QLabel#muted { color: #9aa3b2; font-size: 8.5pt; }
+QPushButton { color: #e9ecf1; background: rgba(255,255,255,14); border: 1px solid rgba(255,255,255,28);
+              border-radius: 10px; padding: 7px 14px; font-family: 'Space Grotesk', 'Segoe UI', 'Segoe UI Emoji', sans-serif; font-weight: 600; font-size: 9.5pt; text-align: center; }
+QPushButton:hover { background: rgba(255,255,255,34); border-color: rgba(255,255,255,55); }
+QPushButton#tab { border: 1px solid transparent; background: transparent; border-radius: 10px; padding: 6px 13px;
+                  font-size: 9.5pt; font-weight: 600; color: #9aa3b2; }
+QPushButton#tab:hover { background: rgba(255,255,255,14); color: #ffffff; }
+QPushButton#tab:checked { background: rgba(212,175,55,40); border: 1px solid rgba(212,175,55,170); color: #fde68a; }
+QPushButton#icon { border: none; background: transparent; font-size: 11.5pt; padding: 4px 8px; color: #b5bcc7; border-radius: 8px; }
+QPushButton#icon:hover { color: #ffffff; background: rgba(255,255,255,18); }
+QPushButton:checked { background: rgba(212,175,55,42); border-color: #d4af37; color: #fde68a; }
+QPushButton#actTalk { background: rgba(56,189,248,38); border: 1px solid rgba(56,189,248,165); color: #bae6fd; padding: 10px 14px; font-size: 9.5pt; }
+QPushButton#actTalk:hover { background: rgba(56,189,248,78); border-color: #38bdf8; color: #ffffff; }
+QPushButton#actJump { background: rgba(16,185,129,38); border: 1px solid rgba(16,185,129,165); color: #a7f3d0; padding: 10px 14px; font-size: 9.5pt; }
+QPushButton#actJump:hover { background: rgba(16,185,129,78); border-color: #10b981; color: #ffffff; }
+QPushButton#actCouncil { background: rgba(212,175,55,58); border: 1px solid rgba(212,175,55,220); color: #fef08a; padding: 10px 14px; font-size: 9.5pt; }
+QPushButton#actCouncil:hover { background: rgba(212,175,55,115); border-color: #ffd700; color: #ffffff; }
+QPushButton#actProjects { background: rgba(168,85,247,38); border: 1px solid rgba(168,85,247,165); color: #e9d5ff; padding: 10px 14px; font-size: 9.5pt; }
+QPushButton#actProjects:hover { background: rgba(168,85,247,78); border-color: #a855f7; color: #ffffff; }
 """
 
 
@@ -82,7 +91,7 @@ class AgentPill(QWidget):
     def __init__(self, deck, key, name, rgb, role):
         super().__init__()
         self.deck, self.key, self.name, self.rgb, self.role = deck, key, name, rgb, role
-        self.setFixedHeight(46)
+        self.setFixedHeight(56)
         self.setCursor(Qt.PointingHandCursor)
         self.setAttribute(Qt.WA_Hover)
         self.hot = False
@@ -138,16 +147,16 @@ class Deck(QWidget):
         outer.setContentsMargins(0, 0, 0, 0)
         self.card = QWidget(objectName="deck")
         self.card.setStyleSheet(CSS)
-        self.card.setFixedWidth(700)
+        self.card.setFixedWidth(880)
         outer.addWidget(self.card)
         root = QVBoxLayout(self.card)
-        root.setContentsMargins(12, 10, 12, 12)
-        root.setSpacing(10)
+        root.setContentsMargins(16, 14, 16, 16)
+        root.setSpacing(12)
 
         # ---- top bar
         bar = QHBoxLayout()
         self.tabs = []
-        for i, (glyph, tip) in enumerate((("⌂  Home", "Home"), ("☀  Today", "Done + to-do"), ("⚡  Sessions", "Sessions"), ("◆  Agents", "Agents"))):
+        for i, (glyph, tip) in enumerate((("⌂  Home", "Home"), ("☀  Today", "Done + to-do + calendar"), ("📁  Projects", "Linked Antigravity & OpenCode projects"), ("⚡  Sessions", "Sessions"), ("◆  Agents", "Agents"))):
             b = QPushButton(glyph, objectName="tab")
             b.setCheckable(True)
             b.setToolTip(tip)
@@ -177,10 +186,11 @@ class Deck(QWidget):
             bar.addWidget(w)
         root.addLayout(bar)
 
-        # ---- settings strip (hidden until ⚙)
-        self.settings = QWidget()
-        sl = QHBoxLayout(self.settings)
-        sl.setContentsMargins(0, 0, 0, 0)
+        # ---- settings strip (hidden until ⚙) — clean 2-row grid so nothing overflows
+        self.settings = QWidget(objectName="tile")
+        sl = QGridLayout(self.settings)
+        sl.setContentsMargins(10, 10, 10, 10)
+        sl.setSpacing(8)
         self.s_roam = QPushButton("Roam around")
         self.s_body = QPushButton("Full body")
         self.s_start = QPushButton("Start with Windows")
@@ -201,10 +211,10 @@ class Deck(QWidget):
         self.s_voice.clicked.connect(lambda: (self.sprite.toggle_voice(), self._sync()))
         self.s_listen.clicked.connect(lambda: (self.sprite.toggle_wake(), self._sync()))
         self.s_speak.clicked.connect(lambda: (self.sprite.toggle_speaking(), self._sync()))
-        for b in (self.s_roam, self.s_body, self.s_start, self.s_voice, self.s_listen, self.s_speak, self.s_focus):
+        for idx, b in enumerate((self.s_roam, self.s_body, self.s_start, self.s_focus,
+                                 self.s_voice, self.s_listen, self.s_speak)):
             b.setCursor(Qt.PointingHandCursor)
-            sl.addWidget(b)
-        sl.addStretch(1)
+            sl.addWidget(b, idx // 4, idx % 4)
         self.settings.setVisible(False)
         root.addWidget(self.settings)
 
@@ -212,8 +222,10 @@ class Deck(QWidget):
         self.stack = QStackedWidget()
         root.addWidget(self.stack)
         self.stack.addWidget(self._home_page())
-        self.today = TodayView(on_jump=self._jump_sid)
+        self.today = TodayView(on_jump=self._jump_item, on_sync=lambda: self.refresh(force=True))
         self.stack.addWidget(self.today)
+        self.proj_page = self._projects_page()
+        self.stack.addWidget(self.proj_page)
         self.sess_page = QWidget()
         self.sess_rows = QVBoxLayout(self.sess_page)
         self.sess_rows.setContentsMargins(0, 0, 0, 0)
@@ -232,59 +244,77 @@ class Deck(QWidget):
     # ---------------------------------------------------------------- home
     def _home_page(self):
         page = QWidget()
-        lay = QHBoxLayout(page)
-        lay.setContentsMargins(0, 0, 0, 0)
-        lay.setSpacing(10)
+        outer = QVBoxLayout(page)
+        outer.setContentsMargins(0, 0, 0, 0)
+        outer.setSpacing(12)
+
+        top_row = QHBoxLayout()
+        top_row.setSpacing(12)
+
         left = QWidget(objectName="tile")
         ll = QHBoxLayout(left)
-        ll.setContentsMargins(10, 8, 12, 8)
-        ll.addWidget(CoreView(self.sprite))
+        ll.setContentsMargins(16, 14, 16, 14)
+        ll.setSpacing(14)
+        ll.addWidget(CoreView(self.sprite, size=100))
         info = QVBoxLayout()
-        info.setSpacing(3)
+        info.setSpacing(5)
         self.h_title = QLabel("", objectName="title")
         self.h_state = QLabel("")
         self.h_guard = QLabel("", objectName="muted")
         self.h_wait = QLabel("", objectName="muted")
         for w in (self.h_title, self.h_state, self.h_guard, self.h_wait):
             w.setTextFormat(Qt.RichText)
+            w.setWordWrap(True)
             info.addWidget(w)
-        acts = QHBoxLayout()
-        acts.setSpacing(8)
-        talk = QPushButton("💬 Talk to\nGaya")
-        talk.setToolTip("Talk to Gaya: send a message or prompt into your active session")
-        talk.setMinimumHeight(46)
-        talk.clicked.connect(lambda: self.sprite.open_chat())
-
-        self.b_jump = QPushButton("⚡ Jump In\n(Session)")
-        self.b_jump.setToolTip("Jump to the active Antigravity session or IDE window")
-        self.b_jump.setMinimumHeight(46)
-        self.b_jump.clicked.connect(self._jump_waiting)
-
-        council = QPushButton("🏛️ Council\nDashboard")
-        council.setToolTip("Open Council of Gaya command center (http://localhost:4200)")
-        council.setMinimumHeight(46)
-        council.clicked.connect(self._council)
-
-        for b in (talk, self.b_jump, council):
-            b.setCursor(Qt.PointingHandCursor)
-            acts.addWidget(b)
-        info.addSpacing(4)
-        info.addLayout(acts)
         info.addStretch(1)
-        ll.addLayout(info)
-        lay.addWidget(left, 1)
+        ll.addLayout(info, 1)
+        top_row.addWidget(left, 1)
 
         right = QWidget(objectName="tile")
-        grid = QGridLayout(right)
-        grid.setContentsMargins(10, 10, 10, 10)
+        rv = QVBoxLayout(right)
+        rv.setContentsMargins(12, 10, 12, 12)
+        rv.setSpacing(8)
+        rv.addWidget(QLabel("COUNCIL QUAD", objectName="section"))
+        grid = QGridLayout()
         grid.setSpacing(8)
         self.pills = {}
         for i, (key, name, rgb, role) in enumerate(AGENTS):
             pill = AgentPill(self, key, name, rgb, role)
             self.pills[key] = pill
             grid.addWidget(pill, i // 2, i % 2)
-        right.setFixedWidth(300)
-        lay.addWidget(right, 0)
+        rv.addLayout(grid)
+        right.setFixedWidth(360)
+        top_row.addWidget(right, 0)
+        outer.addLayout(top_row)
+
+        # Full-width color-coded action bar — every label 100% readable
+        acts = QHBoxLayout()
+        acts.setSpacing(10)
+
+        council = QPushButton("🏛️  Council Dashboard ↗", objectName="actCouncil")
+        council.setToolTip("Open Council of Gaya command center (http://localhost:4200)")
+        council.setMinimumHeight(44)
+        council.clicked.connect(self._council)
+
+        talk = QPushButton("💬  Talk to Gaya", objectName="actTalk")
+        talk.setToolTip("Send a message or prompt into Antigravity or OpenCode")
+        talk.setMinimumHeight(44)
+        talk.clicked.connect(lambda: self.sprite.open_chat())
+
+        self.b_jump = QPushButton("⚡  Jump In (Session)", objectName="actJump")
+        self.b_jump.setToolTip("Focus the active Antigravity or OpenCode window")
+        self.b_jump.setMinimumHeight(44)
+        self.b_jump.clicked.connect(self._jump_waiting)
+
+        projects = QPushButton("📁  Projects && Calendar", objectName="actProjects")
+        projects.setToolTip("Open linked Antigravity & OpenCode projects tab")
+        projects.setMinimumHeight(44)
+        projects.clicked.connect(lambda: self.show_tab(2))
+
+        for b in (council, talk, self.b_jump, projects):
+            b.setCursor(Qt.PointingHandCursor)
+            acts.addWidget(b, 1)
+        outer.addLayout(acts)
         return page
 
     def _agent_info(self):
@@ -293,7 +323,7 @@ class Deck(QWidget):
             parts = os.path.basename(f).split("-")
             if len(parts) < 3:
                 continue
-            agent = "dum-e" if parts[1] == "dum" else parts[1]
+            agent = "tvashtar" if parts[1] == "dum" else parts[1]
             mt = os.path.getmtime(f)
             if agent not in latest or mt > latest[agent][0]:
                 latest[agent] = (mt, f)
@@ -336,9 +366,98 @@ class Deck(QWidget):
                 self.today.fill(gather(s.sessions))
                 self.relayout()
         elif self.stack.currentIndex() == 2:
-            self._fill_sessions(force)
+            if force:
+                self._fill_projects()
         elif self.stack.currentIndex() == 3:
+            self._fill_sessions(force)
+        elif self.stack.currentIndex() == 4:
             self._fill_agents(latest, verdicts, force)
+
+    def _projects_page(self):
+        page = QWidget()
+        lay = QVBoxLayout(page)
+        lay.setContentsMargins(0, 0, 0, 0)
+        lay.setSpacing(6)
+        # Quick inline composer — type straight into a linked Antigravity or OpenCode project
+        bar = QHBoxLayout()
+        self.p_combo = QComboBox()
+        self.p_combo.setMinimumWidth(200)
+        self.p_combo.setStyleSheet("QComboBox { color:#e9ecf1; background:rgba(255,255,255,14); border:1px solid rgba(255,255,255,26); border-radius:8px; padding:4px 8px; }")
+        self.p_input = QLineEdit()
+        self.p_input.setPlaceholderText("Type task/prompt straight to Antigravity or OpenCode...")
+        self.p_input.setStyleSheet("QLineEdit { color:#e9ecf1; background:rgba(255,255,255,10); border:1px solid rgba(255,255,255,24); border-radius:8px; padding:5px 9px; }")
+        self.p_input.returnPressed.connect(self._dispatch_project_prompt)
+        send_b = QPushButton("Send ↗")
+        send_b.setCursor(Qt.PointingHandCursor)
+        send_b.clicked.connect(self._dispatch_project_prompt)
+        bar.addWidget(self.p_combo)
+        bar.addWidget(self.p_input, 1)
+        bar.addWidget(send_b)
+        lay.addLayout(bar)
+        self.proj_rows = QVBoxLayout()
+        self.proj_rows.setSpacing(5)
+        lay.addLayout(self.proj_rows)
+        return page
+
+    def _fill_projects(self):
+        self._clear(self.proj_rows)
+        self.p_combo.clear()
+        try:
+            import harness_sync
+            projects = harness_sync.discover_projects()
+        except Exception as e:
+            self.proj_rows.addWidget(QLabel("Could not load projects: %s" % str(e)[:80], objectName="muted"))
+            return
+        for p in projects[:14]:
+            h = "opencode" if p["harness"] == "opencode" else "antigravity"
+            htag = "OC" if h == "opencode" else ("BOTH" if p["harness"] == "both" else "AGY")
+            self.p_combo.addItem("[%s] %s" % (htag, p["name"][:32]), {"harness": h, "path": p.get("localPath", ""), "name": p["name"], "sid": p.get("latestSessionId")})
+        agy_p = [p for p in projects if p["harness"] != "opencode"]
+        oc_p = [p for p in projects if p["harness"] == "opencode"]
+        shown = agy_p[:5] + oc_p[:3]
+        if len(shown) < 8:
+            seen_n = {p["name"] for p in shown}
+            shown += [p for p in projects if p["name"] not in seen_n][: 8 - len(shown)]
+        for p in shown:
+            h = p["harness"]
+            htag = "OC" if h == "opencode" else ("AGY+OC" if h == "both" else "AGY")
+            col = "#c084fc" if h == "opencode" else "#d4af37"
+            sub = "%d sessions" % p.get("sessionCount", 0)
+            if p.get("openTodos"):
+                sub += " · %d open todos" % p["openTodos"]
+            if p.get("latestSessionTitle"):
+                sub += " · " + p["latestSessionTitle"][:36]
+            b = QPushButton("[%s]  %s   —   %s" % (htag, p["name"], sub))
+            b.setStyleSheet("text-align:left; padding:6px 10px; border-left:3px solid %s;" % col)
+            b.setCursor(Qt.PointingHandCursor)
+            b.clicked.connect(lambda _=False, pr=p: self._select_project(pr))
+            self.proj_rows.addWidget(b)
+        self.relayout()
+
+    def _select_project(self, pr):
+        for i in range(self.p_combo.count()):
+            d = self.p_combo.itemData(i)
+            if isinstance(d, dict) and d.get("name") == pr["name"]:
+                self.p_combo.setCurrentIndex(i)
+                break
+        self.p_input.setFocus()
+
+    def _dispatch_project_prompt(self):
+        text = self.p_input.text().strip()
+        if not text:
+            return
+        d = self.p_combo.currentData() or {}
+        self.p_input.clear()
+        from sprite_chat import deliver
+        deliver(self.sprite, d.get("sid") if d.get("harness") == "opencode" else None, text,
+                submit=True, title=d.get("name", ""), harness=d.get("harness", "antigravity"),
+                project_path=d.get("path", ""))
+
+    def _jump_item(self, item):
+        if isinstance(item, dict):
+            focus_session(item)
+        else:
+            focus_session({"sid": item})
 
     def _fill_sessions(self, force=False):
         s = self.sprite
@@ -350,7 +469,7 @@ class Deck(QWidget):
         self.sig = sig
         self._clear(self.sess_rows)
         if not s.sessions:
-            self.sess_rows.addWidget(QLabel("No Antigravity sessions in the last 3 hours.", objectName="muted"))
+            self.sess_rows.addWidget(QLabel("No Antigravity or OpenCode sessions found.", objectName="muted"))
         for r in s.sessions[:6]:
             self.sess_rows.addWidget(SessionRow(self, r))
         self.relayout()
@@ -363,7 +482,7 @@ class Deck(QWidget):
         roster = {a[0] for a in AGENTS} | {"general", "explore", "plan"}
         for f in files:
             parts = os.path.basename(f).split("-")
-            agent = ("dum-e" if len(parts) > 1 and parts[1] == "dum" else parts[1] if len(parts) > 1 else "?")
+            agent = ("tvashtar" if len(parts) > 1 and parts[1] == "dum" else parts[1] if len(parts) > 1 else "?")
             if agent not in roster:
                 continue                               # skip compaction summaries etc.
             rgb = next((a[2] for a in AGENTS if a[0] == agent), (200, 200, 200))

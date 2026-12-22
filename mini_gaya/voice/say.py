@@ -1,8 +1,8 @@
 """Make J say something, from any session or script:  python say.py "Good morning, Boss." [--now]
-Simulate something Boss said (no mic needed):       python say.py --hear "Jarvis, prepare for work"
+Simulate something Boss said (no mic needed):       python say.py --hear "Gaya, prepare for work"
 
 Goes through the sprite hook (same HMAC handshake as every other event), so only a local
-process holding ~/.jarvis/sprite.key can put words in J's mouth. --now interrupts whatever
+process holding ~/.gaya/sprite.key can put words in J's mouth. --now interrupts whatever
 J is saying. Prints nothing; exit 0 even when J is not running (it just stays quiet).
 (Use this rather than piping JSON from PowerShell 5.1 - that path never reaches the hook.)
 """

@@ -51,9 +51,9 @@ If any of those three is missing, it's not an action item — it's a hope.
 
 | Bad | Good |
 |---|---|
-| "Look into pricing" | "@Katviz — propose 3 pricing tiers in a 1-pager — due Friday Jun 30" |
-| "Follow up with Microtronix" | "@Reyansh — email Microtronix re: P2.5 module delivery date — due Wed" |
-| "We should think about marketing" | "@Katviz — draft Q3 content calendar — due Jul 5" |
+| "Look into pricing" | "@Ronak R Raval — propose 3 pricing tiers in a 1-pager — due Friday Jun 30" |
+| "Follow up with client-project" | "@Reyansh — email client-project re: P2.5 module delivery date — due Wed" |
+| "We should think about marketing" | "@Ronak R Raval — draft Q3 content calendar — due Jul 5" |
 
 ## Routing the notes (with memory partitions)
 - **Decisions** → route to `/decision <text>` → Decision Records section in memory + `40_Decisions/` in vault
@@ -74,7 +74,7 @@ A pre-meeting brief turns most 30-min meetings into 15-min decisions.
 ## Hard rules
 - **No verbatim transcripts.** Transcripts are searchable archives; notes are decisions + actions. Different tools.
 - **Send notes within 4 hours** of the meeting. After that, owner-memory has drifted; people argue.
-- **Read the actions out loud** at meeting end. "So action items: Katviz — X by Friday, Reyansh — Y by Wednesday. Anything I missed?" Catches drift in real-time.
+- **Read the actions out loud** at meeting end. "So action items: Ronak R Raval — X by Friday, Reyansh — Y by Wednesday. Anything I missed?" Catches drift in real-time.
 - **Owners agree in the room.** Don't assign actions to people who didn't agree to them — they won't do it.
 
 ## Anti-patterns

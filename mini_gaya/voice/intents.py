@@ -2,7 +2,7 @@
 
 Three lanes:
   DO      approval words (only while exactly one card is up) -> J commands -> routines
-          (from ~/.jarvis/voice/routines.yaml, editable) -> "open <app>"
+          (from ~/.gaya/voice/routines.yaml, editable) -> "open <app>"
   CLAUDE  only by an explicit verb: "tell <session>: ..." / "ask claude ..." / "new session: ..."
   ASK     everything else is a conversation with J, answered from this PC (voice/brain.py)
           and spoken back. It never opens, types into or starts a Claude Code session.
@@ -16,27 +16,27 @@ import yaml
 
 HOME = os.path.expanduser("~")
 GDIR = os.path.join(HOME, ".gaya")
-ROUTINES = os.path.join(GDIR if os.path.exists(GDIR) else os.path.join(HOME, ".jarvis"), "voice", "routines.yaml")
+ROUTINES = os.path.join(GDIR if os.path.exists(GDIR) else os.path.join(HOME, ".gaya"), "voice", "routines.yaml")
 
 DEFAULT_ROUTINES = """\
-# Voice routines. Say any phrase in `say` and J runs the steps in order.
+# Voice routines. Say any phrase in `say` and Mini Gaya runs the steps in order.
 # step kinds:  app: <exe path> [args: [...]]   url: <https://...>   folder: <path>   say: <text>
 work:
   say: ["prepare for work", "work mode", "let's work", "start work", "office mode"]
   steps:
-    - say: "Preparing for work, Ros."
-    - app: "D:/Microsoft VS Code/Code.exe"
-      args: ["C:/Users/Ronak/Desktop/JARVIS"]
-    - app: "C:/Program Files/Google/Chrome/Application/chrome.exe"
-      args: ["--profile-directory=Profile 3"]          # VisualRhyme SUBS (katvisualrhyme@gmail.com)
-    - folder: "C:/Users/Ronak/Desktop/Quote_PQM"
-agency:
-  say: ["agency mode", "katviz mode", "prepare for agency"]
+    - say: "Preparing for work, Ron."
+    - folder: "D:/Ai_Tools/antigravity_ai"
+    - url: "http://localhost:4200"
+opencode:
+  say: ["open opencode", "opencode mode", "open core"]
   steps:
-    - say: "Agency mode, Ros."
-    - app: "C:/Program Files/Google/Chrome/Application/chrome.exe"
-      args: ["--profile-directory=Profile 12"]         # katviz.ai
-    - folder: "C:/Users/Ronak/Desktop/Katviz AI"
+    - say: "Opening OpenCode, Ron."
+    - app: "C:/Users/rossi/AppData/Local/Programs/@opencode-aidesktop/OpenCode.exe"
+antigravity:
+  say: ["open antigravity", "antigravity mode"]
+  steps:
+    - say: "Opening Antigravity, Ron."
+    - app: "C:/Users/rossi/AppData/Local/Programs/antigravity/Antigravity.exe"
 council:
   say: ["open the council", "gaya council", "show me the council"]
   steps:
@@ -44,15 +44,14 @@ council:
 """
 
 APPS = {
+    "antigravity": (os.path.join(HOME, r"AppData\Local\Programs\antigravity\Antigravity.exe"), []),
+    "opencode": (os.path.join(HOME, r"AppData\Local\Programs\@opencode-aidesktop\OpenCode.exe"), []),
     "vs code": ("D:/Microsoft VS Code/Code.exe", []), "vscode": ("D:/Microsoft VS Code/Code.exe", []),
     "code": ("D:/Microsoft VS Code/Code.exe", []),
     "chrome": ("C:/Program Files/Google/Chrome/Application/chrome.exe", ["--profile-directory=Profile 3"]),
     "visual rhyme chrome": ("C:/Program Files/Google/Chrome/Application/chrome.exe", ["--profile-directory=Profile 3"]),
-    "katviz chrome": ("C:/Program Files/Google/Chrome/Application/chrome.exe", ["--profile-directory=Profile 12"]),
     "whatsapp": ("shell:AppsFolder\\5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App", []),
-    "obsidian": (os.path.join(HOME, "Desktop", "Agents ;)", "Obsidian.lnk"), []),
-    "comfy": (os.path.join(HOME, "Desktop", "Agents ;)", "ComfyUI.lnk"), []),
-    "explorer": ("explorer.exe", []), "quotes": ("explorer.exe", [os.path.join(HOME, "Desktop", "Quote_PQM")]),
+    "explorer": ("explorer.exe", []), "workspace": ("explorer.exe", [r"D:\Ai_Tools\antigravity_ai"]),
     "notepad": ("notepad.exe", []), "calculator": ("calc.exe", []),
 }
 
@@ -72,8 +71,8 @@ def load_routines():
         return {}
 
 
-# how Whisper spells "Gaya" / "Mini Gaya" / "Jarvis"
-VOC = r"(gaya|mini gaya|mini-gaya|gaia|guy-a|gya|guya|jarvis|jarvus|jarves|javis|jervis|mini j|j)"
+# how Whisper spells "Gaya" / "Mini Gaya" / "Gaya"
+VOC = r"(gaya|mini gaya|mini-gaya|gaia|guy-a|gya|guya|gaya|jarvus|jarves|javis|jervis|mini j|j)"
 
 
 def norm(t):
@@ -86,9 +85,9 @@ def norm(t):
 
 def greeting(t=""):
     if "night" in t:
-        return "Good night, Ros. Rest well."
+        return "Good night. Rest well."
     h = time.localtime().tm_hour
-    return "Good %s, Ros." % ("morning" if h < 12 else "afternoon" if h < 17 else "evening")
+    return "Good %s." % ("morning" if h < 12 else "afternoon" if h < 17 else "evening")
 
 
 def launch(step):
@@ -110,9 +109,9 @@ def route(text, pending_cards):
     """Returns (kind, payload, spoken_reply). kind in: approve, command, routine, open, tell, new, chat, none"""
     t = norm(text)
     if not t:
-        if re.search(r"gaya|mini gaya|jarvis|mini j", text.lower()):           # just "Hey Gaya"
-            return "command", ("greet", None), "Yes, Ros?"
-        return "none", None, "I didn't catch that, Ros."
+        if re.search(r"gaya|mini gaya|gaya|mini j", text.lower()):           # just "Hey Gaya"
+            return "command", ("greet", None), "Yes?"
+        return "none", None, "Didn't catch that."
     words = t.split()
     # approvals - short utterance, exactly one card up, never "always" / "all" (one click, one card, by voice)
     if pending_cards == 1 and len(words) <= 3 and not {"always", "all", "everything", "forever"} & set(words):
@@ -135,7 +134,7 @@ def route(text, pending_cards):
         (r"^(show |what are (the )?|tell me (about )?(the )?|list )?(antigravity |gemini |cloud |cloude |claude )?sessions?$|^what('s| is) (waiting|pending)( on me)?$", "sessions", ""),
         (r"^(jump|go) (to|into) (.+)$", "jump", ""),
         (r"^(mute|quiet|shut up|silence)$", "mute", "Muted."),
-        (r"^(unmute|speak|talk to me)$", "unmute", "Back, Ros."),
+        (r"^(unmute|speak|talk to me)$", "unmute", "Back online."),
         (r"^(mute|disable|turn off|stop) (wake( word)?|hey gaya|listening)$", "wake_off", "Wake word muted."),
         (r"^(unmute|enable|turn on|start) (wake( word)?|hey gaya|listening)$", "wake_on", "Wake word active."),
         (r"^(voice off|stop voice)$", "voice_off", "Voice off."),
@@ -144,7 +143,7 @@ def route(text, pending_cards):
         (r"^(roam|walk around)$", "roam", "Roaming."),
         (r"^(stay|stop roaming|stay put)$", "stay", "Staying."),
         (r"^(what time is it|what('s| is) the (time|date|day)|what day is it|time|date)$", "time", ""),
-        (r"^(thank you|thanks|cheers)$", "thanks", "Anytime, Ros."),
+        (r"^(thank you|thanks|cheers)$", "thanks", "Anytime."),
         (r"^(run )?(security|agent ?shield)( scan)?$|^security audit$", "security", "Running AgentShield security scan."),
     ]
     for pat, kind, reply in cmds:
@@ -163,9 +162,9 @@ def route(text, pending_cards):
         for name, (exe, args) in sorted(APPS.items(), key=lambda kv: -len(kv[0])):
             if want == name or want.startswith(name):
                 return "open", (name, exe, args), "Opening %s." % name
-        return "open", (want, None, None), "I don't know %s yet, Ros. Add it to the app list." % want
+        return "open", (want, None, None), "I don't know %s yet. Add it to the app list." % want
     # into an Antigravity session - only ever by an explicit verb
-    m = re.match(r"^(ask|tell|send( this| it)? to) (antigravity|gaya|gemini|claude|jarvis)[:,]?\s+(.+)$", t)
+    m = re.match(r"^(ask|tell|send( this| it)? to) (antigravity|gaya|gemini|claude|gaya)[:,]?\s+(.+)$", t)
     if m:
         return "tell", ("antigravity", m.group(4)), "Sent to Antigravity."
     m = re.match(r"^(tell|ask) (.+?)\s*[:,]\s*(.+)$", t)          # "tell all docs: print it"

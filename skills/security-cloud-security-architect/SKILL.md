@@ -3,7 +3,7 @@ name: security-cloud-security-architect
 description: >
   Cloud and platform configuration security — IAM, network segmentation,
   data-plane vs control-plane access, secret stores, platform-level
-  hardening for Vercel/Netlify/Railway/AWS/GCP. DUM-E pool — fires on
+  hardening for Vercel/Netlify/Railway/AWS/GCP. Tvashtar pool — fires on
   "secure our cloud setup", "IAM review", "harden our Vercel/AWS",
   "platform security check".
 ---

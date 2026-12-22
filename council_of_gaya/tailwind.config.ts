@@ -35,7 +35,7 @@ const config: Config = {
         // Legacy tokens kept for un-migrated components — resolve to Monolith values
         void: { 0: "#0a0a0a", 100: "#141414", 200: "#1c1c1c" },
         arc: { teal: "#f2f2f2", "teal-glow": "#f2f2f2" },
-        stark: { orange: "#ff2d3f", "orange-hot": "#ffb000" },
+        gaya: { gold: "#FFD73C", "gold-hot": "#FFE066" },
         vr: { primary: "#f2f2f2", lift: "#f2f2f2", deep: "#0a0a0a", metal: "#9c9c9c" },
         kv: { magenta: "#ff2d3f", violet: "#f2f2f2", cyan: "#f2f2f2", yellow: "#ffb000" }
       },

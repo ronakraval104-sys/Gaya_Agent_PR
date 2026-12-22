@@ -9,25 +9,25 @@ SILENT = {"deck_close", "sessions", "jump", "hide", "time", "greet"}   # reply c
 
 CASES = [  # (heard, pending cards, expected kind, expected payload head)
     # greetings - with the name mangled, with extra words, with a command after
-    ("Hey Jarvis.", 0, "command", "greet"),
-    ("Hello, Jols.", 0, "command", "greet"),                 # 15 Oct 11:41 - Whisper's "Jarvis"
+    ("Hey Gaya.", 0, "command", "greet"),
+    ("Hello, Jols.", 0, "command", "greet"),                 # 15 Oct 11:41 - Whisper's "Gaya"
     ("Good morning, toast.", 0, "command", "greet"),         # 15 Oct 11:41
     ("Good morning down the street.", 0, "command", "greet"),  # 15 Oct 11:59 - this one opened a session
-    ("Good morning, Jarvis", 0, "command", "greet"),
+    ("Good morning, Gaya", 0, "command", "greet"),
     ("good night j", 0, "command", "greet"),
     ("hey open the deck", 0, "command", "deck"),
-    ("good morning jarvis what's waiting on me", 0, "command", "sessions"),
+    ("good morning gaya what's waiting on me", 0, "command", "sessions"),
     ("Thanks, J.", 0, "command", "thanks"),
     # J commands
-    ("Jarvis, what time is it?", 0, "command", "time"),
+    ("Gaya, what time is it?", 0, "command", "time"),
     ("what's the date", 0, "command", "time"),
-    ("open the deck, jarvis", 0, "command", "deck"),
+    ("open the deck, gaya", 0, "command", "deck"),
     ("what is waiting on me", 0, "command", "sessions"),
     ("jump to all docs", 0, "command", "jump"),
     ("hide", 0, "command", "hide"),
     # routines / apps
-    ("jarvis prepare for work", 0, "routine", "work"),
-    ("open katviz chrome", 0, "open", "katviz chrome"),
+    ("gaya prepare for work", 0, "routine", "work"),
+    ("open opencode", 0, "routine", "opencode"),
     ("open vs code", 0, "open", "vs code"),
     # approvals - one card, short, never always/all
     ("allow", 1, "approve", "allow"),
@@ -40,12 +40,12 @@ CASES = [  # (heard, pending cards, expected kind, expected payload head)
     # into Claude Code - explicit verbs only
     ("tell all docs: print it", 0, "tell", "all docs"),
     ("tell all docs to print it", 0, "tell", "all docs"),
-    ("ask claude: what is the microtronix gstin", 0, "tell", "antigravity"),
-    ("send this to jarvis rebuild the quote", 0, "tell", "antigravity"),
+    ("ask claude: what is the client-project tax-id", 0, "tell", "antigravity"),
+    ("send this to gaya rebuild the quote", 0, "tell", "antigravity"),
     ("new session: audit the kit", 0, "new", "audit the kit"),
     # conversation with J - answered locally, never a session
     ("what did we do on laxcon", 0, "ask", "what did we do on laxcon"),
-    ("give me edidth's last report", 0, "ask", "give me edidth's last report"),
+    ("give me logos's last report", 0, "ask", "give me logos's last report"),
     ("what's happening", 0, "ask", "what's happening"),
     ("who are you", 0, "ask", "who are you"),
     ("", 0, "none", None),
@@ -64,7 +64,7 @@ for heard, cards, kind, head in CASES:
     if ok and k == "command" and got not in SILENT:
         ok = bool(reply)                                      # a command Boss can hear back
     if ok and k == "command" and got == "greet":
-        ok = reply.startswith(("Good ", "Yes, Ros", "Yes, Boss", "Yes, R0n"))
+        ok = reply.startswith(("Good ", "Yes?", "Yes, Ros", "Yes, Boss", "Yes, R0n"))
     if ok and k == "ask":
         ok = reply == ""                                      # the brain speaks, not the router
     fails += not ok

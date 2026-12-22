@@ -5,7 +5,7 @@ description: >
   design patterns, authentication architecture, session management,
   authorization models, secrets management, secure SDLC integration.
   Pairs with `ethical-hacking` (which is testing) — appsec is the
-  ARCHITECTURE side: building right vs finding broken. DUM-E pool —
+  ARCHITECTURE side: building right vs finding broken. Tvashtar pool —
   fires on "design a secure auth flow", "review this for security
   before we build", "secrets architecture", "appsec review".
 ---

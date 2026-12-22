@@ -2,7 +2,7 @@ import type { PersonaScope, Priority, MemoryType, KnowledgeRecord } from "./type
 import type { CouncilSeatId } from "../council";
 
 const VR_KEYWORDS = [
-  "vr", "visual-rhyme", "visualrhyme", "microtronix", "led", "quote", "quote-pqm",
+  "gaya", "council", "antigravity", "opencode", "calendar", "followup",
   "dealer", "pixel-quote", "leynna", "reyansh", "cabinet", "module", "warranty",
   "gst", "sqft", "solidtwin", "gopi", "harit", "cantex", "hexa", "panther",
   "raj-appliances", "dd-enterprise", "power-calc", "storm", "laxcon", "ia-dishank",
@@ -10,7 +10,7 @@ const VR_KEYWORDS = [
   "curved-led", "led-wall", "led-saas", "pqm", "pi-po", "po-vs-pi",
   "growel", "bella-aroma", "bansal", "green-palazzo", "vr-content", "vr-hiring",
   "arha", "docs-workspace", "quote-generation", "state-cabinet", "true-area",
-  "virtual-pixel", "warranty-by-series", "microtronix-gstin", "kathan"
+  "logos", "bob", "freya", "tvashtar"
 ];
 
 const GAYA_AI_KEYWORDS = [
@@ -69,8 +69,7 @@ export function extractTags(slug: string, type: MemoryType, body: string): strin
   const bodyLower = body.toLowerCase();
 
   // domain tags
-  if (/\bgstin\b/i.test(body)) tags.add("compliance");
-  if (/\bpricing\b|\brate\b|\bmrp\b/i.test(body)) tags.add("pricing");
+    if (/\bpricing\b|\brate\b|\bmrp\b/i.test(body)) tags.add("pricing");
   if (/\bquote\b|\bpo\b|\bpi\b/i.test(body)) tags.add("quote");
   if (/\bdesign\b|\blogo\b|\bbrand\b/i.test(body)) tags.add("design");
   if (/\bgithub\b|\bvercel\b|\bdeploy\b/i.test(body)) tags.add("infra");

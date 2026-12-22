@@ -1,12 +1,12 @@
 ---
 name: testing-reality-checker
 description: >
-  Formal reality-check protocol — EDIDTH's deepest tool. When a claim,
+  Formal reality-check protocol — LOGOS's deepest tool. When a claim,
   result, or "we're done" assertion needs systematic verification against
-  ACTUAL state (not memory, not assumption, not "should work"). DUM-E
+  ACTUAL state (not memory, not assumption, not "should work"). Tvashtar
   pool — fires on "reality-check this", "is this actually true",
   "verify before we ship", "I'm not sure if this works", "audit the
-  claim". Often pulled by EDIDTH for hard QC passes.
+  claim". Often pulled by LOGOS for hard QC passes.
 ---
 
 # Reality Checker
@@ -58,7 +58,7 @@ For each check:
 - What was observed (with timestamp)
 - Whether it matches the claim
 
-This becomes the audit trail. Future-you (or EDIDTH on a re-check) needs the evidence.
+This becomes the audit trail. Future-you (or LOGOS on a re-check) needs the evidence.
 
 ### 6. Render the verdict
 ```
@@ -68,13 +68,13 @@ Reality-check verdict: PASS / PARTIAL / FAIL — <one-line reason>
 - **PARTIAL**: some checks pass, some don't. Name which.
 - **FAIL**: claim is wrong; reality differs.
 
-## Example reality-checks (Katviz-relevant)
+## Example reality-checks (Ronak R Raval-relevant)
 
 ### Claim: "v8 charter is live on the repo"
 Checks:
 - `git fetch && git rev-parse origin/main` → confirm commit hash
-- `gh api repos/katviZ/jarvis/contents/SKILL.md --jq .content | base64 -d` → confirm content matches local
-- `gh api repos/katviZ/jarvis/tags --jq '.[] | .name'` → confirm tag exists
+- `gh api repos/ronak-raval/gaya/contents/SKILL.md --jq .content | base64 -d` → confirm content matches local
+- `gh api repos/ronak-raval/gaya/tags --jq '.[] | .name'` → confirm tag exists
 Verdict: PASS only if all three confirm.
 
 ### Claim: "The PQM smart-cabinet auto-fit feature works"
@@ -85,7 +85,7 @@ Checks:
 - Try one edge case (e.g., dimensions outside reasonable range)
 Verdict: based on observation, not "I added the code."
 
-### Claim: "EDIDTH's memory says X is happening"
+### Claim: "LOGOS's memory says X is happening"
 Checks:
 - `grep -n "X" .agents/skills/omni-gaya/OMNI_GAYA_MEMORY.md`
 - Check the date of the memory entry — is it stale?

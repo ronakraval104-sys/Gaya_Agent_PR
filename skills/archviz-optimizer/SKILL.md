@@ -1,3 +1,8 @@
+---
+name: archviz-optimizer
+description: Optimize Unreal Engine 5 projects for architectural visualization (ArchViz), Nanite/Lumen tuning, interior scene draw calls, LODs, and memory budgets.
+---
+
 # ArchViz Optimizer — UE5 Optimization for Architectural Visualization
 
 **Domain:** Unreal Engine 5 / ArchViz / Real Estate Visualization

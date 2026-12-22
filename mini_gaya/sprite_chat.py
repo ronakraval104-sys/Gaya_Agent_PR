@@ -107,83 +107,62 @@ def press(*vks, ctrl=False):
 
 
 # ------------------------------------------------------------------ delivery
-def deliver(sprite, sid, text, submit=True, title="", route="auto"):
-    """Get `text` into session `sid` (None = new session). Never blocks the UI.
-
-    route: "auto"  = Claude Code's own session pipe when the target is open
-                     (arrives as a message from "GAYA sprite"); else the UI route
-           "type"  = always the UI route: it's typed into the chat as you
-           "draft" = UI route, no Enter
-    """
+def deliver(sprite, sid, text, submit=True, title="", route="auto", harness=None, project_path=""):
+    """Get `text` into Antigravity or OpenCode (non-blocking background thread)."""
     text = text.strip()
     if not text:
         return
-    live = live_sessions()
-    name = title or (live.get(sid, {}).get("name") if sid else "") or "a new session"
     if route == "draft":
         submit = False
 
-    # 1. the real pipe - on a thread, the receiver holds the pipe open until we time out
-    if route == "auto" and sid and sid in live:
-        import threading
-        box = {}
+    # Infer harness/path from sprite.sessions when called with only sid
+    if not harness:
+        if sid and str(sid).startswith("ses_"):
+            harness = "opencode"
+        else:
+            for r in getattr(sprite, "sessions", []):
+                if r.get("sid") == sid or r.get("id") == sid:
+                    harness = r.get("harness", "antigravity")
+                    project_path = project_path or r.get("cwd_full", "")
+                    title = title or r.get("title", "")
+                    break
+    harness = (harness or "antigravity").lower()
+    name = title or ("OpenCode" if harness == "opencode" else "Antigravity")
 
-        def work():
-            try:
-                import cc_peer
-                box["res"] = cc_peer.send(sid, text, timeout=1.2)
-            except Exception as e:
-                box["err"] = "%s: %s" % (type(e).__name__, str(e)[:120])
+    import threading
+    box = {}
 
-        threading.Thread(target=work, daemon=True).start()
+    def work():
+        try:
+            import harness_sync
+            box["res"] = harness_sync.dispatch(
+                harness=harness,
+                prompt=text,
+                project_path=project_path,
+                session_id=sid if sid and not str(sid).startswith("proj:") else None,
+                title=title or None,
+                submit=submit and route != "type",
+            )
+        except Exception as e:
+            box["err"] = "%s: %s" % (type(e).__name__, str(e)[:120])
 
-        def poll(n=0):
-            if "res" in box:
+    threading.Thread(target=work, daemon=True).start()
+
+    def poll(n=0):
+        if "res" in box:
+            res = box["res"]
+            if res.get("ok"):
                 sprite.sound.play("send")
-                sprite.toast("approved", "Sent to %s" % name[:40], text[:90])
-            elif "err" in box or n > 40:
-                import logging
-                logging.warning("pipe send failed (%s) - falling back to typing", box.get("err", "timeout"))
-                deliver(sprite, sid, text, submit=submit, title=title, route="type")
+                sprite.toast("approved", "Sent → %s" % name[:36], res.get("message", text[:80]))
             else:
-                QTimer.singleShot(100, lambda: poll(n + 1))
-        poll()
-        return
+                sprite.toast("broken", "Dispatch failed (%s)" % name[:28], str(res.get("error", ""))[:90])
+        elif "err" in box or n > 60:
+            sprite.toast("broken", "Couldn't reach %s" % name[:28], box.get("err", "timeout")[:90])
+        else:
+            QTimer.singleShot(100, lambda: poll(n + 1))
 
-    def after_reveal(step):
-        if step > 10:                                  # ~3 s and VS Code never came up
-            set_clipboard_text(text)
-            sprite.toast("hold", "Couldn't reach VS Code", "your message is on the clipboard - paste it in")
-            return
-        if not vscode_in_front():
-            if step == 2:
-                _focus_window({"cwd": "", "entry": "claude-vscode"})
-            QTimer.singleShot(300, lambda: after_reveal(step + 1))
-            return
-        QTimer.singleShot(350, finish)
-
-    def finish():
-        if sid and sid in live:                        # open session: paste into its input
-            set_clipboard_text(text)
-            press(VK_V, ctrl=True)
-        if submit:
-            QTimer.singleShot(250, lambda: press(VK_RETURN))
-        sprite.sound.play("send")
-        sprite.toast("approved" if submit else "info",
-                     ("Sent to %s" if submit else "Drafted in %s - press Enter there") % name[:40], text[:90])
-
-    if sid and sid in live:
-        url = "vscode://anthropic.claude-code/open?session=" + sid
-    else:
-        q = "prompt=" + urllib.parse.quote(text, safe="")
-        url = "vscode://anthropic.claude-code/open?" + (("session=%s&" % sid) if sid else "") + q
-    try:
-        os.startfile(url)
-    except OSError as e:
-        set_clipboard_text(text)
-        sprite.toast("broken", "Couldn't open VS Code", str(e)[:80])
-        return
-    QTimer.singleShot(500, lambda: after_reveal(0))
+    poll()
+    return
 
 
 # ------------------------------------------------------------------ the composer window
@@ -243,30 +222,37 @@ class Composer(QWidget):
 
     def open(self, preselect_sid=None):
         self.target.clear()
-        self.target.addItem("＋  New session", None)
-        live = live_sessions()
+        self.target.addItem("＋  New Antigravity session", {"harness": "antigravity", "sid": None, "path": r"d:\Ai_Tools\antigravity_ai"})
+        self.target.addItem("＋  New OpenCode session", {"harness": "opencode", "sid": None, "path": r"D:\Ai_Tools\Open_code"})
         seen = set()
+        try:
+            import harness_sync
+            for p in harness_sync.discover_projects()[:12]:
+                h = "opencode" if p["harness"] == "opencode" else "antigravity"
+                tag = "OC" if h == "opencode" else ("AGY+OC" if p["harness"] == "both" else "AGY")
+                self.target.addItem("[%s] Project: %s" % (tag, p["name"][:34]),
+                                    {"harness": h, "sid": None, "path": p.get("localPath", ""), "title": p["name"]})
+        except Exception:
+            pass
         for r in self.sprite.sessions:
             sid = r.get("sid")
             if not sid or sid in seen:
                 continue
             seen.add(sid)
-            tag = {"working": "working", "waiting": "waiting for you", "idle": "open",
-                   "closed": "closed"}.get(r["status"], r["status"])
-            self.target.addItem("%s   ·  %s" % (r["title"][:38], tag), sid)
-        for sid, d in live.items():                       # live but not in the recent list
-            if sid not in seen:
-                self.target.addItem("%s   ·  %s" % (d.get("name", sid[:8]), d.get("status", "")), sid)
+            htag = "OC" if r.get("harness") == "opencode" else "AGY"
+            tag = {"working": "working", "waiting": "waiting", "idle": "open", "closed": "closed"}.get(r["status"], r["status"])
+            self.target.addItem("[%s] %s · %s" % (htag, r["title"][:32], tag),
+                                {"harness": r.get("harness", "antigravity"), "sid": sid, "path": r.get("cwd_full", ""), "title": r["title"]})
         if preselect_sid:
-            i = self.target.findData(preselect_sid)
-            if i >= 0:
-                self.target.setCurrentIndex(i)
+            for i in range(self.target.count()):
+                d = self.target.itemData(i)
+                if isinstance(d, dict) and d.get("sid") == preselect_sid:
+                    self.target.setCurrentIndex(i)
+                    break
         self._hint()
         self.show()
         self.raise_()
         self.activateWindow()
-        # Windows only hands the foreground to the process that owns it; the
-        # click came from a no-focus window, so take it the official way.
         u = ctypes.windll.user32
         u.keybd_event(0x12, 0, 0, 0)
         u.keybd_event(0x12, 0, KEYUP, 0)
@@ -275,21 +261,21 @@ class Composer(QWidget):
         QTimer.singleShot(120, lambda: (self.activateWindow(), self.box.setFocus()))
 
     def _hint(self):
-        sid = self.target.currentData()
-        live = live_sessions()
-        if sid is None:
-            self.hint.setText("Send = new chat with this")
-        elif sid in live:
-            self.hint.setText("Send = via session pipe · Type = as you")
+        d = self.target.currentData() or {}
+        if isinstance(d, dict) and d.get("harness") == "opencode":
+            self.hint.setText("Routes directly to OpenCode CLI")
         else:
-            self.hint.setText("Send = reopen with this")
+            self.hint.setText("Routes to Antigravity (API or IDE)")
 
     def _go(self, route):
         text = self.box.toPlainText().strip()
         if not text:
             return
-        sid = self.target.currentData()
-        title = self.target.currentText().split("   ·")[0].strip() if sid else ""
+        d = self.target.currentData() or {}
+        if isinstance(d, dict):
+            sid, harness, path, title = d.get("sid"), d.get("harness", "antigravity"), d.get("path", ""), d.get("title", "")
+        else:
+            sid, harness, path, title = d, "antigravity", "", ""
         self.hide()
         self.box.clear()
-        deliver(self.sprite, sid, text, submit=(route != "draft"), title=title, route=route)
+        deliver(self.sprite, sid, text, submit=(route != "draft"), title=title, route=route, harness=harness, project_path=path)

@@ -3,7 +3,7 @@ name: technical-writer
 description: >
   Write clear, useful documentation — READMEs, project handbooks, runbooks,
   API docs, user guides, setup instructions, decision records. The lane
-  between code-and-decks: prose that a future-Katviz (or a future engineer)
+  between code-and-decks: prose that a future-Ronak R Raval (or a future engineer)
   can pick up cold and act on. Different from data-storytelling (which is
   insight-narrative for decks) and from content-creator (which is marketing
   prose). Fires on "write the README", "document this", "make a handbook",
@@ -23,7 +23,7 @@ Docs that earn their place. The test: can a future-you, six months from now, pic
 | **API docs** | Integrator | Endpoint-by-endpoint | *"What can I call, with what, and what comes back?"* |
 | **User guide** | End user | Task-oriented | *"How do I do the thing I want?"* |
 | **Setup docs** | New machine / new dev | Stepwise | *"How do I get this running from zero?"* |
-| **Decision record** | Future-Katviz / team | 1 page | *"What did we decide, why, what did we rule out?"* |
+| **Decision record** | Future-Ronak R Raval / team | 1 page | *"What did we decide, why, what did we rule out?"* |
 
 ## The five rules
 

@@ -62,7 +62,7 @@ def compress(x, drive=1.25):
     return np.tanh(x * drive) / np.tanh(drive)
 
 
-def jarvis(x, sr, strength="mid"):
+def gaya(x, sr, strength="mid"):
     x = x.astype(np.float64)
     x = x / (np.abs(x).max() + 1e-9) * 0.8
     if strength in ("mid", "heavy"):
@@ -85,5 +85,5 @@ if __name__ == "__main__":
     x, sr = sf.read(src)
     if x.ndim > 1:
         x = x.mean(axis=1)
-    sf.write(dst, jarvis(x, sr, strength), sr)
+    sf.write(dst, gaya(x, sr, strength), sr)
     print(dst)

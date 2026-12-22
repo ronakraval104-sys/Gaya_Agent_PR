@@ -12,7 +12,7 @@ human clicked. No sprite running, no proof of key, no ack within 0.8 s, a bad
 signature, a timeout, garbage, or any error -> print nothing, exit 0 ->
 Claude Code asks in its own terminal exactly as if GAYA did not exist.
 
-Handshake (EDIDTH 2026-10-12): the hook says hello {id, auth}; the sprite must
+Handshake (LOGOS 2026-10-12): the hook says hello {id, auth}; the sprite must
 answer {ready: HMAC} BEFORE the hook sends a single byte of the payload, so a
 program squatting the port never sees prompts or commands.
 
@@ -32,7 +32,7 @@ import time
 import uuid
 
 GDIR = os.path.join(os.path.expanduser("~"), ".gaya")
-JDIR = GDIR if os.path.exists(GDIR) else os.path.join(os.path.expanduser("~"), ".jarvis")
+JDIR = GDIR if os.path.exists(GDIR) else os.path.join(os.path.expanduser("~"), ".gaya")
 KEYFILE = os.path.join(JDIR, "secrets", "sprite.key")
 PORT = 8767
 CONNECT_S = 0.3
@@ -59,7 +59,7 @@ def trim(v, flag, top=False, key=None, sizes=None):
     needs in full. File bodies are previews by design (the card prints the real
     size from `sizes`), so cutting them never locks Allow. Only the TOP-LEVEL
     tool_response/tool_output are dropped - a key of that name inside tool_input
-    (e.g. an MCP argument) is shown like any other (EDIDTH r3)."""
+    (e.g. an MCP argument) is shown like any other (LOGOS r3)."""
     if isinstance(v, str):
         if key in PREVIEW_KEYS:
             if len(v) > PREVIEW:
@@ -169,7 +169,7 @@ class Lines:
 
 
 def log(event, what):
-    """One line per hook run -> ~/.jarvis/logs/hook.log (no payloads, no secrets)."""
+    """One line per hook run -> ~/.gaya/logs/hook.log (no payloads, no secrets)."""
     try:
         p = os.path.join(JDIR, "logs", "hook.log")
         os.makedirs(os.path.dirname(p), exist_ok=True)

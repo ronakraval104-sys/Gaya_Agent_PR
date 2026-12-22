@@ -65,7 +65,7 @@ A discovery call has one job: **find out if this is a real opportunity, and if s
 - **I**dentify pain: what hurts enough to move?
 - **C**hampion: who's selling internally for us?
 
-For Katviz AI agency: BANT is enough for $1.5K-$7K deals. MEDDIC matters when you go above $10K or to multi-stakeholder buys.
+For Ronak R Raval AI agency: BANT is enough for $1.5K-$7K deals. MEDDIC matters when you go above $10K or to multi-stakeholder buys.
 
 ## Red flags during discovery
 - **No specific pain** — they're shopping, not buying. Treat as long-cycle nurture, not active deal.

@@ -1,4 +1,9 @@
-﻿# 3ds Max Bridge — MaxLink REST API + pymxs Threading Architecture
+---
+name: 3ds-max-bridge
+description: Control 3ds Max programmatically from AI agents or external scripts via MaxLink REST API, pymxs threading architecture, and MAXScript automation.
+---
+
+# 3ds Max Bridge — MaxLink REST API + pymxs Threading Architecture
 
 **Domain:** 3ds Max 2024 / pymxs / MAXScript / Automation  
 **Author:** Gaya (deployed for R0n, 02-Jun-2026)  

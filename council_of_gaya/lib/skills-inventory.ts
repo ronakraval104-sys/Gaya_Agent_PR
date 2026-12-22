@@ -27,7 +27,7 @@ export const SKILLS: SkillDef[] = [
   { slug: "curved-led-wall",          label: "Curved LED Wall",          domain: "design",   ownerSeat: "freya",    tier: "always-on" },
 
   // ─── BUILD & PRECISION EXECUTION (BOB) ───
-  { slug: "veronica-builder",         label: "Builder Voice",            domain: "build",    ownerSeat: "bob",      tier: "always-on" },
+  { slug: "bob-builder",         label: "Builder Voice",            domain: "build",    ownerSeat: "bob",      tier: "always-on" },
   { slug: "deploy-ops",               label: "Deploy Ops",               domain: "build",    ownerSeat: "bob",      tier: "always-on" },
   { slug: "agent-engineering",        label: "Agent Engineering",        domain: "build",    ownerSeat: "bob",      tier: "always-on" },
   { slug: "building-ui-bundle-frontend", label: "UI Bundle Frontend",    domain: "build",    ownerSeat: "bob",      tier: "always-on" },
@@ -39,7 +39,7 @@ export const SKILLS: SkillDef[] = [
   { slug: "using-git-worktrees",      label: "Git Worktrees",            domain: "build",    ownerSeat: "bob",      tier: "always-on" },
 
   // ─── HARD-CHECK QC & PLANNING (LOGOS) ───
-  { slug: "edidth-planner-qc",        label: "Planner & QC Gate",        domain: "qc",       ownerSeat: "logos",    tier: "always-on" },
+  { slug: "logos-planner-qc",        label: "Planner & QC Gate",        domain: "qc",       ownerSeat: "logos",    tier: "always-on" },
   { slug: "grill-me",                 label: "Decision Griller",         domain: "qc",       ownerSeat: "logos",    tier: "always-on" },
   { slug: "writing-plans",            label: "Plan Architect",           domain: "qc",       ownerSeat: "logos",    tier: "always-on" },
   { slug: "requesting-code-review",   label: "Code Review Gate",         domain: "qc",       ownerSeat: "logos",    tier: "always-on" },
@@ -51,7 +51,7 @@ export const SKILLS: SkillDef[] = [
   { slug: "project-manager-senior",   label: "Senior PM",                domain: "qc",       ownerSeat: "logos",    tier: "always-on" },
 
   // ─── SYSTEMS & TOOLKEEPER POOL (TVASHTAR) ───
-  { slug: "dum-e-toolkeeper",         label: "Toolkeeper Arsenal",       domain: "tools",    ownerSeat: "tvashtar", tier: "always-on" },
+  { slug: "tvashtar-toolkeeper",         label: "Toolkeeper Arsenal",       domain: "tools",    ownerSeat: "tvashtar", tier: "always-on" },
   { slug: "3d-visualizer",            label: "3D Visualizer",            domain: "tools",    ownerSeat: "tvashtar", tier: "always-on" },
   { slug: "comfyui-workflow-builder", label: "ComfyUI Workflow",         domain: "tools",    ownerSeat: "tvashtar", tier: "always-on" },
   { slug: "digital-twin-generation",  label: "Digital Twin Clone",       domain: "tools",    ownerSeat: "tvashtar", tier: "always-on" },
@@ -65,9 +65,10 @@ export const SKILLS: SkillDef[] = [
   { slug: "visionos-spatial-engineer",label: "visionOS Spatial Dev",     domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
   { slug: "xr-immersive-developer",   label: "XR Immersive Dev",         domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
   { slug: "testing-tool-evaluator",   label: "Tool Evaluator",           domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
-  { slug: "procedural-3d-modeling",   label: "Procedural 3D Modeling",   domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" }
+  { slug: "procedural-3d-modeling",   label: "Procedural 3D Modeling",   domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
+  { slug: "game-monetization-strategy",label:"Game Monetization Strategy",domain:"specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" },
+  { slug: "edgeparse",                label: "EdgeParse PDF Engine",     domain: "specialty",ownerSeat: "tvashtar", tier: "tvashtar-pool" }
 ];
 
 export const ALWAYS_ON = SKILLS.filter(s => s.tier === "always-on");
 export const TVASHTAR_POOL = SKILLS.filter(s => s.tier === "tvashtar-pool");
-export const DUM_E_POOL = TVASHTAR_POOL; // compatibility alias

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const DB_DIR = path.join(process.cwd(), "data");
-const DB_FILE = path.join(DB_DIR, "stark-council.json");
+const DB_FILE = path.join(DB_DIR, "council-of-gaya.json");
 const BACKUP_DIR = path.join(DB_DIR, "backups");
 
 function stamp() {
@@ -15,6 +15,6 @@ if (!fs.existsSync(DB_FILE)) {
   process.exit(0);
 }
 if (!fs.existsSync(BACKUP_DIR)) fs.mkdirSync(BACKUP_DIR, { recursive: true });
-const target = path.join(BACKUP_DIR, `stark-council.${stamp()}.json`);
+const target = path.join(BACKUP_DIR, `council-of-gaya.${stamp()}.json`);
 fs.copyFileSync(DB_FILE, target);
 console.log(`[backup] snapshot -> ${target}`);

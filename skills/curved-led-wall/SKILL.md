@@ -3,7 +3,7 @@ name: curved-led-wall
 description: >
   The canonical method for laying flat rectangular modules (LED cabinets,
   panels, screens, tiles) into a CURVED wall so adjacent modules touch
-  edge-to-edge with no gaps or overlap. Fires when Katviz says "curved",
+  edge-to-edge with no gaps or overlap. Fires when Ronak R Raval says "curved",
   "concave", "convex", "curve angle", "bend", or asks to arc/wrap a panel
   array — in any LED-wall, video-wall, or tiled-display tool (Three.js / R3F
   / canvas / SVG plan view). One common pivot, chord-based radius, panels span
@@ -58,7 +58,7 @@ width `cW*0.96`) leaves a realistic seam; widen toward `cW` for zero gap.
 
 ## Wrong models — do NOT use (already tried and failed)
 - **Vertex distribution over `cols-1` + chord radius `wW/(2 sin(A/2))`** — places modules at column *vertices*, not centres; gaps + stagger. (Original bug.)
-- **Centres-on-arc + arc-length radius `wW/A`** — puts each module centre *on* the circle at its mid-angle. Looks fine for many columns/small angle, but with few columns + big angle the modules drift apart and overlap because a flat chord's centre sits *inside* the arc at `R·cos(Δθ/2)`, not on it. (Second bug — the scatter Katviz caught.)
+- **Centres-on-arc + arc-length radius `wW/A`** — puts each module centre *on* the circle at its mid-angle. Looks fine for many columns/small angle, but with few columns + big angle the modules drift apart and overlap because a flat chord's centre sits *inside* the arc at `R·cos(Δθ/2)`, not on it. (Second bug — the scatter Ronak R Raval caught.)
 - Only the **chord-midpoint placement with chord-solved radius** (above) is exact.
 
 ## Apply to

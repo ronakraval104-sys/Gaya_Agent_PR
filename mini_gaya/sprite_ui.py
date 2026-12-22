@@ -1,4 +1,4 @@
-"""Interactive pieces of the JARVIS sprite: the radial command ring, the
+"""Interactive pieces of the GAYA sprite: the radial command ring, the
 session panel you can act on, and jumping to a session's window."""
 import ctypes
 import math
@@ -61,29 +61,33 @@ def _windows():
 
 
 def focus_session(r):
-    """Open THIS session. The Claude Code VS Code extension registers
-    vscode://anthropic.claude-code/open?session=<uuid> (extension.js handleUri
-    "/open" -> claude-vscode.primaryEditor.open), which opens/focuses that exact
-    conversation. Falls back to bringing a VS Code / terminal window forward."""
-    import re
-    from PySide6.QtCore import QTimer
-    sid = str(r.get("sid", ""))
-    if re.fullmatch(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", sid):
-        try:
-            os.startfile("vscode://anthropic.claude-code/open?session=" + sid)
-            # Windows won't let a background process raise VS Code - it just
-            # flashes in the taskbar. Pull it forward ourselves once the link landed.
-            QTimer.singleShot(650, lambda: _focus_window(r))
-            return True
-        except OSError:
-            pass
+    """Focus the right IDE/harness window for session `r` (Antigravity or OpenCode)."""
+    if isinstance(r, str):
+        r = {"sid": r}
+    harness = (r.get("harness") or r.get("entry") or "").lower()
+    folder = r.get("cwd_full") or r.get("cwd") or ""
+    if harness in ("opencode", "oc", "open_code"):
+        ok = _focus_window(dict(r, entry="opencode"))
+        if not ok:
+            try:
+                import harness_sync
+                exe = harness_sync.find_opencode_exe()
+                if exe:
+                    import subprocess
+                    subprocess.Popen([exe], cwd=folder if os.path.isdir(folder) else None,
+                                     creationflags=getattr(subprocess, "DETACHED_PROCESS", 0))
+                    return True
+            except Exception:
+                pass
+        return ok
     return _focus_window(r)
 
 
 def _focus_window(r):
-    folder = (r.get("cwd") or "").lower()
-    base_folder = os.path.basename(folder) if folder else ""
+    folder = (r.get("cwd_full") or r.get("cwd") or "").lower()
+    base_folder = os.path.basename(folder.rstrip("\\/")) if folder else ""
     title_hint = (r.get("title") or "").lower()
+    harness = (r.get("harness") or r.get("entry") or "").lower()
     wins = _windows()
 
     # Filter out Mini Gaya and Council dashboard windows
@@ -96,16 +100,31 @@ def _focus_window(r):
 
     pick = None
 
+    # 0. Explicit OpenCode match
+    if harness in ("opencode", "oc", "open_code"):
+        for h, t in candidates:
+            tl = t.lower()
+            if "opencode" in tl:
+                if base_folder and base_folder in tl:
+                    pick = h
+                    break
+        if pick is None:
+            for h, t in candidates:
+                if "opencode" in t.lower():
+                    pick = h
+                    break
+
     # 1. Match Antigravity or VS Code window by workspace base folder or title
-    for h, t in candidates:
-        tl = t.lower()
-        if "antigravity" in tl or tl.endswith("visual studio code") or "- code" in tl:
-            if base_folder and base_folder in tl:
-                pick = h
-                break
-            if title_hint and title_hint in tl:
-                pick = h
-                break
+    if pick is None:
+        for h, t in candidates:
+            tl = t.lower()
+            if "antigravity" in tl or tl.endswith("visual studio code") or "- code" in tl:
+                if base_folder and base_folder in tl:
+                    pick = h
+                    break
+                if title_hint and title_hint in tl:
+                    pick = h
+                    break
 
     # 2. Match any Antigravity or VS Code window
     if pick is None:
@@ -304,10 +323,12 @@ class SessionRow(QWidget):
                 "waiting": "waiting for you · " + _ago(r["idle_s"]),
                 "idle": "open · idle " + _ago(r["idle_s"]),
                 "closed": "closed · " + _ago(r["idle_s"])}[r["status"]]
+        htag = "OC" if r.get("harness") == "opencode" else "AGY"
+        hcol = "#c084fc" if htag == "OC" else "#d4af37"
         fm = QFontMetrics(ui_font(9.5, True))
-        head = QLabel('<span style="color:%s">●</span>&nbsp; <b>%s</b>&nbsp;&nbsp;'
+        head = QLabel('<span style="color:%s">●</span>&nbsp; <span style="color:%s;font-size:7.5pt">[%s]</span> <b>%s</b>&nbsp;&nbsp;'
                       '<span style="color:%s;font-size:7.5pt">%s</span>'
-                      % (col, esc(fm.elidedText(r["title"], Qt.ElideRight, 210)), col, esc(what)))
+                      % (col, hcol, htag, esc(fm.elidedText(r["title"], Qt.ElideRight, 200)), col, esc(what)))
         head.setTextFormat(Qt.RichText)
         lay.addWidget(head)
         sub = r["reply"] if r["status"] == "waiting" and r["reply"] else (
@@ -328,7 +349,7 @@ class SessionRow(QWidget):
             pl.setObjectName("muted")
             ml.addWidget(pl)
         if r.get("reply_full"):
-            rl = QLabel("jarvis:  " + r["reply_full"][:420] + ("…" if len(r["reply_full"]) > 420 else ""))
+            rl = QLabel("gaya:  " + r["reply_full"][:420] + ("…" if len(r["reply_full"]) > 420 else ""))
             rl.setWordWrap(True)
             rl.setTextFormat(Qt.PlainText)
             ml.addWidget(rl)

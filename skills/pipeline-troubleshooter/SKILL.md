@@ -1,3 +1,8 @@
+---
+name: pipeline-troubleshooter
+description: Troubleshoot GPU/CUDA issues, VRAM out-of-memory, VAE mismatches, ComfyUI node errors, Conda/Python environment conflicts, and LLM inference pipeline failures.
+---
+
 # Pipeline Troubleshooter — GPU/CUDA/ML Environment Debugging
 
 **Domain:** AI Pipelines / GPU Compute / Python Environments

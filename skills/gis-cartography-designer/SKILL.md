@@ -3,7 +3,7 @@ name: gis-cartography-designer
 description: >
   The visual design of maps — color, type, hierarchy, symbology, layout.
   Different from gis-analyst-type work (data processing) — this is making
-  a map READABLE and BEAUTIFUL. DUM-E pool — fires when a deliverable
+  a map READABLE and BEAUTIFUL. Tvashtar pool — fires when a deliverable
   includes a map that needs design treatment.
 ---
 
@@ -70,4 +70,4 @@ Most map errors are missing legend or missing scale — readers can't trust what
 - Pair with `gis-3d-scene-developer` when the map is part of a 3D scene.
 - Pair with `data-storytelling` when the map is part of a narrative report.
 - Pair with `frontend-design` for web map UI.
-- Surface to FRIDAY for visual treatment and brand consistency.
+- Surface to Freya for visual treatment and brand consistency.

@@ -7,12 +7,12 @@
   * Permission requests -> a card beside it: Allow / Always / Deny / Terminal.
     Antigravity's questions (AskUserQuestion) -> the options as buttons.
   * Notifications -> speech bubbles: session waiting for you, subagent reported,
-    EDIDTH PASS/FAIL, guard holds.
+    LOGOS PASS/FAIL, guard holds.
   * Sounds per event (mute from the tray). Hides itself during games.
   * Tray icon: click = show/hide.
 
 Events come from gaya_sprite_hook.py over 127.0.0.1:8767 (HMAC-signed both
-ways) and from the v10 log ~/.jarvis/logs/events.jsonl. Nothing is ever
+ways) and from the v10 log ~/.gaya/logs/events.jsonl. Nothing is ever
 allowed without Boss clicking - see the hook's docstring.
 """
 import hashlib
@@ -45,7 +45,7 @@ from gaya_island import (STATE_RGB, ago, compose_core, fullscreen_busy,  # noqa:
                            read_sessions, to_pixmap)
 
 GDIR = os.path.join(os.path.expanduser("~"), ".gaya")
-JDIR = GDIR if os.path.exists(GDIR) else os.path.join(os.path.expanduser("~"), ".jarvis")
+JDIR = GDIR if os.path.exists(GDIR) else os.path.join(os.path.expanduser("~"), ".gaya")
 KEYFILE = os.path.join(JDIR, "secrets", "sprite.key")
 PREFS = os.path.join(JDIR, "sprite.json")
 SOUNDS = os.path.join(HERE, "sounds")
@@ -116,7 +116,7 @@ def make_sounds():
 
 
 class Sound:
-    def __init__(self, initial_volume=0.8):
+    def __init__(self, initial_volume=0.05):
         self.muted = False
         self.fx = {}
         self.volume = max(0.0, min(1.0, float(initial_volume)))
@@ -205,7 +205,7 @@ class Bubble(QWidget):
 # ------------------------------------------------------------------ permission / question card
 SHOW_MAX = 20000           # a command longer than this is unreadable even scrolled -> Terminal only
 PREVIEW = 300              # chars of a file write/edit previewed
-SENSITIVE = ("/.claude/", "/.jarvis/", "/startup/", "settings.json", "settings.local.json",
+SENSITIVE = ("/.claude/", "/.gaya/", "/startup/", "settings.json", "settings.local.json",
              ".claude.json", ".mcp.json", "/.git/config", ".gitconfig", "/.config/",
              "profile.ps1", ".bashrc", ".bash_profile", ".zshrc", ".profile", "/.ssh/", "/.git/hooks/",
              "/appdata/roaming/microsoft/windows/start menu/")
@@ -257,6 +257,7 @@ class RequestCard(Bubble):
         super().__init__(sprite, "#ffb020", 380)
         self.req = req
         self.locked = set()          # buttons that stay disabled whatever happens
+        self.lock_reason = ""
         self.decide_buttons = []
         p = req["payload"]
         tool = p.get("tool_name", "tool")
@@ -548,8 +549,14 @@ class Sprite(QWidget):
         self.composer = Composer(self)
         self.listening = False
         self.voice = None
-        if p.get("voice", True):
+        if p.get("voice", True) and not os.environ.get("GAYA_NO_VOICE"):
             self._start_voice(wake_word=p.get("wake_word", True), speaking_muted=p.get("speaking_muted", p.get("muted", False)))
+        if not os.environ.get("GAYA_NO_VOICE") and os.environ.get("QT_QPA_PLATFORM") != "offscreen":
+            try:
+                from launch_mini_gaya import ensure_council_running
+                QTimer.singleShot(400, ensure_council_running)
+            except Exception:
+                pass
         self.ring = RadialMenu(self)
         self.sal = get_user_salutation()
         self._active_log_file = gaya_state.get_active_log_path()
@@ -666,10 +673,8 @@ class Sprite(QWidget):
             self.sound.play("request")
             logging.info("request %s: card shown (%s) at %s%s", rid[:8], p.get("tool_name"), card.pos(),
                          (" ALLOW LOCKED: " + card.lock_reason) if card.lock_reason else "")
-            self.speak("%s, %s wants to run %s. %s" % (
-                self.sal,
-                self.session_title(sid) or "an Antigravity session", p.get("tool_name", "a tool"),
-                "Allow, or deny?" if not card.lock_reason else "It's locked - answer it in Antigravity."),
+            self.speak("Waiting for approval. %s" % (
+                "Allow or deny?" if not card.lock_reason else "Please check in Antigravity."),
                 interrupt=True)
             QTimer.singleShot(106_000, lambda r=req: self._request_gone(r))
             return
@@ -690,9 +695,12 @@ class Sprite(QWidget):
             self.anim["hop"] = 1.0
             self.sound.play("done")
             msg = " ".join(str(p.get("last_assistant_message", "")).split())[:110]
-            self.toast("waiting", "%s - done, waiting for you" % (self.session_title(sid) or "Antigravity session"), msg)
-            first = re.split(r"(?<=[.!?])\s", " ".join(str(p.get("last_assistant_message", "")).split()))[0][:140]
-            self.speak("%s is done, %s. %s" % (self.session_title(sid) or "Antigravity session", self.sal, first))
+            ml = msg.lower()
+            done_line = "Generation is done." if any(k in ml for k in ("render", "image", "video", "comfy", "generate", "upscal", "sprite", "3d", "audio", "music")) else (
+                "Coding is done." if any(k in ml for k in ("code", "build", "fix", "test", "refactor", "script", "api", "hook", "git", "deploy", "bug", "compile")) else "Work is done."
+            )
+            self.toast("waiting", "%s - done" % (self.session_title(sid) or "Session"), msg)
+            self.speak(done_line)
         elif event == "StopFailure":
             self.sound.play("error")
             self.toast("broken", "An Antigravity session hit an error", str(p.get("error", ""))[:100])
@@ -950,6 +958,7 @@ class Sprite(QWidget):
         self._maybe_roam()
         # new day while GAYA kept running (laptop woke from sleep): morning brief once
         if (time.strftime("%Y-%m-%d") != self.brief_day and time.localtime().tm_hour >= 5
+                and not getattr(self, "_brief_pending", False)
                 and self.isVisible() and not getattr(self, "daily", None) in self.toasts):
             self.show_daily_brief()
         v = getattr(self, "voice", None)
@@ -1070,22 +1079,23 @@ class Sprite(QWidget):
                         seen_logos_pass = True
                     elif v.startswith("FAIL"):
                         self.sound.play("error")
-                        self.toast("broken", "🛡️ LOGOS: FAIL", "fixes needed - report saved to the KB")
-                        self.speak("LOGOS held it. Fixes needed, %s." % self.sal)
+                        self.toast("broken", "🛡️ Council QC: FAIL", "fixes needed - report saved to the KB")
+                        QTimer.singleShot(900, lambda: self.speak("Council found issues. Fixes needed."))
                     else:
                         self.toast("info", "%s reported back" % str(e.get("agent", "agent")).upper(), "saved to the KB")
 
         if seen_logos_pass:
             self.sound.play("done")
             self.anim["hop"] = 1.0
-            self.toast("approved", "🛡️ LOGOS signed off - PASS", "Gate verified")
-            self.speak("LOGOS passed it, %s." % self.sal)
+            self.toast("approved", "🛡️ Council has passed checks", "Gate verified")
+            QTimer.singleShot(900, lambda: self.speak("Council has passed checks."))
         if waiting_event:
             self.sound.play("alert")
             self.toast("hold", "Antigravity is waiting", waiting_event)
-            self.speak("Antigravity needs your input, %s." % self.sal)
+            QTimer.singleShot(900, lambda: self.speak("Input needed."))
         elif subagent_event:
-            self.toast("spawning", "Subagents dispatched", subagent_event)
+            self.toast("spawning", "Council is reviewing", subagent_event)
+            self.speak("Council is reviewing the work done.")
 
     # ---------------------------------------------------------------- visibility
     def _visibility(self):
@@ -1465,11 +1475,14 @@ class Sprite(QWidget):
         self.sound.play("done")
         self.anim["hop"] = 1.0
         self.brief_day = time.strftime("%Y-%m-%d")
+        self._brief_pending = False
         self._save()
         n_wait = len([i for i in data["todo"] if i["id"].startswith("reply:")])
-        self.speak("%s. %d things done %s, %d on the list%s." % (
-            greet, len(data["done"]), data["label"], len(data["todo"]),
-            (", %d sessions waiting for you" % n_wait) if n_wait else ""))
+        y_n = data.get("yesterdayCount", len(data["done"]))
+        t_n = len(data["todo"])
+        self.speak("Yesterday, %d done. Today, %d pending%s." % (
+            y_n, t_n,
+            (", %d waiting" % n_wait) if n_wait else ""))
 
     def _drop_brief(self, b):
         if b in self.toasts:
@@ -1560,7 +1573,7 @@ class Sprite(QWidget):
 
 
 def start_log():
-    """pythonw has no console - every exception goes to ~/.jarvis/logs/sprite.log."""
+    """pythonw has no console - every exception goes to ~/.gaya/logs/sprite.log."""
     import logging
     import traceback
     path = os.path.join(JDIR, "logs", "sprite.log")
@@ -1595,10 +1608,11 @@ def main():
     s.anim["hop"] = 1.0
     today = time.strftime("%Y-%m-%d")
     if "--boot" in sys.argv or s.brief_day != today:
+        s._brief_pending = True
         QTimer.singleShot(2500, s.show_daily_brief)      # once a day: done + to-do checklist
     else:
         s.toast("approved", "Mini Gaya online", "click me for the Deck · throw me around")
-    QTimer.singleShot(1200, lambda: s.speak("Mini Gaya is online, %s." % s.sal))
+    QTimer.singleShot(1200, lambda: s.speak("I, Gaya, am ready to assist you now."))
     return app.exec()
 
 

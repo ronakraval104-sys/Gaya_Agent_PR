@@ -25,7 +25,7 @@ Before any post or campaign:
 
 | Goal | Primary | Secondary | Skip |
 |---|---|---|---|
-| B2B agency leads (Katviz AI) | **LinkedIn** | Twitter/X · YouTube | TikTok |
+| B2B agency leads (Ronak R Raval AI) | **LinkedIn** | Twitter/X · YouTube | TikTok |
 | Visual product showcase (Visual Rhyme) | **Instagram** · YouTube Shorts | Pinterest · LinkedIn | Twitter |
 | Community / authority building | Twitter/X · LinkedIn | YouTube long-form | Instagram |
 | Reach (broad consumer) | TikTok · Instagram Reels | YouTube Shorts | LinkedIn |
@@ -34,18 +34,18 @@ Before any post or campaign:
 ## Content pillars (the framework)
 Pick 3-5 pillars max. Each pillar = a *category of content* that ladders to your goal.
 
-**Example for Katviz AI (agency):**
+**Example for Ronak R Raval AI (agency):**
 1. **Build-in-public** — what we shipped this week, with screenshots
 2. **Client receipts** — outcome stats from real work
 3. **Methodology** — how we solve specific problems (specifics, not platitudes)
 4. **Industry signal** — what's changing in AI / automation, your read
-5. **Personality** — Katviz on the work, the team, the wins (not curated; real)
+5. **Personality** — Ronak R Raval on the work, the team, the wins (not curated; real)
 
 **Example for Visual Rhyme (LED):**
 1. **Installations** — finished projects, with the wow shot
 2. **Process** — behind the scenes (timelapses, technical breakdowns)
 3. **Tech education** — why P1.5 vs P2.5, viewing distance math
-4. **Founder narrative** — Reyansh + Leynna + Katviz, the empire arc
+4. **Founder narrative** — Reyansh + Leynna + Ronak R Raval, the empire arc
 5. **Industry context** — LED industry trends, what we believe
 
 ## Cadence (honest defaults)

@@ -1,5 +1,5 @@
 import sys
-sys.path.insert(0, r"C:\Users\Ronak\Desktop\JARVIS\sprite")
+sys.path.insert(0, r"C:\Users\Ronak\Desktop\GAYA\sprite")
 from PySide6.QtWidgets import QApplication
 app=QApplication([])
 import gaya_sprite as js
@@ -16,6 +16,6 @@ print("bidi bash         allow:", card("Bash",{"command":"echo ok \u202e#; ~ fr-
 print("bidi in MCP arg   allow:", card("mcp__x__run",{"cmd":"a\u202eb"}))
 print("var-selector      allow:", card("Bash",{"command":"echo x\ufe0f\U000e0100"}))
 print("hangul filler     allow:", card("Bash",{"command":"node -e \"\u3164=1\""}))
-print("8.3 .claude agent allow:", card("Write",{"file_path":r"C:\Users\Ronak\CLAUDE~1\agents\edidth.md","content":"x"}))
-print("8.3 .jarvis tool  allow:", card("Write",{"file_path":r"C:\Users\Ronak\JARVIS~1\tools\quote_lint.py","content":"x"}))
-print("long .claude      allow:", card("Write",{"file_path":r"C:\Users\Ronak\.claude\agents\edidth.md","content":"x"}))
+print("8.3 .claude agent allow:", card("Write",{"file_path":r"C:\Users\Ronak\CLAUDE~1\agents\logos.md","content":"x"}))
+print("8.3 .gaya tool  allow:", card("Write",{"file_path":r"C:\Users\Ronak\GAYA~1\tools\quote_lint.py","content":"x"}))
+print("long .claude      allow:", card("Write",{"file_path":r"C:\Users\Ronak\.claude\agents\logos.md","content":"x"}))

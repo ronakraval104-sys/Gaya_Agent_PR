@@ -4,13 +4,13 @@ description: >
   Force-real-proof discipline. When claims need RECEIPTS — screenshots,
   logs, command output, file diffs, before/after — collected systematically
   and stored where they can be reviewed. Pairs with `testing-reality-checker`
-  (verdict) and `verification-before-completion` (gate). DUM-E pool —
+  (verdict) and `verification-before-completion` (gate). Tvashtar pool —
   fires on "prove it", "collect evidence", "where are the receipts",
   "document what we shipped".
 ---
 
 # Evidence Collector
-A claim without evidence is a guess. Evidence collection is the discipline of generating receipts that future-you, EDIDTH, or anyone else can verify independently.
+A claim without evidence is a guess. Evidence collection is the discipline of generating receipts that future-you, LOGOS, or anyone else can verify independently.
 
 ## What counts as evidence
 | Type | When |

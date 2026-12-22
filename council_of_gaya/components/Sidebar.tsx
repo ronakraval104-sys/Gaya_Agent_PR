@@ -5,7 +5,6 @@ import { useGaya } from "@/lib/store";
 import { COUNCIL } from "@/lib/council";
 import { Dot } from "./terminal";
 import { computeAura, auraDotState, auraLabel } from "@/lib/aura";
-import { ArcReactor } from "./ArcReactor";
 
 interface NavItem {
   label: string;
@@ -95,7 +94,7 @@ export function Sidebar() {
         <NavGroup title="Knowledge">
           <NavRow
             label="Boulder Rules"
-            onClick={() => openRecord("microtronix-gstin-bank")}
+            onClick={() => openRecord("law-boulder-invariants")}
             hint="🚨"
             status="err"
           />
@@ -125,7 +124,11 @@ export function Sidebar() {
             active={settingsOpen}
             hint="⚙"
           />
-          <NavRow label="Persona" hint="GAYA" />
+          <NavRow
+            label="Persona"
+            onClick={() => openRecord("law-canonical-gaya-workspace")}
+            hint="GAYA"
+          />
         </NavGroup>
       </div>
 

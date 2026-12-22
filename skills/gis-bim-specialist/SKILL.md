@@ -4,7 +4,7 @@ description: >
   BIM + GIS integration — Revit/IFC models in geospatial context, the
   Revit→Datasmith→Unreal pipeline (BIM Construction Renderer territory),
   coordinate systems, georeferenced point clouds, BIM-to-GIS data
-  bridges. DUM-E pool — fires only when BIM/GIS specifically. For pure
+  bridges. Tvashtar pool — fires only when BIM/GIS specifically. For pure
   construction-visualization work, see also `archviz-optimizer` and
   `unreal-engine-cpp-pro`.
 ---
@@ -20,7 +20,7 @@ Where buildings meet maps. Most BIM lives in its own coordinate space; most GIS 
 - **City context** — bringing in terrain, surrounding buildings, satellite imagery to ground a BIM model in its real site.
 - **Construction phasing** — time-as-fourth-dimension, sequencer-driven visibility, build animations.
 
-## The BIM Construction Renderer pipeline (Katviz's active project)
+## The BIM Construction Renderer pipeline (Ronak R Raval's active project)
 1. Revit model with construction phases authored
 2. Export to Datasmith (preserves materials better than FBX)
 3. Import into Unreal — Datasmith Importer
@@ -44,4 +44,4 @@ Where buildings meet maps. Most BIM lives in its own coordinate space; most GIS 
 ## Coordination
 - Pair with `archviz-optimizer` for performance tuning of the loaded model.
 - Pair with `unreal-engine-cpp-pro` for Blueprint or C++ extensions (custom phasing logic, interactive elements).
-- Surface to VERONICA for actual sequence execution; to FRIDAY for camera/composition taste.
+- Surface to Bob for actual sequence execution; to Freya for camera/composition taste.

@@ -67,3 +67,18 @@ Welcome. This guide walks you through installing your own AI agent team — a ma
 ## Uninstall
 
 Delete `~/.config/opencode/` and the cloned repo. That's it. No system changes.
+
+
+## Local ComfyUI Setup (Image & Video Generation — VRAM Check)
+
+Whenever setting up or updating Gaya, always check the user's GPU VRAM first:
+
+```powershell
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+```
+
+- **If VRAM > 8 GB:** Ask the user if they want **local Image + Video generation** enabled in ComfyUI (`workflows/comfyui/`).
+- **If VRAM is 4 GB – 8 GB:** Set up **local Image Generation only**. Full HD (`1080p`) image generation runs cleanly on **4 GB VRAM** with `--lowvram --disable-pinned-memory` and fast workflows like `MOSS_IMAGE_8STEP_TURBO.json`.
+- **If VRAM < 4 GB / CPU-only:** Skip local ComfyUI setup.
+
+See the full setup guide and workflow index at [workflows/comfyui/COMFYUI_SETUP.md](workflows/comfyui/COMFYUI_SETUP.md).

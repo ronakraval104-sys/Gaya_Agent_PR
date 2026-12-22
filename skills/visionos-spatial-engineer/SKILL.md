@@ -2,7 +2,7 @@
 name: visionos-spatial-engineer
 description: >
   Apple Vision Pro development — visionOS, RealityKit, SwiftUI for spatial,
-  immersive spaces, hand/eye interaction, ARKit integration. DUM-E pool —
+  immersive spaces, hand/eye interaction, ARKit integration. Tvashtar pool —
   fires on "Vision Pro app", "visionOS dev", "spatial UI", "immersive
   space", "RealityKit", "build for the Vision Pro".
 ---
@@ -56,4 +56,4 @@ NO touch — there's no screen to tap.
 - Pair with `xr-immersive-developer` for cross-platform XR patterns.
 - Pair with `3d-visualizer` for the 3D scene composition discipline.
 - Pair with `ui-ux-pro-max` for interaction-design rigor.
-- Surface to VERONICA for build; FRIDAY for spatial UI/aesthetic decisions.
+- Surface to Bob for build; Freya for spatial UI/aesthetic decisions.

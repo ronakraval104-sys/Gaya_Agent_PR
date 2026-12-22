@@ -28,7 +28,7 @@ export async function pingSite(url: string, timeoutMs = 5000): Promise<SiteStatu
       method: "GET",
       signal: controller.signal,
       redirect: "follow",
-      headers: { "user-agent": "stark-council-dashboard/1.0" }
+      headers: { "user-agent": "gaya-council-dashboard/1.0" }
     });
     clearTimeout(timer);
     const latencyMs = Date.now() - start;

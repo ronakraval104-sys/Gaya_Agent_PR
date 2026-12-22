@@ -117,7 +117,7 @@ export async function GET() {
     const a = age(e);
     if (a > 600) break;
     if (e.ev === "guard" && a < 25) return reply("hold", `${e.decision}: ${(e.reason || "").slice(0, 60)}`);
-    if (e.ev === "subagent_stop" && (e.agent === "logos" || e.agent === "edidth") && e.verdict === "PASS" && a < 15)
+    if (e.ev === "subagent_stop" && e.agent === "logos" && e.verdict === "PASS" && a < 15)
       return reply("approved", "LOGOS PASS");
   }
   const recent = evs.filter((e) => age(e) < 25);

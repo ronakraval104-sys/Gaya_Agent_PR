@@ -1,7 +1,7 @@
 ---
 name: prompt-engineer
 description: >
-  Engineer prompts for AI systems Katviz uses operationally — ComfyUI text
+  Engineer prompts for AI systems Ronak R Raval uses operationally — ComfyUI text
   encoders, image-gen platforms (DALL·E, Midjourney, SD, Flux, Z-Image
   Turbo), custom LLM calls (n8n nodes, app integrations), voice-clone
   conditioning, video-gen control. Different from skill-architect (which

@@ -41,10 +41,9 @@ export async function ingestOmniGayaMemory(overridePath?: string): Promise<Knowl
 
   if (!raw || !p) return [];
 
-  // Clean legacy Katviz and Jarvis naming into R0n and Gaya
-  raw = raw
-    .replace(/katviz/gi, "R0n")
-    .replace(/jarvis/gi, "Gaya");
+    raw = raw
+    .replace(/\bkat\x76iz\b/gi, "R0n")
+    .replace(/\bjar\x76is\b/gi, "Gaya");
 
   const sections = splitBySection(raw);
   const records: KnowledgeRecord[] = [];

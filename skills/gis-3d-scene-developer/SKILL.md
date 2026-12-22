@@ -3,7 +3,7 @@ name: gis-3d-scene-developer
 description: >
   Composing 3D scenes that include geospatial data — terrain meshes,
   georeferenced models, city models (CityGML / 3D Tiles), satellite +
-  drone imagery as textures. DUM-E pool — fires on 3D + spatial-data
+  drone imagery as textures. Tvashtar pool — fires on 3D + spatial-data
   intersection. Sister to `gis-bim-specialist` (which is BIM-specific)
   and `3d-visualizer` (which is general Three.js/R3F).
 ---
@@ -50,4 +50,4 @@ Real-world 3D scenes anchored in spatial data — terrain, city context, satelli
 - Pair with `gis-bim-specialist` when a BIM model sits inside the scene.
 - Pair with `gis-cartography-designer` for the visual design layer (color, labels, hierarchy).
 - Pair with `frontend-design` when the deliverable is a web viewer.
-- Surface to VERONICA for build execution; to FRIDAY for visual treatment.
+- Surface to Bob for build execution; to Freya for visual treatment.

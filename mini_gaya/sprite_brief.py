@@ -1,14 +1,12 @@
-"""Daily brief + to-do checklist - what got done, what's left.
+"""Daily brief + to-do checklist + calendar preview — unified for Antigravity & OpenCode.
 
-Shown when GAYA starts with Windows (and as the Deck's "Today" tab).
-  Done   : Antigravity sessions you worked in (yesterday, or earlier today),
-           EDIDTH sign-offs, commits.
-  To do  : sessions still waiting on your reply, memory items marked
-           RESUME HERE / IN-PROGRESS / pending, unpushed commits, Coucou
-           still installed. Tick items off - ticks persist per day.
-Everything is read locally; nothing is sent anywhere.
+Reads:
+  Done      : Antigravity + OpenCode sessions active yesterday or earlier today,
+              plus completed calendar entries and git commits in active repos.
+  To do     : sessions waiting for your reply, OpenCode pending/in-progress todos,
+              and scheduled Calendar tasks for today / upcoming 7 days.
+  Calendar  : ~/.gaya/calendar_cache.json (+ Google Calendar plugin / iCal feed when connected).
 """
-import glob
 import json
 import os
 import re
@@ -19,130 +17,155 @@ from datetime import datetime, timedelta
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QHBoxLayout, QLabel, QPushButton, QVBoxLayout, QWidget
 
+import calendar_sync
+import harness_sync
+
 HOME = os.path.expanduser("~")
-JDIR = os.path.join(HOME, ".jarvis")
+GDIR = os.path.join(HOME, ".gaya")
+JDIR = GDIR if os.path.exists(GDIR) else os.path.join(HOME, ".gaya")
 TODO = os.path.join(JDIR, "todo.json")
-MEMORY = os.path.join(HOME, ".claude", "projects", "C--Users-Ronak", "memory", "MEMORY.md")
-REPO = os.path.join(HOME, "Desktop", "GAYA")
+REPOS = [
+    r"d:\Ai_Tools\antigravity_ai",
+    r"d:\Ai_Tools\Open_code\co-Writer",
+]
 
 
 def _window():
-    """Yesterday 00:00 -> today 00:00 if it's morning, else today 00:00 -> now."""
+    """Yesterday 00:00 -> today 00:00 before noon, else today 00:00 -> now."""
     now = datetime.now()
     today = now.replace(hour=0, minute=0, second=0, microsecond=0)
     if now.hour < 12:
         return today - timedelta(days=1), today, "yesterday"
-    return today, now, "earlier today"
+    return today, now + timedelta(minutes=1), "earlier today"
 
 
-def _sessions_between(start, end):
-    out = []
-    for f in glob.glob(os.path.join(HOME, ".claude", "projects", "*", "*.jsonl")):
-        try:
-            mt = os.path.getmtime(f)
-        except OSError:
-            continue
-        if mt < start.timestamp():
-            continue
-        title, prompts, first_ts = "", 0, None
-        try:
-            with open(f, "rb") as fh:
-                fh.seek(max(0, os.path.getsize(f) - 40_000_000))   # long sessions: last ~40 MB
-                fh.readline()
-                for raw in fh:
-                    if b'"type":"user"' not in raw and b'title"' not in raw:
-                        continue                                   # skip tool output fast
-                    try:
-                        d = json.loads(raw.decode("utf-8", "replace"))
-                    except ValueError:
-                        continue
-                    t = d.get("type")
-                    if t == "custom-title":
-                        title = d.get("customTitle") or title
-                    elif t == "ai-title" and not title:
-                        title = d.get("aiTitle") or title
-                    elif t == "user":
-                        c = (d.get("message") or {}).get("content")
-                        ts = d.get("timestamp", "")
-                        try:
-                            when = datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone().replace(tzinfo=None)
-                        except ValueError:
-                            continue
-                        if isinstance(c, list):            # VS Code: list of content blocks
-                            c = " ".join(b.get("text", "") for b in c
-                                         if isinstance(b, dict) and b.get("type") == "text")
-                        if start <= when < end and isinstance(c, str) and c.strip() \
-                                and not c.lstrip().startswith("<"):
-                            prompts += 1
-        except OSError:
-            continue
-        if prompts:
-            out.append({"title": title or "untitled session", "prompts": prompts,
-                        "sid": os.path.splitext(os.path.basename(f))[0]})
-    return sorted(out, key=lambda r: -r["prompts"])
-
-
-def _edidth(start, end):
-    n_pass = n_fail = 0
+def _git(repo, *args):
+    if not os.path.isdir(os.path.join(repo, ".git")):
+        return ""
     try:
-        for ln in open(os.path.join(JDIR, "logs", "events.jsonl"), encoding="utf-8"):
-            try:
-                e = json.loads(ln)
-                when = datetime.fromisoformat(e.get("ts", ""))
-            except Exception:
-                continue
-            if start <= when < end and e.get("ev") == "subagent_stop" and e.get("agent") == "edidth":
-                v = str(e.get("verdict", ""))
-                n_pass += v.startswith("PASS")
-                n_fail += v.startswith("FAIL")
-    except OSError:
-        pass
-    return n_pass, n_fail
-
-
-def _git(*args):
-    try:
-        r = subprocess.run(["git", "-C", REPO, *args], capture_output=True, text=True, timeout=8,
-                           creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        r = subprocess.run(
+            ["git", "-C", repo, *args],
+            capture_output=True,
+            text=True,
+            timeout=5,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+        )
         return r.stdout.strip()
     except Exception:
         return ""
 
 
-def gather(sessions_now=()):
-    start, end, label = _window()
-    done = []
-    for s in _sessions_between(start, end)[:6]:
-        done.append(("%s" % s["title"], "%d prompt%s" % (s["prompts"], "s" * (s["prompts"] > 1))))
-    p, f = _edidth(start, end)
-    if p or f:
-        done.append(("EDIDTH reviews", "%d PASS · %d FAIL" % (p, f)))
-    commits = [c for c in _git("log", "--since", start.isoformat(), "--until", end.isoformat(),
-                               "--pretty=%s").splitlines() if c]
-    if commits:
-        done.append(("%d commit%s to GAYA" % (len(commits), "s" * (len(commits) > 1)), commits[0][:60]))
+def _fmt_ev_when(iso):
+    dt = harness_sync._parse_iso_local(iso)
+    if not dt:
+        return ""
+    today = datetime.now().date()
+    if dt.date() == today:
+        return "Today " + dt.strftime("%H:%M")
+    if dt.date() == today + timedelta(days=1):
+        return "Tomorrow " + dt.strftime("%H:%M")
+    if dt.date() == today - timedelta(days=1):
+        return "Yesterday " + dt.strftime("%H:%M")
+    return dt.strftime("%a %d %b %H:%M")
 
+
+def gather(sessions_now=(), include_yesterday_fallback=True):
+    start, end, label = _window()
+    now = datetime.now()
+    today_start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    yest_start = today_start - timedelta(days=1)
+
+    done = []
+    seen_titles = set()
+    recent = harness_sync.read_sessions_between(start, end)
+    # If morning/today is empty, also show yesterday so the user never sees a blank slate
+    if not recent and include_yesterday_fallback and label != "yesterday":
+        recent = harness_sync.read_sessions_between(yest_start, today_start)
+        if recent:
+            label = "yesterday"
+
+    for s in recent[:6]:
+        tag = "AGY" if s["harness"] == "antigravity" else "OC"
+        t = s["title"]
+        seen_titles.add(t.lower())
+        proj = s.get("project_name") or s.get("cwd") or ""
+        sub = f"[{tag}] {proj}" + (f" · {s['turns']} steps" if s.get("turns") else "")
+        done.append((t, sub))
+
+    # Pull completed calendar events in window
+    cal = calendar_sync.read_calendar_windows()
+    cal_done_pool = cal["yesterday"] if label == "yesterday" else cal["today"]
+    for ev in cal_done_pool:
+        if ev.get("status") != "completed":
+            continue
+        clean = re.sub(r"^\[(?:AGY|OC)\]\s*", "", ev.get("title", "")).strip()
+        if clean.lower() in seen_titles:
+            continue
+        seen_titles.add(clean.lower())
+        done.append((clean, _fmt_ev_when(ev.get("start", ""))))
+
+    # Git commits in active repos
+    for repo in REPOS:
+        commits = [c for c in _git(repo, "log", "--since", start.isoformat(), "--until", end.isoformat(), "--pretty=%s").splitlines() if c]
+        if commits:
+            rname = os.path.basename(repo.rstrip("\\/"))
+            done.append((f"{len(commits)} commit{'s' if len(commits) != 1 else ''} in {rname}", commits[0][:56]))
+
+    # TO DO list: waiting sessions + today's scheduled calendar items + OpenCode open todos
     todo = []
     for r in sessions_now:
         if r.get("status") == "waiting":
-            todo.append({"id": "reply:" + r.get("sid", r["id"]), "text": "Reply to \"%s\"" % r["title"][:44],
-                         "sid": r.get("sid", "")})
-    try:
-        for ln in open(MEMORY, encoding="utf-8"):
-            if re.search(r"RESUME HERE|IN-PROGRESS|\(PLANNED\)|pending|awaiting", ln, re.I):
-                m = re.search(r"\[([^\]]+)\]", ln)
-                if m:
-                    name = re.sub(r"\*|\(.*?\)", "", m.group(1)).strip()
-                    todo.append({"id": "mem:" + name, "text": name[:60]})
-    except OSError:
-        pass
-    ahead = _git("rev-list", "--count", "@{u}..HEAD")
-    if ahead.isdigit() and int(ahead) > 0:
-        todo.append({"id": "push:%s" % _git("rev-parse", "--short", "HEAD"),
-                     "text": "Push %s GAYA commit%s (your go needed)" % (ahead, "s" * (int(ahead) > 1))})
-    if os.path.exists(r"C:\Program Files\Coucou\coucou.exe"):
-        todo.append({"id": "uninstall-coucou", "text": "Uninstall Coucou (admin prompt)"})
-    return {"label": label, "done": done, "todo": todo[:10]}
+            todo.append({
+                "id": "reply:" + str(r.get("sid", r.get("id", ""))),
+                "text": "Reply to \"%s\"" % str(r.get("title", "session"))[:44],
+                "sid": r.get("sid", ""),
+                "harness": r.get("harness", "antigravity"),
+                "cwd_full": r.get("cwd_full", ""),
+            })
+
+    for ev in cal["today"]:
+        if ev.get("status") == "scheduled":
+            todo.append({
+                "id": "cal:" + ev["uid"],
+                "text": f"{ev['title']} ({_fmt_ev_when(ev['start'])})",
+                "harness": ev.get("harness", "manual"),
+                "sid": ev.get("sessionId", ""),
+                "cwd_full": ev.get("localPath", ""),
+            })
+
+    for td in harness_sync.read_opencode_todos(limit=6, max_age_days=120):
+        todo.append({
+            "id": td["id"],
+            "text": f"[OC] {td['text'][:62]}",
+            "harness": "opencode",
+            "sid": td.get("sid", ""),
+            "cwd_full": td.get("cwd_full", ""),
+        })
+
+    # Upcoming 7 days (excluding today)
+    upcoming = [
+        {
+            "uid": ev.get("uid", ""),
+            "title": ev.get("title", ""),
+            "when": _fmt_ev_when(ev.get("start", "")),
+            "project": ev.get("project", ""),
+            "harness": ev.get("harness", ""),
+            "status": ev.get("status", "scheduled"),
+        }
+        for ev in cal["upcoming"][:6]
+        if ev.get("status") == "scheduled"
+    ]
+
+    return {
+        "label": label,
+        "done": done[:8],
+        "todo": todo[:8],
+        "upcoming": upcoming,
+        "yesterdayCount": len(cal["yesterday"]),
+        "lastWeekCount": len(cal["lastWeek"]),
+        "calendarCloud": cal["cloud"],
+        "icsPath": cal["icsPath"],
+    }
 
 
 def load_ticks():
@@ -159,18 +182,19 @@ def tick(item_id, on):
         ticks[item_id] = time.time()
     else:
         ticks.pop(item_id, None)
-    cutoff = time.time() - 7 * 86400                       # forget ticks after a week
+    cutoff = time.time() - 7 * 86400
     ticks = {k: v for k, v in ticks.items() if v > cutoff}
     os.makedirs(JDIR, exist_ok=True)
     json.dump({"ticks": ticks}, open(TODO, "w", encoding="utf-8"), indent=1)
 
 
 class TodayView(QWidget):
-    """Done list + tickable to-do list. Used by the boot card and the Deck."""
+    """Done list + tickable to-do list + upcoming Calendar events."""
 
-    def __init__(self, on_jump=None, compact=False):
+    def __init__(self, on_jump=None, on_sync=None, compact=False):
         super().__init__()
         self.on_jump = on_jump
+        self.on_sync = on_sync
         self.lay = QVBoxLayout(self)
         self.lay.setContentsMargins(0, 0, 0, 0)
         self.lay.setSpacing(5)
@@ -187,27 +211,44 @@ class TodayView(QWidget):
                     if w:
                         w.deleteLater()
         ticks = load_ticks()
+
+        # Header + sync controls
+        top_row = QHBoxLayout()
         h = QLabel("DONE %s" % data["label"].upper(), objectName="muted")
         h.setStyleSheet("letter-spacing: 1px; color:#8fd3ff;")
-        self.lay.addWidget(h)
+        top_row.addWidget(h, 1)
+        if not self.compact:
+            sync_b = QPushButton("↻ Sync Calendar")
+            sync_b.setCursor(Qt.PointingHandCursor)
+            sync_b.clicked.connect(self._sync_cal)
+            top_row.addWidget(sync_b)
+            ics_b = QPushButton("📅 .ics")
+            ics_b.setToolTip("Open exported Google Calendar .ics file")
+            ics_b.setCursor(Qt.PointingHandCursor)
+            ics_b.clicked.connect(lambda: os.startfile(data["icsPath"]) if data.get("icsPath") and os.path.exists(data["icsPath"]) else None)
+            top_row.addWidget(ics_b)
+        self.lay.addLayout(top_row)
+
         if not data["done"]:
-            self.lay.addWidget(QLabel("Nothing logged.", objectName="muted"))
+            self.lay.addWidget(QLabel("Nothing logged yet.", objectName="muted"))
         for title, sub in data["done"]:
             l = QLabel("✓  %s   <span style='color:#8c9098'>%s</span>"
                        % (title.replace("&", "&amp;").replace("<", "&lt;"), sub.replace("<", "&lt;")))
             l.setTextFormat(Qt.RichText)
+            l.setWordWrap(True)
             self.lay.addWidget(l)
-        h2 = QLabel("TO DO", objectName="muted")
+
+        h2 = QLabel("TO DO (TODAY & HARNESS BACKLOG)", objectName="muted")
         h2.setStyleSheet("letter-spacing: 1px; color:#ffb020; margin-top:6px;")
         self.lay.addWidget(h2)
         if not data["todo"]:
-            self.lay.addWidget(QLabel("All clear, Boss.", objectName="muted"))
+            self.lay.addWidget(QLabel("All clear, R0n.", objectName="muted"))
         for item in data["todo"]:
             row = QHBoxLayout()
             b = QPushButton(("☑  " if item["id"] in ticks else "☐  ") + item["text"])
             b.setCheckable(True)
             b.setChecked(item["id"] in ticks)
-            b.setStyleSheet("text-align:left; padding:6px 10px;" +
+            b.setStyleSheet("text-align:left; padding:5px 10px;" +
                             ("color:#6a6e76; text-decoration: line-through;" if item["id"] in ticks else ""))
             b.setCursor(Qt.PointingHandCursor)
             b.clicked.connect(lambda on, item=item, b=b: self._tick(item, b, on))
@@ -215,12 +256,44 @@ class TodayView(QWidget):
             if item.get("sid") and self.on_jump:
                 j = QPushButton("Open")
                 j.setCursor(Qt.PointingHandCursor)
-                j.clicked.connect(lambda _=False, sid=item["sid"]: self.on_jump(sid))
+                j.clicked.connect(lambda _=False, it=item: self.on_jump(it))
                 row.addWidget(j)
             self.lay.addLayout(row)
+
+        upcoming = data.get("upcoming") or []
+        if upcoming and not self.compact:
+            h3 = QLabel("NEXT 7 DAYS · CALENDAR", objectName="muted")
+            h3.setStyleSheet("letter-spacing: 1px; color:#7ce38b; margin-top:6px;")
+            self.lay.addWidget(h3)
+            for ev in upcoming[:4]:
+                lbl = QLabel("◷  %s   <span style='color:#8c9098'>%s</span>"
+                             % (ev["title"].replace("&", "&amp;").replace("<", "&lt;"), ev["when"]))
+                lbl.setTextFormat(Qt.RichText)
+                self.lay.addWidget(lbl)
+
+        cloud = data.get("calendarCloud") or {}
+        if not self.compact:
+            stat = QLabel(
+                "Calendar: %s · %d events in last 7 days"
+                % (cloud.get("label", "local mirror"), data.get("lastWeekCount", 0)),
+                objectName="muted",
+            )
+            stat.setStyleSheet("color:#6f7782; font-size:8pt; margin-top:4px;")
+            stat.setWordWrap(True)
+            self.lay.addWidget(stat)
+
+    def _sync_cal(self):
+        try:
+            calendar_sync.backfill_last_week(days=10)
+            if self.on_sync:
+                self.on_sync()
+            else:
+                self.fill(gather())
+        except Exception:
+            pass
 
     def _tick(self, item, b, on):
         tick(item["id"], on)
         b.setText(("☑  " if on else "☐  ") + item["text"])
-        b.setStyleSheet("text-align:left; padding:6px 10px;" +
+        b.setStyleSheet("text-align:left; padding:5px 10px;" +
                         ("color:#6a6e76; text-decoration: line-through;" if on else ""))

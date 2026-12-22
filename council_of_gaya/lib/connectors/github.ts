@@ -48,7 +48,7 @@ export async function getPublicRepoStatus(fullName: string): Promise<RepoStatus>
   const base = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
   const headers: HeadersInit = {
     accept: "application/vnd.github+json",
-    "user-agent": "stark-council-dashboard/1.0"
+    "user-agent": "gaya-council-dashboard/1.0"
   };
 
   try {

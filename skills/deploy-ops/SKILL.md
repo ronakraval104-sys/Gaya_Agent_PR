@@ -45,7 +45,7 @@ The boring discipline that decides whether you ship. Most "production bugs" are 
 | **VPS (DigitalOcean / Hetzner / AWS Lightsail) + Docker** | Full control, complex stacks, custom networking | Trivial deploys (overkill) |
 | **GitHub Pages** | Pure static, public repos, $0 cost | Anything dynamic |
 
-Default for Katviz's web work: **Vercel** for static/Next, **Railway** for full apps with DB. Override when there's a reason.
+Default for Ronak R Raval's web work: **Vercel** for static/Next, **Railway** for full apps with DB. Override when there's a reason.
 
 ## 5 · Build & Deploy Scripts
 - `package.json` scripts: `dev`, `build`, `start`, `test`, `lint` — always these names. Don't make people read your README to know the dev command.
@@ -90,4 +90,4 @@ The diagnostic playbook, in order:
 ## Hard rules
 - **Don't ship to prod on a Friday afternoon.** Niti's *"the wise act at once on what the fool does finally"* applies to timing, not just speed. A Monday morning bug is a Monday morning fix; a Friday evening bug is a weekend.
 - **One change at a time on prod.** If both code and infra are changing, separate the deploys.
-- **Document what broke and how it got fixed** — append to GOTCHAS in memory. Future-Katviz will thank you.
+- **Document what broke and how it got fixed** — append to GOTCHAS in memory. Future-Ronak R Raval will thank you.

@@ -97,7 +97,7 @@ Around 8 percent of men and 0.5 percent of women have some form of color vision 
 - **Tritan simulation.** Less common but worth checking. Blues and yellows.
 - **Greyscale conversion.** Convert your palette to grayscale. If two brand colors look identical in greyscale, they will be hard to distinguish for people with severe color blindness.
 
-**Tools:** Stark plugin (Figma), Coblis (online simulator), Chrome DevTools rendering tab.
+**Tools:** gaya plugin (Figma), Coblis (online simulator), Chrome DevTools rendering tab.
 
 **Practical rule:** Critical UI signals must communicate through more than just color. Use icons, labels, position, or shape as redundant signals.
 
@@ -182,7 +182,7 @@ If any check fails, document the failure and provide an alternative variant for 
 ## Resources
 
 - WebAIM Contrast Checker (free, browser-based)
-- Stark plugin for Figma
+- gaya plugin for Figma
 - Chrome DevTools accessibility panel
 - Coblis color blindness simulator
 - WCAG 2.1 specification at w3.org

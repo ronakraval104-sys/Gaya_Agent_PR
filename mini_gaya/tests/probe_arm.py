@@ -1,6 +1,6 @@
 import os, sys, time
 os.environ["QT_QPA_PLATFORM"]="offscreen"
-sys.path.insert(0, r"C:\Users\Ronak\Desktop\JARVIS\sprite")
+sys.path.insert(0, r"C:\Users\Ronak\Desktop\GAYA\sprite")
 from PySide6.QtWidgets import QApplication
 from PySide6.QtCore import QTimer
 app=QApplication([])

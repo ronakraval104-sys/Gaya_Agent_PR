@@ -1,7 +1,7 @@
 ---
 name: sales-outbound-strategist
 description: >
-  Outbound sales for the Katviz AI agency — prospect lists, channel mix,
+  Outbound sales for the Ronak R Raval AI agency — prospect lists, channel mix,
   message sequences, reply rates, meeting bookings. Cold outreach that
   doesn't feel cold. Different from content-creator (which writes copy)
   and growth-hacker (which designs experiments) — this is the playbook
@@ -57,7 +57,7 @@ If reply rate 5-10% but no meetings: **message problem**. Hook works; offer does
 If meetings book but don't close: **fit or pricing problem** (different conversation).
 If meetings book and close: **scale the system**. Hire/automate to keep cadence.
 
-## The Katviz-AI-specific play
+## The Ronak R Raval-AI-specific play
 For an AI-automation agency targeting local service businesses (dental, real estate, legal, fitness, clinics):
 
 1. **Signal** — they have a website with a phone number but no chat / no booking widget / outdated UX. That's the visible "they don't have AI yet" signal.

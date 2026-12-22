@@ -3,7 +3,7 @@
 Sources, all read-only:
   - the live session registry (rows the sprite already holds)
   - the morning-brief gatherer (what got done, what is pending)
-  - subagent reports in ~/.jarvis/kb/<date>/HHMMSS-<agent>-<sid>.md
+  - subagent reports in ~/.gaya/kb/<date>/HHMMSS-<agent>-<sid>.md
   - the memory directory (~/.claude/projects/C--Users-Ronak/memory) and its MEMORY.md index
 Tier 2, optional: a local LLM behind Ollama (:11434) or LM Studio (:1234) gets the same
 facts as context and phrases the answer in J's voice. Probed, never required.
@@ -25,11 +25,11 @@ HOME = os.path.expanduser("~")
 MEM_DIR = os.path.join(HOME, ".claude", "projects", "C--Users-Ronak", "memory")
 MEM_INDEX = os.path.join(MEM_DIR, "MEMORY.md")
 GDIR = os.path.join(HOME, ".gaya")
-KB = os.path.join(GDIR if os.path.exists(GDIR) else os.path.join(HOME, ".jarvis"), "kb")
-BRAIN_CFG = os.path.join(GDIR if os.path.exists(GDIR) else os.path.join(HOME, ".jarvis"), "voice", "brain.json")      # {"model": "...", "endpoint": "..."}
-AGENTS = {"edidth": "Edith", "edith": "Edith", "veronica": "Veronica", "friday": "Friday",
-          "dum-e": "Dum-E", "dume": "Dum-E", "dummy": "Dum-E"}
-AGENT_FILE = {"edith": "edidth", "dummy": "dum-e", "dume": "dum-e"}
+KB = os.path.join(GDIR if os.path.exists(GDIR) else os.path.join(HOME, ".gaya"), "kb")
+BRAIN_CFG = os.path.join(GDIR if os.path.exists(GDIR) else os.path.join(HOME, ".gaya"), "voice", "brain.json")      # {"model": "...", "endpoint": "..."}
+AGENTS = {"logos": "Edith", "edith": "Edith", "bob": "Bob", "friday": "Friday",
+          "tvashtar": "tvashtar", "tvashtar": "tvashtar", "dummy": "tvashtar"}
+AGENT_FILE = {"edith": "logos", "dummy": "tvashtar", "tvashtar": "tvashtar"}
 
 _STOP = set("""what did we do on the a an of is are was were about status where how in for me tell give update
 report last latest any with to from our my it its that this and or case project at up going happening been
@@ -182,7 +182,7 @@ def agent_report(agent):
 def sessions_summary(rows):
     live = [r for r in rows if r.get("live", True) and r.get("status") != "closed"]
     if not live:
-        return "No Antigravity sessions are open right now, Ros."
+        return "No sessions open right now."
     working = [r for r in live if r.get("status") == "working"]
     waiting = [r.get("title", "an Antigravity session") for r in live if r.get("status") == "waiting"]
     idle = [r for r in live if r.get("status") == "idle"]
@@ -197,7 +197,7 @@ def sessions_summary(rows):
         parts.append("%s %s waiting for you" % (_join(waiting), "is" if len(waiting) == 1 else "are"))
     if idle:
         parts.append("%d idle" % len(idle))
-    return "Ros, " + "; ".join(parts) + "."
+    return "; ".join(parts) + "."
 
 
 def brief(rows, what):
@@ -205,13 +205,26 @@ def brief(rows, what):
     g = sprite_brief.gather([dict(r, id=r.get("id", r.get("sid", ""))) for r in rows])
     if what == "done":
         if not g["done"]:
-            return "Nothing logged for %s yet, Ros." % g["label"].lower()
+            return "Nothing logged for %s yet." % g["label"].lower()
         items = ["%s (%s)" % (a, b) for a, b in g["done"][:5]]
-        return speakable("%s, Ros: %s." % (g["label"], "; ".join(items)), 420)
+        return speakable("%s: %s." % (g["label"], "; ".join(items)), 420)
+    if what == "calendar":
+        import calendar_sync
+        cal = calendar_sync.read_calendar_windows()
+        parts = []
+        if cal["yesterday"]:
+            parts.append("%d done yesterday including %s" % (len(cal["yesterday"]), cal["yesterday"][-1]["title"]))
+        if cal["today"]:
+            parts.append("%d today: %s" % (len(cal["today"]), ", ".join(e["title"] for e in cal["today"][:2])))
+        if cal["upcoming"]:
+            parts.append("%d upcoming next week, next is %s" % (len(cal["upcoming"]), cal["upcoming"][0]["title"]))
+        if not parts:
+            return "Calendar is empty."
+        return speakable("Calendar status: " + "; ".join(parts) + ".", 420)
     todo = g["todo"]
     if not todo:
-        return "Nothing pending on your list, Ros."
-    return speakable("%d thing%s on your list, Ros: %s." % (len(todo), "s" * (len(todo) != 1),
+        return "Nothing pending."
+    return speakable("%d thing%s pending: %s." % (len(todo), "s" * (len(todo) != 1),
                                                            "; ".join(t["text"] for t in todo[:5])), 420)
 
 
@@ -283,7 +296,7 @@ def context_for(question, rows):
     for score, e, _cov in memory_search(question, 3):
         body, mod = memory_body(e["file"], 600)
         ctx.append("Memory [%s]%s: %s\n%s" % (e["title"], (" (updated %s)" % mod) if mod else "", e["hook"], body))
-    for a in ("edidth", "veronica", "friday"):
+    for a in ("logos", "bob", "friday"):
         r, _ = agent_report(a)
         if r:
             ctx.append(r)
@@ -292,8 +305,7 @@ def context_for(question, rows):
 
 # ---------------------------------------------------------------- the one entry point
 PERSONA = [
-    (r"^(who|what) are you\b", "I'm Mini Gaya, Ros. Your Divine Commander on this machine: I watch the sessions, "
-                               "hold the approvals, and guide the council."),
+    (r"^(who|what) are you\b", "I'm Mini Gaya. Your desktop companion: I watch sessions, hold approvals, and guide the council."),
     (r"^(how are you|you (there|good|okay|ok)|are you (there|up|online|awake))\b",
      "Sacred Gold systems active, Ros. Listening."),
     (r"^(what can you do|help( me)?|what do you do)\b",
@@ -305,7 +317,8 @@ STATUS = (r"^(what('s| is) (happening|going on|up|the status)|status( report)?|s
           r"(antigravity |gemini |cloud |cloude |claude )?sessions( status)?)( right now| now| today)?$")          # whole phrase only: "where are we on X" is a case
 DONE = r"^(what (did|have) (we|you) (do|done|get done)|what('s| was| has been) done|recap|summary|what happened)( today| yesterday| so far| this morning| this week)?$"
 TODO = r"^(what('s| is) (pending|on my (list|plate)|left|open|next)|(my )?to ?do( list)?|what do i (need|have) to do( today)?)$"
-AGENT = r"\b(logos|bob|freya|tvashtar|edidth|veronica|friday|dum-?e)\b"
+CAL = r".*\b(calendar|schedule|agenda|tomorrow|next week|upcoming)\b.*"
+AGENT = r"\b(logos|bob|freya|tvashtar|logos|bob|friday|dum-?e)\b"
 NOT_LOCAL = r"\b(weather|forecast|temperature outside|news|headlines|stock|share price|exchange rate|translate|define|definition of|capital of|wikipedia|who is the (president|prime minister)|how (tall|old|far) is)\b"
 CASE_LEAD = (r"^(what('s| is| was) (the )?(status|latest|update|news)( of| on| with| about)?|where are we( on| with)?|"
              r"what (did|have) we (do|done)( on| with| about| for)?|what happened( with| to| on)?|tell me about|"
@@ -326,12 +339,14 @@ def answer(question, rows=()):
         return brief(rows, "done"), ""
     if re.match(TODO, t):
         return brief(rows, "todo"), ""
+    if re.match(CAL, t):
+        return brief(rows, "calendar"), ""
     m = re.search(AGENT, t)
     if m and re.search(r"report|say|said|verdict|find|found|last|result|pass|fail|review", t):
-        r, f = agent_report(m.group(1).replace("dum e", "dum-e"))
+        r, f = agent_report(m.group(1).replace("dum e", "tvashtar"))
         if r:
             return r, f
-        return "I have no report from %s on file, Ros." % AGENTS.get(m.group(1), m.group(1).title()), ""
+        return "I have no report from %s on file." % AGENTS.get(m.group(1), m.group(1).title()), ""
     # a case / project / client by name
     lead = re.match(CASE_LEAD, t)
     subject = t[lead.end():] if lead else t
@@ -354,5 +369,5 @@ def answer(question, rows=()):
     if hits and hits[0][2] >= 0.5:                       # weak match: offer it rather than nothing
         e = hits[0][1]
         return speakable("Closest I have is %s: %s." % (e["title"], e["hook"]), 360), e["file"]
-    return ("I don't have that in memory, Ros. Say 'ask Antigravity' and I'll hand it to the Gaya session.",
+    return ("I don't have that in memory. Say 'ask Antigravity' to send it to a session.",
             detail or "no local LLM running (Ollama :11434 / LM Studio :1234)")

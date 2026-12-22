@@ -7,6 +7,45 @@ import subprocess
 import win32process
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+COUNCIL_DIR = os.path.normpath(os.path.join(HERE, "..", "council_of_gaya"))
+COUNCIL_PORT = 4200
+
+
+def _port_open(port, host="127.0.0.1", timeout=0.35):
+    import socket
+    try:
+        with socket.create_connection((host, port), timeout=timeout):
+            return True
+    except OSError:
+        return False
+
+
+def ensure_council_running():
+    """Ensure Council of Gaya dashboard (port 4200) launches alongside Mini Gaya."""
+    if _port_open(COUNCIL_PORT):
+        print(f"Council of Gaya already live on http://localhost:{COUNCIL_PORT}")
+        return True
+    if not os.path.isdir(COUNCIL_DIR):
+        print(f"Council directory missing: {COUNCIL_DIR}")
+        return False
+    log_dir = os.path.join(os.path.expanduser("~"), ".gaya", "logs")
+    os.makedirs(log_dir, exist_ok=True)
+    log_path = os.path.join(log_dir, "council.log")
+    try:
+        log_fh = open(log_path, "a", encoding="utf-8")
+        subprocess.Popen(
+            ["cmd.exe", "/c", "npm.cmd", "run", "start"],
+            cwd=COUNCIL_DIR,
+            stdout=log_fh,
+            stderr=log_fh,
+            stdin=subprocess.DEVNULL,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0) | getattr(subprocess, "DETACHED_PROCESS", 0),
+        )
+        print(f"Launched Council of Gaya on http://localhost:{COUNCIL_PORT} (log: {log_path})")
+        return True
+    except Exception as exc:
+        print(f"Failed to launch Council of Gaya: {exc}")
+        return False
 
 def kill_existing():
     # Terminate any process occupying port 8767
@@ -20,6 +59,7 @@ def kill_existing():
         pass
 
 def launch_on_default_desktop():
+    ensure_council_running()
     kill_existing()
     time.sleep(0.5)
 

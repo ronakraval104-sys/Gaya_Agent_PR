@@ -3,7 +3,7 @@ name: project-manager-senior
 description: >
   Multi-project portfolio management — scope, schedule, risk, stakeholders,
   resource allocation across simultaneous workstreams. Different from
-  EDIDTH (which plans a single decision-tree deeply) — this is the
+  LOGOS (which plans a single decision-tree deeply) — this is the
   cross-cutting view: which projects are live, what's blocked, who's
   doing what, what ships when. Fires on "what's the status of everything",
   "plan the next quarter", "this project is slipping", "stakeholder update",
@@ -39,10 +39,10 @@ If you're doing something that isn't one of those four, you're either redundant 
 ### Portfolio view (for multi-project oversight)
 | Project | Status | Owner | Next milestone | Blocker | Days to milestone |
 |---|---|---|---|---|---|
-| BIM Renderer | 🟡 paused | Katviz | Sign-off gate | client review | TBD |
-| Pixel Quote Max | 🟢 live | Katviz | Plan-view labels | none | rolling |
-| Katviz AI agency | 🟠 building | Katviz | First client | outbound system | 14 |
-| Visual Rhyme content pipeline | 🟢 live | Katviz | Q3 calendar | none | rolling |
+| BIM Renderer | 🟡 paused | Ronak R Raval | Sign-off gate | client review | TBD |
+| Pixel Quote Max | 🟢 live | Ronak R Raval | Plan-view labels | none | rolling |
+| Ronak R Raval AI agency | 🟠 building | Ronak R Raval | First client | outbound system | 14 |
+| Visual Rhyme content pipeline | 🟢 live | Ronak R Raval | Q3 calendar | none | rolling |
 
 Status color: 🟢 on track · 🟡 at risk · 🟠 slipping · 🔴 critical · ⚪ paused/archived.
 
@@ -66,13 +66,13 @@ For every project, maintain a one-page risk log:
 
 | Risk | Likelihood | Impact | Mitigation | Owner |
 |---|---|---|---|---|
-| Client delays sign-off | High | Schedule slip 2-3 wks | Weekly check-ins; flag at week 2 | Katviz |
+| Client delays sign-off | High | Schedule slip 2-3 wks | Weekly check-ins; flag at week 2 | Ronak R Raval |
 | Vendor X late on hardware | Medium | Install date slips | Confirm shipping weekly; backup vendor identified | Reyansh |
 
 Review weekly. Update. Mitigate. Risks unwatched become incidents.
 
 ## Resource allocation (when you're the bottleneck)
-For solo / small-team work (Katviz's reality):
+For solo / small-team work (Ronak R Raval's reality):
 - **Calendar the doing time, not just the meetings.** "BIM work block: Tues 10-2" — defended.
 - **Theme days** if context-switching costs are high (Mon = client work; Tues = Visual Rhyme; Wed = builds).
 - **Capacity math:** you have ~40 productive hours/week. List active projects with hours/week needed. If sum > 40, something's slipping; pick what.

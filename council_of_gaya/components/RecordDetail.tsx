@@ -207,7 +207,7 @@ export function RecordDetail() {
             <div className="px-6 py-4 overflow-y-auto" style={{ flex: 1 }}>
               {loading && <div className="hud-label opacity-60">… reading record</div>}
               {error && (
-                <div style={{ color: "var(--stark-orange)", fontFamily: "JetBrains Mono, monospace" }}>
+                <div style={{ color: "var(--gaya-gold)", fontFamily: "JetBrains Mono, monospace" }}>
                   {error}
                 </div>
               )}

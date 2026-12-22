@@ -1,3 +1,8 @@
+---
+name: creative-proposal-builder
+description: Draft consulting and service proposals for UE5 optimization, ArchViz, VR/AR interactive solutions, digital twins, and 3D visualization projects.
+---
+
 # Creative Proposal Builder — Consulting Proposals for Creative Services
 
 **Domain:** Consulting / Proposals / ArchViz / VR / UE5 Optimization

@@ -3,7 +3,7 @@ name: testing-tool-evaluator
 description: >
   Systematic evaluation of new tools, frameworks, services, libraries, or
   models before adoption. Score-and-decide protocol instead of vibes-based
-  selection. DUM-E pool — fires on "evaluate this tool", "is X worth
+  selection. Tvashtar pool — fires on "evaluate this tool", "is X worth
   adopting", "should we switch from A to B", "tool comparison", "benchmark
   these options".
 ---

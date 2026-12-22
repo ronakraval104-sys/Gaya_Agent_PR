@@ -3,7 +3,7 @@ name: procedural-3d-modeling
 description: >
   The geometry-construction brain for ALL 3D work — building shapes,
   structures, and scenes from parameters and math rather than sculpting by
-  hand. Fires when Katviz wants to model/build/generate 3D geometry: meshes,
+  hand. Fires when Ronak R Raval wants to model/build/generate 3D geometry: meshes,
   parametric solids, extrude/lathe/loft/sweep, booleans/CSG, curves & splines,
   arraying/tiling (flat or curved), instancing, pivots & transforms, UVs, mesh
   optimization. Tool-agnostic (Three.js / R3F, Blender bpy + Geometry Nodes,

@@ -53,10 +53,10 @@ export function StatusBar() {
       <div className="flex items-center gap-6 hud-label">
         <span style={{ color: "var(--arc-teal)" }}>SYS :: NOMINAL</span>
         <span style={{ color: "var(--arc-teal)" }}>SHIELD :: {ecc?.securityStatus || "SECURE"}</span>
-        <span style={{ color: "var(--stark-gold, #e6b800)" }}>INSTINCTS :: {ecc ? `${ecc.instinctsCount} XP` : "5 XP"}</span>
+        <span style={{ color: "var(--gaya-gold, #e6b800)" }}>INSTINCTS :: {ecc ? `${ecc.instinctsCount} XP` : "5 XP"}</span>
         <span
           style={{
-            color: (ecc?.contextPressure || 0) > 75 ? "var(--stark-orange)" : undefined,
+            color: (ecc?.contextPressure || 0) > 75 ? "var(--gaya-gold)" : undefined,
             transition: "color 0.24s ease"
           }}
         >
@@ -64,7 +64,7 @@ export function StatusBar() {
         </span>
         <span
           style={{
-            color: morph ? "var(--stark-orange)" : undefined,
+            color: morph ? "var(--gaya-gold)" : undefined,
             transition: "color 0.24s ease"
           }}
         >
@@ -78,7 +78,7 @@ export function StatusBar() {
               animate={{ opacity: [0, 1, 1, 0] }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.9, times: [0, 0.25, 0.75, 1] }}
-              style={{ color: "var(--stark-orange)" }}
+              style={{ color: "var(--gaya-gold)" }}
             >
               // MORPH ACTIVE
             </motion.span>

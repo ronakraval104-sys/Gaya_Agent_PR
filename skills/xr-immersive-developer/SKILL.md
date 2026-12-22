@@ -4,7 +4,7 @@ description: >
   Cross-platform XR / VR / AR — Unity XR, Unreal XR, WebXR, Meta Quest,
   PICO, mixed-reality patterns that span devices. Different from
   `visionos-spatial-engineer` (Apple-specific) — this is the broader
-  XR landscape. DUM-E pool — fires on "build for Quest", "WebXR", "VR
+  XR landscape. Tvashtar pool — fires on "build for Quest", "WebXR", "VR
   experience", "mixed reality across platforms".
 ---
 
@@ -71,4 +71,4 @@ XR is fragmenting by platform (Quest vs Vision Pro vs PICO vs WebXR) but converg
 - Pair with `visionos-spatial-engineer` for Apple-specific moves.
 - Pair with `3d-visualizer` for general 3D scene work.
 - Pair with `unreal-engine-cpp-pro` when going Unreal.
-- Surface to VERONICA for build execution.
+- Surface to Bob for build execution.

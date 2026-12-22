@@ -4,7 +4,7 @@ description: >
   Growth strategy + viral mechanics + experiment design. Building loops
   (acquisition, activation, retention, referral, revenue), running
   experiments with measurable hypotheses, identifying leverage points,
-  killing what doesn't work fast. For Katviz AI agency lead-gen, Visual
+  killing what doesn't work fast. For Ronak R Raval AI agency lead-gen, Visual
   Rhyme distribution, and any tool/site/campaign where you need
   compounding growth, not just one-shot wins. Fires on "how do we grow X",
   "what's our viral loop", "design an experiment", "growth strategy for…",
@@ -75,7 +75,7 @@ Pick ONE metric that, if you optimize it, the rest follow. Examples:
 - Airbnb: nights booked
 - Slack: messages sent in active teams
 - Spotify: weekly active users
-- **Katviz AI:** monthly recurring revenue OR active client count (pick one, stick to it)
+- **Ronak R Raval AI:** monthly recurring revenue OR active client count (pick one, stick to it)
 - **Visual Rhyme:** signed install contracts (not impressions, not inquiries)
 
 Vanity metrics seduce. North-star resists.

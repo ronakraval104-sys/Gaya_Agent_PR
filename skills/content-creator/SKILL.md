@@ -55,7 +55,7 @@ Body works in service of the hook and outcome — nothing else. Cut anything tha
 
 If you find your draft using these, you wrote a sketch — now write the real thing.
 
-## Outreach-email-specific (Katviz AI agency)
+## Outreach-email-specific (Ronak R Raval AI agency)
 - **Subject line** ≤ 6 words. Specific. *"Saw your loading-screen issue"* > *"Quick question about your site"*.
 - **First line** = specific observation about THEM (not about you). Proves you looked.
 - **Middle** = one sentence on what you could do.
@@ -72,6 +72,6 @@ If you find your draft using these, you wrote a sketch — now write the real th
 
 ## Coordination
 - Pulls `data-storytelling` when the piece is data-led.
-- Pulls `friday-designer` when the piece needs visual treatment (landing page, lead magnet PDF).
+- Pulls `freya-designer` when the piece needs visual treatment (landing page, lead magnet PDF).
 - Pulls `marketing-social-media-strategist` for distribution planning.
 - Loops `linkedin-content-creator` or `instagram-curator` for platform-specific tuning.

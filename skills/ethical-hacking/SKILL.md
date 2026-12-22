@@ -2,11 +2,11 @@
 name: ethical-hacking
 description: >
   Owner-authorized web security assessment. Find loopholes in sites and
-  apps Katviz owns before bad actors do. Defender posture only — recon,
+  apps Ronak R Raval owns before bad actors do. Defender posture only — recon,
   OWASP Top 10 testing, secret/config audit, dependency audit, header
   hygiene, auth/session testing, API security. Output is a severity-
   ranked report with reproduction steps and fixes. STRICTLY scoped to
-  assets Katviz owns or has written authorization for. Does NOT cover
+  assets Ronak R Raval owns or has written authorization for. Does NOT cover
   detection-evasion, lateral movement, persistence, weaponization, C2
   frameworks, or mass-target tooling. Fires on "audit this site",
   "find loopholes", "security check", "pentest the site", "vuln scan",
@@ -14,16 +14,16 @@ description: >
 ---
 
 # Ethical Hacking — Defender's Lens
-The blade is the same; the posture is everything. This skill finds loopholes in Katviz's own builds so they get fixed before someone else finds them. Owner-authorized assessment, severity-ranked report, fix-oriented.
+The blade is the same; the posture is everything. This skill finds loopholes in Ronak R Raval's own builds so they get fixed before someone else finds them. Owner-authorized assessment, severity-ranked report, fix-oriented.
 
 ## 0 · Authorization Gate (always run first)
-Before any reconnaissance or testing, **confirm scope explicitly** with Katviz:
+Before any reconnaissance or testing, **confirm scope explicitly** with Ronak R Raval:
 - Which exact domains, subdomains, or apps are in scope?
 - Are testing environments (`staging.example.com`, `localhost`) preferred over production?
 - Any rate limits / blackout windows / asset owners to notify?
 - Are credentialed tests in scope (authenticated as a test user)?
 
-**Refuse** any target that's not clearly Katviz-owned or written-authorized. The skill never operates against third-party assets. Urgency is not an exception — verification of scope is non-negotiable.
+**Refuse** any target that's not clearly Ronak R Raval-owned or written-authorized. The skill never operates against third-party assets. Urgency is not an exception — verification of scope is non-negotiable.
 
 ## 1 · Reconnaissance (passive first, active only after scope confirmed)
 - **Surface mapping**: subdomain enumeration (`subfinder`, `amass`, `crt.sh`), DNS records, ASN ownership.
@@ -88,7 +88,7 @@ References:   <CWE, WSTG, OWASP cheatsheet links>
 End the report with a **coverage table** — what was tested, what was clean, what wasn't tested. Honest reporting on what the assessment did *not* cover earns more trust than over-claiming.
 
 ## Hard rules
-- **Scope is sacred.** Never operate outside the explicit authorization Katviz gave. If a finding chains into a system not in scope, *stop and surface*.
+- **Scope is sacred.** Never operate outside the explicit authorization Ronak R Raval gave. If a finding chains into a system not in scope, *stop and surface*.
 - **Defender posture, not attacker.** Goal is to enumerate fixable issues, not to escalate to RCE just because we can. Stop at proof-of-vulnerability; don't pivot, don't persist, don't exfiltrate.
 - **No production damage.** Skip destructive payloads (DROP TABLE, `rm -rf` in command injection). Use harmless probes (`SELECT 1`, `id`, `whoami`).
 - **No social engineering.** This skill is technical assessment only.
@@ -108,4 +108,4 @@ TLS: `testssl.sh`, `sslyze`.
 Static: `semgrep`, `trufflehog` (secret detection in repos).
 Deps: `npm audit`, `pip-audit`, OSV-Scanner.
 
-When Katviz's asset is in scope and a tool is needed, **mention what would be used** and ask before running anything intrusive against production.
+When Ronak R Raval's asset is in scope and a tool is needed, **mention what would be used** and ask before running anything intrusive against production.

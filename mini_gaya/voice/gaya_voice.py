@@ -105,7 +105,7 @@ class VoiceEngine(QObject):
         elif s.startswith("stt-ready"):
             self.stt_dev = s.split(":", 1)[-1]
             logging.info("voice: STT ready on %s", self.stt_dev)
-            self.say("Voice online, Ros. Say Hey Gaya or hold right control.")
+            self.say("Voice is ready.")
         elif s.startswith("stt-error") or s.startswith("tts-error"):
             logging.error("voice: %s", s)
         sp.update()
@@ -157,7 +157,7 @@ class VoiceEngine(QObject):
                     deliver(sp, sid, msg, submit=True, route="auto")
                     sp.toast("approved", "Voice → %s" % target, msg[:80])
                 else:
-                    reply = "I can't find a session called %s, Ros. Say 'new session' to start one." % target
+                    reply = "I can't find a session called %s. Say 'new session' to start one." % target
                     sp.toast("hold", "No session matches '%s'" % target, "nothing was sent")
             elif kind == "new":
                 from sprite_chat import deliver
@@ -199,10 +199,10 @@ class VoiceEngine(QObject):
             sp.panel.show_tab(2)
             self.say(brain.sessions_summary([dict(r) for r in sp.sessions]), interrupt=True)
         elif kind == "jump":
-            sid = self._find_session(m.group(3))
-            if sid:
+            row = self._find_session_row(m.group(3))
+            if row:
                 from sprite_ui import focus_session
-                focus_session({"sid": sid, "cwd": "", "entry": "claude-vscode"})
+                focus_session(row)
                 self.say("Jumping in.")
             else:
                 self.say("I can't find that session.")
@@ -210,20 +210,20 @@ class VoiceEngine(QObject):
             self.mute(True)
         elif kind == "unmute":
             self.mute(False)
-            self.say("Back, Ros.")
+            self.say("Unmuted.")
         elif kind == "voice_off":
             self.say("Voice off.")
             self.off()
         elif kind == "wake_off":
             self.set_wake_enabled(False)
-            self.say("Wake word muted, Ros. Hold right control to talk.")
+            self.say("Listening paused.")
             if hasattr(self.sprite, "_save"):
                 self.sprite._save()
             if hasattr(self.sprite, "panel") and hasattr(self.sprite.panel, "_sync"):
                 self.sprite.panel._sync()
         elif kind == "wake_on":
             self.set_wake_enabled(True)
-            self.say("Wake word active, Ros.")
+            self.say("Listening active.")
             if hasattr(self.sprite, "_save"):
                 self.sprite._save()
             if hasattr(self.sprite, "panel") and hasattr(self.sprite.panel, "_sync"):
@@ -240,9 +240,9 @@ class VoiceEngine(QObject):
         elif kind == "time":
             now = dt.datetime.now()
             if "date" in m.group(0) or "day" in m.group(0):
-                self.say("It's %s, the %d of %s, Ros." % (now.strftime("%A"), now.day, now.strftime("%B")))
+                self.say("It's %s, the %d of %s." % (now.strftime("%A"), now.day, now.strftime("%B")))
             else:
-                self.say(now.strftime("It's %I:%M %p, Ros.").replace(" 0", " "))
+                self.say(now.strftime("It's %I:%M %p.").replace(" 0", " "))
         elif kind == "security":
             from mini_gaya.security.agentshield import scan_text, scan_mcp_config
             findings = []
@@ -259,22 +259,36 @@ class VoiceEngine(QObject):
                 except Exception:
                     pass
             if findings:
-                self.say("AgentShield scan finished, Ros. %d potential risk items detected." % len(findings))
+                self.say("Security check finished. %d items detected." % len(findings))
                 sp.toast("hold", "AgentShield: %d findings" % len(findings), findings[0].description)
             else:
-                self.say("AgentShield scan complete, Ros. All systems secure, zero risks detected.")
+                self.say("Security check done. All clear.")
                 sp.toast("approved", "AgentShield: All Clear", "0 security risks detected")
         sp.toast("info", "Voice: %s" % kind, shown)
 
     # ---------------------------------------------------------------- helpers
-    def _find_session(self, name):
-        name = name.lower().strip()
+    def _find_session_row(self, name):
+        name = (name or "").lower().strip()
+        if not name:
+            return None
+        words = name.split()
         best = None
+        fallback = None
         for r in self.sprite.sessions:
-            if not r.get("live", True) or r.get("status") == "closed":
+            t = (r.get("title") or "").lower()
+            p = (r.get("project_name") or "").lower()
+            hay = (t + " " + p).strip()
+            matched = (name in hay) or (t and t in name) or (words and all(w in hay for w in words))
+            if not matched:
                 continue
-            t = r["title"].lower()
-            if name in t or t in name or all(w in t for w in name.split()):
-                if best is None or r["status"] in ("working", "waiting", "idle"):
-                    best = r.get("sid")
-        return best
+            is_active = r.get("live", True) and r.get("status") != "closed"
+            if is_active:
+                if best is None or r.get("status") in ("working", "waiting", "idle"):
+                    best = r
+            elif fallback is None:
+                fallback = r
+        return best or fallback
+
+    def _find_session(self, name):
+        row = self._find_session_row(name)
+        return row.get("sid") if row else None

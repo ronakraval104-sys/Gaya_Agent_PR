@@ -1,17 +1,17 @@
-"""Local voice benchmark for JARVIS - no cloud, no subscriptions.
+"""Local voice benchmark for GAYA - no cloud, no subscriptions.
 
     python voice_bench.py            # TTS samples (3 voices) + STT round trip + timings
 
 TTS : Kokoro-82M via kokoro-onnx (Apache-2.0), CPU
 STT : faster-whisper (CTranslate2) - CPU int8, and CUDA if the GTX 1070 is usable
-Writes samples to ~/.jarvis/voice/samples/ so Boss can listen and pick J's voice.
+Writes samples to ~/.gaya/voice/samples/ so Boss can listen and pick J's voice.
 """
 import os
 import sys
 import time
 
 HOME = os.path.expanduser("~")
-VOICE = os.path.join(HOME, ".jarvis", "voice")
+VOICE = os.path.join(HOME, ".gaya", "voice")
 MODELS = os.path.join(VOICE, "models")
 SAMPLES = os.path.join(VOICE, "samples")
 os.makedirs(SAMPLES, exist_ok=True)
@@ -19,7 +19,7 @@ os.makedirs(SAMPLES, exist_ok=True)
 LINES = {
     "greeting": "Good morning, Boss. Two sessions are waiting for you, and the guard is armed.",
     "approval": "Boss, the all docs session wants to run git push. Allow, or deny?",
-    "done": "The Laxcon quote is done. EDIDTH passed it, and it's ready to print.",
+    "done": "The Laxcon quote is done. LOGOS passed it, and it's ready to print.",
 }
 VOICES = ["bm_george", "bm_lewis", "bm_daniel", "bf_emma"]
 

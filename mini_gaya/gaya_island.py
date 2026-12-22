@@ -6,7 +6,7 @@ Collapsed : a small black notch fused to the top edge. The Command Core glows
 Hover     : expands into a brief - every recent session, what it is doing,
             the last thing you asked it, harness status.
 Toasts    : the notch drops a one-line notification when a session finishes
-            and waits for you, a subagent reports, EDIDTH signs, or the guard holds.
+            and waits for you, a subagent reports, LOGOS signs, or the guard holds.
 Click     : pin / unpin the brief.  Drag: slide along the top edge.
 Games     : hides itself while a fullscreen game / app / presentation runs.
 Tray icon : click to show / hide; right-click for pin, demo, quit.
@@ -93,14 +93,25 @@ def tail_lines(path, nbytes=300_000):
 
 
 def live_sessions():
-    """Sessions running right now, from Claude Code's own registry
-    (~/.claude/sessions/<pid>.json): sessionId -> {pid, name, status, cwd, ...}.
-    status is "busy" while a turn runs, "idle" between turns."""
+    """Live sessions across Antigravity + OpenCode (plus legacy Claude Code fallback)."""
     out = {}
+    try:
+        import harness_sync
+        for r in harness_sync.read_all_sessions(limit=24):
+            if r.get("live"):
+                out[r["sid"]] = {
+                    "sessionId": r["sid"],
+                    "name": r["title"],
+                    "status": "busy" if r.get("status") == "working" else r.get("status", "idle"),
+                    "cwd": r.get("cwd_full", ""),
+                    "harness": r.get("harness", "antigravity"),
+                }
+    except Exception:
+        pass
     for f in glob.glob(os.path.join(os.path.expanduser("~"), ".claude", "sessions", "*.json")):
         try:
             d = json.load(open(f, encoding="utf-8"))
-            if d.get("sessionId"):
+            if d.get("sessionId") and d["sessionId"] not in out:
                 out[d["sessionId"]] = d
         except (OSError, ValueError):
             continue
@@ -108,90 +119,21 @@ def live_sessions():
 
 
 def read_antigravity_sessions(window_s=3 * 3600):
-    import sqlite3
-    from datetime import datetime
-    
-    db_path = os.path.join(os.environ.get("USERPROFILE", ""), ".gemini", "antigravity", "conversation_summaries.db")
-    presence_dir = os.path.join(os.environ.get("USERPROFILE", ""), ".gemini", "antigravity", "presence")
-    brain_dir = os.path.join(os.environ.get("USERPROFILE", ""), ".gemini", "antigravity", "brain")
-    
-    if not os.path.exists(db_path):
-        return []
-        
-    rows = []
-    now = time.time()
     try:
-        conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
-        c = conn.cursor()
-        c.execute("""
-            SELECT conversation_id, title, preview, step_count, last_modified_time, status, workspace_uris
-            FROM conversation_summaries
-            ORDER BY last_modified_time DESC
-            LIMIT 12
-        """)
-        for cid, title, preview, step_count, lmt, status_str, uris in c.fetchall():
-            lock_file = os.path.join(presence_dir, f"{cid}.lock")
-            is_live = os.path.exists(lock_file)
-            
-            try:
-                lmt_clean = lmt.split("+")[0].strip()
-                dt = datetime.fromisoformat(lmt_clean)
-                mt = dt.timestamp()
-                idle_s = max(0, now - mt)
-            except Exception:
-                mt = now
-                idle_s = 0
-                
-            tpath = os.path.join(brain_dir, cid, ".system_generated", "logs", "transcript.jsonl")
-            if os.path.exists(tpath):
-                try:
-                    lines = tail_lines(tpath, nbytes=40_000)
-                    for line in lines[-10:]:
-                        d = json.loads(line)
-                        if d.get("type") == "USER_INPUT" and d.get("content"):
-                            prompt = str(d["content"])
-                        elif d.get("type") == "PLANNER_RESPONSE" and d.get("tool_calls"):
-                            tc = d["tool_calls"]
-                            if tc and isinstance(tc, list):
-                                tool = tc[0].get("name", "")
-                                if tool == "ask_question":
-                                    status = "waiting"
-                except Exception:
-                    pass
-
-            if is_live:
-                if status != "waiting":
-                    status = "working" if "RUNNING" in status_str else "waiting"
-            elif idle_s < window_s:
-                status = "idle"
-            else:
-                status = "closed"
-                    
-            rows.append({
-                "id": cid[:8],
-                "title": title or "Antigravity Session",
-                "live": is_live,
-                "pid": None,
-                "status": status,
-                "tool": tool,
-                "idle_s": idle_s,
-                "reply": preview or "",
-                "prompt": prompt[:80] if prompt else "",
-                "cwd": "d:\\Ai_Tools\\antigravity_ai",
-                "entry": "antigravity",
-                "turns": step_count or 0,
-                "mt": mt,
-            })
-        conn.close()
+        import harness_sync
+        return harness_sync.read_antigravity_sessions(limit=16, window_s=None)
     except Exception:
-        pass
-    return rows
+        return []
 
 
 def read_sessions(window_s=3 * 3600):
-    ag_rows = read_antigravity_sessions(window_s)
-    if ag_rows:
-        return ag_rows
+    try:
+        import harness_sync
+        rows = harness_sync.read_all_sessions(window_s=None, limit=18)
+        if rows:
+            return rows
+    except Exception:
+        pass
     now = time.time()
     rows = []
     live = live_sessions()
@@ -439,9 +381,9 @@ class Island(QWidget):
                 agent = str(e.get("agent", "agent")).upper()
                 v = e.get("verdict")
                 if v and v.startswith("PASS"):
-                    self.push_toast("approved", "EDIDTH signed off - PASS", ", ".join(e.get("tokens") or [])[:70])
+                    self.push_toast("approved", "LOGOS signed off - PASS", ", ".join(e.get("tokens") or [])[:70])
                 elif v and v.startswith("FAIL"):
-                    self.push_toast("broken", "EDIDTH: FAIL", "fixes needed - see the report")
+                    self.push_toast("broken", "LOGOS: FAIL", "fixes needed - see the report")
                 else:
                     self.push_toast("spawning", "%s reported back" % agent, "saved to the KB")
 

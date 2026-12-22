@@ -4,7 +4,7 @@ description: >
   Active security incident response — containment, eradication, recovery,
   post-mortem. The "we just got breached / a key leaked / there's
   suspicious activity" playbook. Pairs with `deploy-ops` (for rotation
-  mechanics) and `security-appsec-engineer` (for prevention). DUM-E pool —
+  mechanics) and `security-appsec-engineer` (for prevention). Tvashtar pool —
   fires on "we got breached", "key leaked", "suspicious activity", "active
   attack", "incident response".
 ---
@@ -33,7 +33,7 @@ Goal: **stop the bleeding** without destroying forensic evidence.
 - **Preserve evidence** — snapshot the affected resource BEFORE wiping. Pcaps, memory dumps, log exports.
 - **Communications discipline** — designated person speaks; everyone else stops posting / DMing / talking. Especially externally.
 
-For Katviz-scale (solo / small team):
+For Ronak R Raval-scale (solo / small team):
 - **Key leaked:** rotate IMMEDIATELY in the platform vault. Audit access logs from leak time forward.
 - **Suspicious account login:** force password reset + revoke all sessions + check audit trail.
 - **Suspicious code commit:** revert + force-push (after confirming the original is preserved) + rotate any secrets that committed code touched.
@@ -60,7 +60,7 @@ Honest blameless review:
 - **Action items** — specific changes to prevent recurrence. Each with owner + date.
 - Log to GOTCHAS in memory.
 
-## Common incident types (Katviz-relevant)
+## Common incident types (Ronak R Raval-relevant)
 
 ### API key leaked publicly (e.g., committed to GitHub)
 1. Rotate the key immediately in the platform.

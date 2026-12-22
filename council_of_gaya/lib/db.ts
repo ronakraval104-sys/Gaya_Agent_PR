@@ -35,7 +35,7 @@ export interface GayaDb {
 }
 
 const DB_DIR = path.join(process.cwd(), "data");
-const DB_FILE = path.join(DB_DIR, "stark-council.json");
+const DB_FILE = path.join(DB_DIR, "council-of-gaya.json");
 
 function ensureDir() {
   if (!fs.existsSync(DB_DIR)) fs.mkdirSync(DB_DIR, { recursive: true });

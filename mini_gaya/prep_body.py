@@ -1,5 +1,5 @@
-"""Cut the full-body JARVIS out of Boss's character sheet and split it into
-light layers, so the body glows in JARVIS's state colour like the head does.
+"""Cut the full-body GAYA out of Boss's character sheet and split it into
+light layers, so the body glows in GAYA's state colour like the head does.
 
     python prep_body.py [sheet.png]
 

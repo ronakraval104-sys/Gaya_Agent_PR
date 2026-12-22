@@ -5,7 +5,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap");
 
 /* ============================================================
-   MONOLITH SIGNAL — Stark Council v2 design system
+   MONOLITH SIGNAL — Council of Gaya design system
    Adapted from FounderOS. Bare black, white accent, grayscale
    hierarchy, traffic-light STATUS colors only. Glow is dead.
    ============================================================ */
@@ -56,8 +56,8 @@
   --void-glass: rgba(11, 9, 10, 0.94);
   --arc-teal: #D4AF37;
   --arc-teal-glow: #FFD73C;
-  --stark-orange: #FFD73C;
-  --stark-orange-hot: #FFE066;
+  --gaya-gold: #FFD73C;
+  --gaya-gold-hot: #FFE066;
   --hud-line: rgba(77, 63, 51, 0.8);
   --hud-scan: transparent;
   --persona-lift: #FFD73C;
@@ -78,7 +78,7 @@
 }
 
 [data-persona="visual-rhyme"] {
-  --persona-scope-label: "VR // MICROTRONIX";
+  --persona-scope-label: "GAYA // COUNCIL";
 }
 
 [data-persona="gaya-vanguard"] {

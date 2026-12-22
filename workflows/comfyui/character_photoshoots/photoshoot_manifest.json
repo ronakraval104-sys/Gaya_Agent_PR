@@ -1,0 +1,74 @@
+[
+  {
+    "id": "veerendra_outfit1_bandhgala",
+    "character": "Yuvraj Veerendra Pratap Singh",
+    "role": "The Royal Heir",
+    "outfit": "Charcoal Imperial Bandhgala & Uncut Emerald Brooch",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic portrait of 30yo aristocratic Indian royal man Yuvraj Veerendra, chiseled angular jawline, neatly trimmed dark royal beard, intense deep dark eyes, brushed-back wavy black hair, wearing bespoke tailored matte charcoal grey Indian bandhgala jacket, handcrafted oxidized silver buttons, antique uncut emerald brooch pinned to collar, crimson raw silk pocket square, standing inside grand palace library with towering teakwood bookshelves and warm crystal chandelier glow, shallow depth of field, dramatic chiaroscuro lighting, skin pores, 35mm film still, photorealistic 8k",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  },
+  {
+    "id": "veerendra_outfit2_kurta",
+    "character": "Yuvraj Veerendra Pratap Singh",
+    "role": "The Royal Heir",
+    "outfit": "Midnight Navy Silk Kurta & Draped Pashmina",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic medium shot of 30yo handsome Indian royal man Veerendra, intense gaze, trimmed beard, swept wavy hair, wearing relaxed unbuttoned midnight navy mulberry silk kurta with subtle tonal embroidery, draped slate grey kashmiri pashmina shawl over one shoulder, standing on open palace jharokha balcony at night, rain drizzle hitting carved stone arches, moody ambient warm lantern light, mist in background, 35mm film still, 8k resolution",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  },
+  {
+    "id": "ananya_outfit1_blazer_saree",
+    "character": "Ananya Singhania",
+    "role": "The Tech Heiress",
+    "outfit": "Ruby-Red Architectural Blazer & Modern Saree Fusion",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic portrait of 27yo gorgeous Indian woman Ananya Singhania, high sculpted cheekbones, sleek straight jet black hair parted in middle, piercing hazel eyes, winged cat eyeliner, confident calculating smirk, wearing architectural double-breasted ruby red power blazer with satin peak lapels over draped liquid silk metallic crimson saree fusion, geometric diamond ear cuff, minimalist platinum wristwatch, holding modern tablet, grand Indian palace interior background, dramatic rim lighting, film grain, photorealistic 8k",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  },
+  {
+    "id": "ananya_outfit2_emerald_coord",
+    "character": "Ananya Singhania",
+    "role": "The Tech Heiress",
+    "outfit": "Emerald Green Silk Satin & Sheer Shrug",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic film still of 27yo stunning modern Indian woman Ananya, hair in loose elegant updo with soft tendrils framing face, expressive hazel eyes, wearing deep emerald green silk satin camisole and wide-leg trousers, sheer floor-length chiffon shrug with gold foil border, barefoot on gleaming polished palace marble, sitting by an arched window with monsoon rain, warm intimate ambient light, 8k resolution, photorealistic",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  },
+  {
+    "id": "rajmata_outfit1_purple_durbar",
+    "character": "Rajmata Devyani Devi",
+    "role": "The Royal Matriarch",
+    "outfit": "Royal Purple Chanderi Silk with Real Gold Zari",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic portrait of 72yo dignified Indian royal matriarch Rajmata Devyani, silver-grey hair in neat bun adorned with white jasmine mogra flowers, aristocratic fine wrinkles, stern piercing gaze, dark maroon velvet bindi, wearing heavy royal purple chanderi silk saree with wide antique real gold zari border draped elegantly over head, multi-strand antique gold and ruby choker, vintage gold spectacles on chain, seated on carved wooden palace throne, grand durbar hall, warm dramatic lighting, 8k, photorealistic",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  },
+  {
+    "id": "rajmata_outfit2_temple_puja",
+    "character": "Rajmata Devyani Devi",
+    "role": "The Royal Matriarch",
+    "outfit": "Ivory & Crimson Maheshwari Silk Puja Saree",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic medium portrait of 72yo Indian royal woman, silver hair parted with red vermilion sindoor, serene burdened face, wearing pristine ivory maheshwari silk saree with broad crimson red temple borders draped over head, tulsi bead necklace, holding engraved brass aarti thali with burning camphor flame, ancient sandstone temple courtyard at sunrise, soft golden morning light, volumetric sun rays, photorealistic 8k",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  },
+  {
+    "id": "shekhar_outfit1_pinstripe_tycoon",
+    "character": "Shekhar Singhania",
+    "role": "The Tech Tycoon",
+    "outfit": "Savile Row Charcoal Pinstripe 3-Piece Suit",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic portrait of 56yo powerful Indian tech billionaire Shekhar Singhania, slicked salt and pepper hair, groomed grey goatee, hawkish calculating eyes, designer glasses, wearing bespoke charcoal pinstripe three-piece suit, ice blue french cuffs with gold cufflinks, silk tie, holding unlit cigar, ruthless confident smirk, high-rise luxury penthouse overlooking Mumbai skyline at twilight, cinematic film still, 8k resolution, photorealistic",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  },
+  {
+    "id": "shekhar_outfit2_black_jodhpuri",
+    "character": "Shekhar Singhania",
+    "role": "The Tech Tycoon",
+    "outfit": "Black Tailored Jodhpuri Suit with Diamond Buttons",
+    "aspect": "768x1344 (9:16 vertical)",
+    "prompt": "hyper-realistic vertical 9:16 cinematic portrait of 56yo Indian billionaire Shekhar Singhania, slicked hair, goatee, wearing tailored black silk Jodhpuri suit with sparkling diamond buttons, royal blue silk pocket square, standing in decorated palace courtyard at dusk, strings of warm fairy lights and antique torches in background, triumphant wealthy expression, 35mm film still, 8k",
+    "workflow_file": "01_draft_layout_qwen_turbo.json"
+  }
+]

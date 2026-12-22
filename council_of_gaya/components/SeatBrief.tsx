@@ -168,7 +168,7 @@ export function SeatBrief() {
               className="flex items-baseline gap-3"
               style={{ fontFamily: "JetBrains Mono, monospace", fontSize: 11 }}
             >
-              <span style={{ color: "var(--stark-orange)", fontSize: 22, fontWeight: 600 }}>
+              <span style={{ color: "var(--gaya-gold)", fontSize: 22, fontWeight: 600 }}>
                 {filtered.length}
               </span>
               <span className="hud-label">
@@ -204,8 +204,8 @@ export function SeatBrief() {
             <div className="flex items-center gap-1.5">
               {([
                 { id: "all", label: "ALL", count: records.length, color: "var(--text-3)" },
-                { id: "boulder", label: "🚨", count: priorityCounts.boulder, color: "var(--stark-orange)" },
-                { id: "high", label: "⚠", count: priorityCounts.high, color: "var(--stark-orange-hot)" },
+                { id: "boulder", label: "🚨", count: priorityCounts.boulder, color: "var(--gaya-gold)" },
+                { id: "high", label: "⚠", count: priorityCounts.high, color: "var(--gaya-gold-hot)" },
                 { id: "normal", label: "·", count: priorityCounts.normal, color: "var(--text-3)" }
               ] as const).map((chip) => {
                 const active = priorityFilter === chip.id;

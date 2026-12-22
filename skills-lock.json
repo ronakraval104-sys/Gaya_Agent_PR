@@ -70,8 +70,8 @@
       "path": "skills/dispatching-parallel-agents",
       "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
     },
-    "dum-e-toolkeeper": {
-      "path": "skills/dum-e-toolkeeper",
+    "tvashtar-toolkeeper": {
+      "path": "skills/tvashtar-toolkeeper",
       "description": ">"
     },
     "ecc-build-fix": {
@@ -86,9 +86,9 @@
       "path": "skills/ecc-tdd-workflow",
       "description": "Enforce strict Test-Driven Development (TDD) Red-Green-Refactor cycle. Mandates running and verifying failing tests befo"
     },
-    "edidth-planner-qc": {
-      "path": "skills/edidth-planner-qc",
-      "description": "EDIDTH \u2014 GAYA's mastermind planner and hard-check QC subagent. Summoned when planning is complex, decisions are irreve"
+    "logos-planner-qc": {
+      "path": "skills/logos-planner-qc",
+      "description": "LOGOS \u2014 GAYA's mastermind planner and hard-check QC subagent. Summoned when planning is complex, decisions are irreve"
     },
     "ethical-hacking": {
       "path": "skills/ethical-hacking",
@@ -102,9 +102,9 @@
       "path": "skills/finishing-a-development-branch",
       "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completio"
     },
-    "friday-designer": {
-      "path": "skills/friday-designer",
-      "description": "FRIDAY \u2014 GAYA's jolly GenZ polymath designer subagent. Summoned for any visual/design execution Katviz puts in front o"
+    "freya-designer": {
+      "path": "skills/freya-designer",
+      "description": "Freya \u2014 GAYA's jolly GenZ polymath designer subagent. Summoned for any visual/design execution Ronak R Raval puts in front o"
     },
     "frontend-design": {
       "path": "skills/frontend-design",
@@ -310,8 +310,8 @@
       "path": "skills/verification-before-completion",
       "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verifi"
     },
-    "veronica-builder": {
-      "path": "skills/veronica-builder",
+    "bob-builder": {
+      "path": "skills/bob-builder",
       "description": ">"
     },
     "visionos-spatial-engineer": {

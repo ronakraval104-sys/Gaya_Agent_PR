@@ -1,5 +1,5 @@
 """What is Gaya / Antigravity doing right now?
-Reads live from Google Antigravity session transcripts with fallback to legacy .jarvis events.
+Reads live from Google Antigravity session transcripts with fallback to legacy .gaya events.
 
     python gaya_state.py          -> JSON  {"state": ..., "detail": ..., "source": ...}
     python gaya_state.py --line   -> one status-line string
@@ -15,7 +15,7 @@ from datetime import datetime
 
 USER_HOME = os.path.expanduser("~")
 G = os.path.join(USER_HOME, ".gaya")
-J = G if os.path.exists(G) else os.path.join(USER_HOME, ".jarvis")
+J = G if os.path.exists(G) else os.path.join(USER_HOME, ".gaya")
 LEGACY_LOG = os.path.join(J, "logs", "events.jsonl")
 BRAIN_DIR = os.path.join(USER_HOME, ".gemini", "antigravity", "brain")
 
@@ -56,7 +56,7 @@ def get_active_transcript_path():
 
 
 def get_active_log_path():
-    """Returns live Antigravity transcript if active, otherwise legacy .jarvis log."""
+    """Returns live Antigravity transcript if active, otherwise legacy .gaya log."""
     t_path = get_active_transcript_path()
     if t_path and os.path.exists(t_path):
         age_s = time.time() - os.path.getmtime(t_path)
@@ -194,7 +194,7 @@ def current():
     if agy and agy["state"] != "asleep":
         return agy
 
-    # 2. Legacy .jarvis fallback
+    # 2. Legacy .gaya fallback
     now = datetime.now()
     status = ""
     try:
@@ -230,7 +230,7 @@ def current():
             )
         if (
             e.get("ev") == "subagent_stop"
-            and (e.get("agent") in ("edidth", "logos"))
+            and (e.get("agent") in ("logos", "logos"))
             and e.get("verdict") == "PASS"
             and a < 15
         ):

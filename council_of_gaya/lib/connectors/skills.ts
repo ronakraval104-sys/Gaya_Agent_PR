@@ -32,7 +32,7 @@ function inferCategory(id: string, desc: string): string {
   if (hay.includes("3d") || hay.includes("unreal") || hay.includes("gis") || hay.includes("spatial") || hay.includes("visionos") || hay.includes("xr") || hay.includes("mesh")) {
     return "3D & Spatial";
   }
-  if (hay.includes("agent") || hay.includes("subagent") || hay.includes("plan") || hay.includes("omni") || hay.includes("edidth") || hay.includes("veronica") || hay.includes("gaya")) {
+  if (hay.includes("agent") || hay.includes("subagent") || hay.includes("plan") || hay.includes("omni") || hay.includes("gaya")) {
     return "Agentic Core";
   }
   if (hay.includes("design") || hay.includes("ui") || hay.includes("ux") || hay.includes("frontend") || hay.includes("brand") || hay.includes("video") || hay.includes("friday")) {
