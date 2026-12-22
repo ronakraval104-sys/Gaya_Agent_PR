@@ -72,7 +72,8 @@ export const SKILLS: SkillDef[] = [
   // ─── STORY, WORLDBUILDING & CONTINUITY (KANYUE) ───
   { slug: "kanyue-story-engine",      label: "Kanyue Story Engine",      domain: "story",    ownerSeat: "kanyue",   tier: "always-on" },
   { slug: "kanyue-audiobook-export",  label: "Audiobook Script Export",  domain: "audiobook",ownerSeat: "kanyue",   tier: "always-on" },
-  { slug: "kanyue-storyboard-export", label: "Video Storyboard Export",  domain: "screenplay",ownerSeat: "kanyue",  tier: "always-on" }
+  { slug: "kanyue-storyboard-export", label: "Video Storyboard Export",  domain: "screenplay",ownerSeat: "kanyue",  tier: "always-on" },
+  { slug: "kanyue-minimax-h3-clips",  label: "MiniMax-H3 Clip Export",   domain: "screenplay",ownerSeat: "kanyue",  tier: "always-on" }
 ];
 
 export const ALWAYS_ON = SKILLS.filter(s => s.tier === "always-on");
