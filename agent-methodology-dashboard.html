@@ -24,6 +24,7 @@
   --bob-blue: #38bdf8;
   --freya-purple: #c084fc;
   --tvashtar-red: #f43f5e;
+  --kanyue-violet: #a855f7;
   --ponytail-green: #10b981;
 
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -207,6 +208,7 @@ body {
 .card-bob::before { background: var(--bob-blue); }
 .card-freya::before { background: var(--freya-purple); }
 .card-tvashtar::before { background: var(--tvashtar-red); }
+.card-kanyue::before { background: var(--kanyue-violet); }
 
 .seat-header {
   display: flex;
@@ -258,6 +260,11 @@ body {
   box-shadow: 0 0 16px rgba(236, 72, 153, 0.4);
 }
 
+.avatar-kanyue {
+  border-color: var(--kanyue-violet);
+  box-shadow: 0 0 16px rgba(168, 85, 247, 0.4);
+}
+
 .seat-avatar-img {
   width: 100%;
   height: 100%;
@@ -301,6 +308,7 @@ body {
 .badge-bob { color: var(--bob-blue); }
 .badge-freya { color: var(--freya-purple); }
 .badge-tvashtar { color: var(--tvashtar-red); }
+.badge-kanyue { color: var(--kanyue-violet); }
 
 .seat-name {
   font-family: var(--font-display);
@@ -500,7 +508,7 @@ body {
       <span class="brand-title">Agent Methodology</span>
     </div>
     <div class="nav-actions">
-      <a href="skills-dashboard.html" class="nav-link">Skills Matrix (98) &rarr;</a>
+      <a href="skills-dashboard.html" class="nav-link">Skills Matrix (102) &rarr;</a>
       <a href="https://github.com/ronakraval104-sys/Gaya_Agent_PR" target="_blank" class="nav-link">GitHub Repo</a>
     </div>
   </nav>
@@ -510,13 +518,13 @@ body {
     <div class="hero-meta">&bull; THE EXECUTIVE GOVERNANCE CHAMBER &bull;</div>
     <h1 class="hero-title"><span>Auto-Assigned Skills Invariant</span> and Council Specialists</h1>
     <p class="hero-sub">
-      Strict division of responsibilities across four specialized Council seats. Every task explicitly binds designated skills, no code ships without a verified pass, and all claims provide honest receipts.
+      Strict division of responsibilities across five specialized Council seats. Every task explicitly binds designated skills, no code ships without a verified pass, and all claims provide honest receipts.
     </p>
   </header>
 
   <!-- COUNCIL CHAMBER -->
   <div class="section-header">
-    <h2 class="section-title">The Four Council Seats</h2>
+    <h2 class="section-title">The Five Council Seats</h2>
     <span class="section-tag">Dedicated Mandates & Models</span>
   </div>
 
@@ -547,7 +555,7 @@ Skill: &lt;skill&gt; | VERDICT: PASS scope=&lt;path&gt; -- &lt;rationale&gt;
       </div>
       <div class="seat-stats">
         <div>
-          <div class="seat-stat-val">20</div>
+          <div class="seat-stat-val">22</div>
           <div class="seat-stat-lbl">Assigned Skills</div>
         </div>
         <div>
@@ -582,7 +590,7 @@ Skill: &lt;skill&gt; | Shipped: &lt;files&gt; | Receipts: &lt;exit codes&gt;
       </div>
       <div class="seat-stats">
         <div>
-          <div class="seat-stat-val">20</div>
+          <div class="seat-stat-val">21</div>
           <div class="seat-stat-lbl">Assigned Skills</div>
         </div>
         <div>
@@ -654,12 +662,49 @@ Recovered Specs: &lt;schemas, endpoints&gt;
       </div>
       <div class="seat-stats">
         <div>
-          <div class="seat-stat-val">22</div>
+          <div class="seat-stat-val">19</div>
           <div class="seat-stat-lbl">Assigned Skills</div>
         </div>
         <div>
           <div class="seat-stat-val">Native</div>
           <div class="seat-stat-lbl">Binary Ground Truth</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KANYUE -->
+    <div class="chamber-card card-kanyue">
+      <div>
+        <div class="seat-header">
+          <div class="seat-identity-group">
+            <div class="seat-avatar-wrap avatar-kanyue">
+              <img src="council_of_gaya/public/agents/kanyue.png" onerror="this.onerror=null; this.src='agents/kanyue.png'; if(!this.complete) this.src='https://raw.githubusercontent.com/ronakraval104-sys/Gaya_Agent_PR/master/council_of_gaya/public/agents/kanyue.png';" alt="Kanyue" class="seat-avatar-img">
+            </div>
+            <div class="seat-title-wrap">
+              <span class="seat-badge badge-kanyue">&#128220; VOICE OF WORLDS & BOOKKEEPER</span>
+              <h3 class="seat-name">KANYUE</h3>
+              <span class="archetype-badge">Chronicler &amp; Continuity Keeper</span>
+            </div>
+          </div>
+          <div class="seat-model">Local LLM / OmniVoice<br>MiniMax-H3 &middot; 500–3,000 ep</div>
+        </div>
+        <p class="seat-mandate">
+          Long-form story, world-building, continuity ledger, and automatic session bookkeeping engine. Exports interactive world maps, OmniVoice audiobook scripts, ComfyUI storyboards, MiniMax-H3 (3–13s) video clip packs, and dated Calendar/Git backups.
+        </p>
+        <div class="protocol-box">[📜 Kanyue]
+Skill: &lt;skill&gt;
+Series / Episode: &lt;title &middot; ep # &middot; format&gt;
+World State &amp; Map: &lt;locations, cast, alerts&gt;
+[/Kanyue]</div>
+      </div>
+      <div class="seat-stats">
+        <div>
+          <div class="seat-stat-val">4</div>
+          <div class="seat-stat-lbl">Assigned Skills</div>
+        </div>
+        <div>
+          <div class="seat-stat-val">3,000 ep</div>
+          <div class="seat-stat-lbl">Continuity Ledger</div>
         </div>
       </div>
     </div>
@@ -730,6 +775,7 @@ Recovered Specs: &lt;schemas, endpoints&gt;
           <option value="bob">&#128296; Bob (Hands / Precision Builder)</option>
           <option value="freya">&#127912; Freya (Heart / Creative Director)</option>
           <option value="tvashtar">&#129302; Tvashtar (Craftsman & REA Engine)</option>
+          <option value="kanyue">&#128220; Kanyue (Voice of Worlds & Bookkeeper)</option>
         </select>
       </div>
       <div>
@@ -772,8 +818,10 @@ function updateSim() {
     out = `[🔨 Bob]\nSkill: ${skill} | Shipped: ${scope} | Receipts: ${details}\n[/Bob]`;
   } else if (seat === 'freya') {
     out = `[🎨 Freya]\nSkill: ${skill} | Design: ${details} | Scope: ${scope}\n[/Freya]`;
-  } else {
+  } else if (seat === 'tvashtar') {
     out = `[🦾 Tvashtar]\nSkill: ${skill} | Target: ${scope}\nREA Execution: binary inspection & interface recovery\nRecovered Specs: ${details}\nHandoff: Bob implements code / Freya executes visual design / LOGOS verifies integrity\n[/Tvashtar]`;
+  } else {
+    out = `[📜 Kanyue] Skill: ${skill}\nSeries / Episode: ${scope}\nWorld State & Map: ${details}\nHandoff: OmniVoice audiobook script / ComfyUI storyboard → Freya / LOGOS QC\n[/Kanyue]`;
   }
 
   document.getElementById('simCode').innerText = out;

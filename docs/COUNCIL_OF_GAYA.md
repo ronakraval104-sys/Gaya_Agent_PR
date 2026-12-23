@@ -6,11 +6,12 @@ The **Council of Gaya Dashboard** is an enterprise-grade Next.js command center 
 
 ## ⚡ Key Capabilities
 - **Live Antigravity & Gaya Sync**: Hooks directly into active session transcripts to display live agent thinking, active tool executions, tokens in/out, and security gates.
-- **Seat Roster Telemetry**: Visualizes the 4 Core Council Seats:
+- **Seat Roster Telemetry**: Visualizes the 5 Core Council Seats:
   - 🛡️ **LOGOS** (Mind / QC Gate)
   - 🔨 **Bob** (Hands / Precision Builder)
   - 🎨 **Freya** (Heart / Polymath Designer)
   - 🦾 **Tvashtar** (Craftsman / REA Engine)
+  - 📜 **Kanyue** (Voice of Worlds & Bookkeeper / Story, Continuity & Calendar Milestones)
 - **Knowledge Core & Graph**: Visualizes memory, lessons learned, and skill relationships in real time.
 - **Live Connectors**: Monitored integrations for Antigravity, ComfyUI, GPU/VRAM, Mini Gaya, and GitHub.
 

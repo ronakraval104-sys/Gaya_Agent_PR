@@ -2,11 +2,11 @@
 ### Gaya Update 0.5.2610 · The Multi-Agent Council Architecture
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Live Skills Matrix](https://img.shields.io/badge/Skills%20Matrix-Live%20Preview%20(98)-a78bfa?style=flat&logo=html5)](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/skills-dashboard.html)
-[![Live Council Chamber](https://img.shields.io/badge/Council%20Chamber-Live%20Preview%20(4%20Seats)-38bdf8?style=flat&logo=html5)](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/agent-methodology-dashboard.html)
+[![Live Skills Matrix](https://img.shields.io/badge/Skills%20Matrix-Live%20Preview%20(102)-a78bfa?style=flat&logo=html5)](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/skills-dashboard.html)
+[![Live Council Chamber](https://img.shields.io/badge/Council%20Chamber-Live%20Preview%20(5%20Seats)-38bdf8?style=flat&logo=html5)](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/agent-methodology-dashboard.html)
 [![Multi--Client](https://img.shields.io/badge/Platforms-Antigravity%20%7C%20OpenCode%20%7C%20Claude%20Code%20%7C%20Codex-22c55e)](docs/MULTI_CLIENT_SETUP.md)
 
-> Named after **Bodh Gaya** — the seat of awakening. A battle-tested multi-agent operating system featuring the **Subagent Council**, **98 specialized skills**, the **Council of Gaya** Next.js dashboard, and the **Mini Gaya** reactive desktop companion.
+> Named after **Bodh Gaya** — the seat of awakening. A battle-tested multi-agent operating system featuring the **5-Seat Subagent Council**, **102 specialized skills**, the **Council of Gaya** Next.js dashboard, the **Kanyue** long-form story & bookkeeping engine, and the **Mini Gaya** reactive desktop companion.
 
 ---
 
@@ -16,7 +16,7 @@ Instead of viewing raw code or text, click any link below to open the complete l
 | Dashboard | 1-Click Live Web Launcher | What It Does |
 |---|---|---|
 | 🛡️ **Council Chamber & Agent Methodology** | [🚀 **Open Agent Chamber (Live Preview)**](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/agent-methodology-dashboard.html) | Interactive seat dossiers with mythological god visages, protocol blocks & Ponytail Decision simulator |
-| 📊 **Interactive Skills Matrix** | [🚀 **Open Skills Matrix (Live Preview)**](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/skills-dashboard.html) | Filter 98 production skills with deity avatar badges, search keywords & copy auto-assigned prompt triggers |
+| 📊 **Interactive Skills Matrix** | [🚀 **Open Skills Matrix (Live Preview)**](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/skills-dashboard.html) | Filter 102 production skills with deity avatar badges, search keywords & copy auto-assigned prompt triggers |
 | 🌐 **Executive Gateway Portal** | [🚀 **Open Executive Portal (Live Preview)**](https://htmlpreview.github.io/?https://github.com/ronakraval104-sys/Gaya_Agent_PR/blob/master/index.html) | Unified single-page hub with navigation between all chambers and localhost:4200 mission cockpit |
 
 ---
@@ -43,17 +43,13 @@ Gaya unites four ancient pragmatic doctrines with modern agentic execution:
 Gaya deploys specialized agents with distinct mandates. All specialists are represented by their true mythological archetypes generated via local ComfyUI:
 
 ```
-                  ┌───────────────┐
-                  │ ⚔ GAYA (Lead) │
-                  └───────┬───────┘
-          ┌───────────────┼───────────────┐
-          ▼               ▼               ▼
-    [🛡️ LOGOS]         [🔨 BOB]        [🎨 FREYA]
-     Mind / QC        Hands / Build   Heart / Design
-          ▲               │               │
-          │               ▼               │
-          └─────── [🦾 TVASHTAR] ────────┘
-                   Craftsman / REA
+                      ┌───────────────┐
+                      │ ⚔ GAYA (Lead) │
+                      └───────┬───────┘
+        ┌──────────────┬──────┼──────┬──────────────┐
+        ▼              ▼      ▼      ▼              ▼
+  [🛡️ LOGOS]      [🔨 BOB] [🎨 FREYA] [🦾 TVASHTAR] [📜 KANYUE]
+   Mind / QC     Hands/Build Heart/Design Craftsman/REA Story/Bookkeeper
 ```
 
 | Visage | Agent | Council Seat & Archetype | Designated Mandate | Protocol Block |
@@ -62,6 +58,7 @@ Gaya deploys specialized agents with distinct mandates. All specialists are repr
 | <img src="council_of_gaya/public/agents/bob.png" width="60" height="60" style="border-radius:50%; border:2px solid #f59e0b;"> | **🔨 Bob** | **Hands**<br>_Master Builder God_ | Precision Builder & Execution Engine. Delivers atomic commits, minimal diffs, and honest command receipts. | `[🔨 Bob] Skill: <skill> \| Shipped: ... Receipts: ...` |
 | <img src="council_of_gaya/public/agents/freya.png" width="60" height="60" style="border-radius:50%; border:2px solid #10b981;"> | **🎨 Freya** | **Heart**<br>_Goddess of Hunt & Beauty_ | Polymath Designer & Seer of the Unfiltered. High-taste UI/UX, brand identity, vector assets, 3D mockups, and Emil Kowalski craft motion. | `[🎨 Freya] Skill: <skill> \| Design: ...` |
 | <img src="council_of_gaya/public/agents/tvashtar.png" width="60" height="60" style="border-radius:50%; border:2px solid #ec4899;"> | **🦾 Tvashtar** | **Craftsman**<br>_Vedic Divine Bronze Blacksmith_ | Systems Architect, Deep Reverse Engineering Engine & Toolkeeper. Sole owner of **REA** (`reverse-engineer-anything`) and **Universal Modder**. Binary disassembly, ASAR extraction, protocol recovery. | `[🦾 Tvashtar] Skill: <skill> \| REA Execution: ... Specs: ...` |
+| <img src="council_of_gaya/public/agents/kanyue.png" width="60" height="60" style="border-radius:50%; border:2px solid #a855f7;"> | **📜 Kanyue** | **Voice of Worlds & Bookkeeper**<br>_Story, Continuity & Records_ | Long-form audio novels, web serials, micro-dramas & movie scripts (**500–3,000 ep** ledger, world map, OmniVoice audiobook, storyboard, MiniMax-H3 `3–13s` clips) **plus automatic session bookkeeping** (dated Calendar logs & Git backups). | `[📜 Kanyue] Skill: <skill> \| Series/World: ...` |
 
 ### Mandatory Auto-Assigned Skills Invariant
 Whenever any task is assigned, the executing Council agent MUST explicitly bind and declare its active skill. No agent operates without an assigned skill.
@@ -116,7 +113,7 @@ chmod +x ./scripts/install.sh
 
 A real-time command center running on **port 4200**:
 - **Live Antigravity Telemetry**: Hooks directly into session transcripts to reflect active tools, token consumption, and guard states in real time.
-- **Seat Roster**: Live status indicators for LOGOS, Bob, Freya, and Tvashtar.
+- **Seat Roster**: Live 5-seat pentagon orbit for LOGOS, Bob, Freya, Tvashtar, and Kanyue.
 - **Knowledge Core & Graph**: Visualizes memory, lessons learned, and active instincts.
 
 ### Quick Start:
@@ -158,7 +155,17 @@ Governed exclusively by **🦾 Tvashtar**:
 
 ---
 
-## 🛠️ The 98 Skill Modules
+## 📜 Kanyue — Story, World-Building, Continuity & Bookkeeping Engine
+
+The **5th Council Seat** (`kanyue/`) engineered for creators scaling **500–3,000 episode** audio novels, web serials, micro-dramas, and movie scripts:
+- **Continuity Ledger (`engine/series_tracker.py`)**: Tracks characters, locations, artifacts, injuries, and unresolved promises in `data/series/world_state.json`.
+- **Interactive World Map (`engine/world_map_export.py`)**: Offline HTML map (`data/world/kanyue_world_map.html`) with search and status filters.
+- **Audio & Video Exporters**: Speaker-tagged **OmniVoice** audiobook scripts (`audiobook_export.py`), timed **ComfyUI** storyboards (`storyboard_export.py`), and **MiniMax-H3 `3–13s` clip packs** (`minimax_h3_export.py`).
+- **Automatic Session Bookkeeping**: Automatically logs dated & timestamped Google Calendar milestones + local `calendar_cache.json` mirror and backs up the Gaya archive to GitHub.
+
+---
+
+## 🛠️ The 102 Skill Modules
 
 Explore the complete interactive catalog:
 - 📊 **[Interactive Skills Dashboard](skills-dashboard.html)** (search, filter, dependencies)
